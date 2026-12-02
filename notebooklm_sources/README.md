@@ -1,6 +1,6 @@
 # NotebookLM source pack
 
-Regenerated automatically 2026-11-01 by `build_notebooklm.py` (part of the monthly refresh). NotebookLM cannot read files from disk, so uploading is manual — but you only ever need to upload the small delta file after the first time.
+Regenerated automatically 2026-12-02 by `build_notebooklm.py` (part of the monthly refresh). NotebookLM cannot read files from disk, so uploading is manual — but you only ever need to upload the small delta file after the first time.
 
 ## First time — build the notebook
 
@@ -18,13 +18,13 @@ The refresh writes a dated file into **`monthly_additions/`** containing *only* 
 
 | Source file | Papers | ~Words |
 |---|---|---|
-| FLASH_Radiobiology.md | 385 | 108,661 |
-| FLASH_Physics___Dosimetry.md | 251 | 91,692 |
-| FLASH_Modeling___Mechanisms.md | 167 | 54,377 |
-| FLASH_Beam_Delivery___Technology.md | 121 | 39,071 |
-| FLASH_Treatment_Planning___Optimization.md | 87 | 32,735 |
-| FLASH_Clinical___Translational.md | 38 | 11,342 |
-| FLASH_Reviews___Consensus.md | 205 | 52,121 |
+| FLASH_Radiobiology.md | 385 | 108,961 |
+| FLASH_Physics___Dosimetry.md | 252 | 91,742 |
+| FLASH_Modeling___Mechanisms.md | 170 | 54,621 |
+| FLASH_Beam_Delivery___Technology.md | 122 | 39,656 |
+| FLASH_Treatment_Planning___Optimization.md | 102 | 38,522 |
+| FLASH_Clinical___Translational.md | 37 | 10,688 |
+| FLASH_Reviews___Consensus.md | 211 | 53,675 |
 | FLASH_Perspectives___Commentary.md | 19 | 991 |
 | FLASH_Point_Counterpoint.md | 4 | 238 |
 | FLASH_Opinions___Debate.md | 1 | 76 |
@@ -42,4 +42,5 @@ All sources are well within NotebookLM's per-source limit (~500,000 words). Note
 - `monthly_additions/FLASH_NEW_2026-09-22.md`
 - `monthly_additions/FLASH_NEW_2026-10-01.md`
 - `monthly_additions/FLASH_NEW_2026-11-01.md`
+- `monthly_additions/FLASH_NEW_2026-12-02.md`
 - `monthly_additions/FLASH_REMOVED_2026-09-22.md`
