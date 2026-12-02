@@ -1,17 +1,17 @@
 # FLASH Radiotherapy Living Literature — Overview & Methodology
-AAPM BESC FLASH Working Group. Corpus generated 2026-11-01.
+AAPM BESC FLASH Working Group. Corpus generated 2026-12-02.
 
-This notebook covers 1278 Medline-indexed FLASH radiotherapy (ultra-high dose-rate) publications, 686 with open-access full text, organized into the categories below. Each category is provided as a separate source document containing full abstracts.
+This notebook covers 1303 Medline-indexed FLASH radiotherapy (ultra-high dose-rate) publications, 699 with open-access full text, organized into the categories below. Each category is provided as a separate source document containing full abstracts.
 
 ## Categories
 
 - Radiobiology: 385 papers
-- Physics & Dosimetry: 251 papers
-- Modeling & Mechanisms: 167 papers
-- Beam Delivery & Technology: 121 papers
-- Treatment Planning & Optimization: 87 papers
-- Clinical & Translational: 38 papers
-- Reviews & Consensus: 205 papers
+- Physics & Dosimetry: 252 papers
+- Modeling & Mechanisms: 170 papers
+- Beam Delivery & Technology: 122 papers
+- Treatment Planning & Optimization: 102 papers
+- Clinical & Translational: 37 papers
+- Reviews & Consensus: 211 papers
 - Perspectives & Commentary: 19 papers
 - Point-Counterpoint: 4 papers
 - Opinions & Debate: 1 papers

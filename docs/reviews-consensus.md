@@ -2,25 +2,139 @@
 
 Review articles, roadmaps, consensus statements and guidance documents.
 
-*205 records. Newest first.*
+*211 records. Newest first.*
 
 ---
 
-### Preclinical highlights from the 64th Annual Meeting of the Particle Therapy Co-Operative Group (PTCOG 64): Breakthroughs and timelines for potential applications in radiotherapy.
+### FLASH Radiotherapy: A Paradigm Shift in Radiation Oncology from Physical to Biological Precision.
 
-*Geoffrin-Tanner B, Frelin AM, Chevalier F, Haghdoost S, Rodriguez-Lafrasse C, Marcatili S et al.* — Cancer radiotherapie : journal de la Societe francaise de radiotherapie oncologique (2026)  
+*Yuan R, Li H, Lv S, Xu Z, Yang W, Zhang Y et al.* — Cancer letters (2026)  
 
-<span class="badge tag">Reviews &amp; Consensus</span> <span class="badge tag">Physics &amp; Dosimetry</span> <span class="badge tag">Radiobiology</span> <span class="badge tag">Treatment Planning &amp; Optimization</span>
+<span class="badge tag">Reviews &amp; Consensus</span> <span class="badge tag">Radiobiology</span> <span class="badge tag">Modeling &amp; Mechanisms</span> <span class="badge tag">Clinical &amp; Translational</span>
 
 
-**TL;DR.** Particle therapy is rapidly evolving beyond highly conformal dose delivery toward biologically informed, image-guided, and patient-specific treatment strategies. MATERIALS AND METHODS: Selected preclinical and translational advances presented at the 64th Annual Meeting of the Particle Therapy Co-Operative Group (PTCOG 64) are reported with emphasis on their potential impact and expected timeline f…
+**TL;DR.** FLASH radiotherapy (FLASH-RT) delivers radiation at ultra-high dose rates within milliseconds and has shown context-dependent normal-tissue sparing while generally maintaining tumor responses comparable to those observed with conventional dose-rate radiotherapy in selected preclinical models. This review provides a comprehensive synthesis of current evidence spanning physical, biological, and tran…
 
 
 ??? note "Abstract"
-    PURPOSE OF THE RESEARCH: Particle therapy is rapidly evolving beyond highly conformal dose delivery toward biologically informed, image-guided, and patient-specific treatment strategies. MATERIALS AND METHODS: Selected preclinical and translational advances presented at the 64th Annual Meeting of the Particle Therapy Co-Operative Group (PTCOG 64) are reported with emphasis on their potential impact and expected timeline for clinical implementation. RESULTS: Recent developments span accelerator technologies, treatment delivery, dosimetry, imaging, radiobiology, and predictive modeling. Near-term innovations include compact accelerator concepts, software-driven treatment acceleration, photon-counting computed tomography, prompt-gamma range verification, linear energy transfer-aware quality assurance, and uncertainty-aware normal tissue complication probability models for proton therapy selection. Emerging approaches such as optically stimulated luminescence detectors, nanodroplet ultrasound imaging, radioactive and mixed-ion beams, and mechanistic digital twins expand capabilities for biological dosimetry, adaptive imaging, and prediction of late toxicity events. Carbon-ion research is simultaneously progressing toward biologically optimized treatment through advances in immunoradiobiology, flash irradiation, predictive biomarkers, functional imaging, and multi-ion optimization. Quantum technologies represent a longer-term perspective for imaging, dosimetry, and treatment planning. CONCLUSION: Particle therapy is transitioning from a dose-centered discipline to an integrated framework combining advanced imaging, radiation quality, biological modeling, and patient-specific decision support. Several technologies are sufficiently mature for near-term clinical translation, with digital twins, biologically optimized multi-ion therapy, and quantum-enabled systems represent innovations likely to shape the next generation of precision particle therapy and guide future priorities within the RadioTransNet network.
+    FLASH radiotherapy (FLASH-RT) delivers radiation at ultra-high dose rates within milliseconds and has shown context-dependent normal-tissue sparing while generally maintaining tumor responses comparable to those observed with conventional dose-rate radiotherapy in selected preclinical models. This review provides a comprehensive synthesis of current evidence spanning physical, biological, and translational aspects of FLASH-RT. We first trace the historical development and modern revival of the field and examine the progress of electron, proton, photon, and very-high-energy electron platforms, including the critical beam parameters governing FLASH triggering. We then evaluate proposed biological mechanisms, including radiolytic oxygen depletion, free radical recombination, DNA damage and repair responses, mitochondrial preservation, ferroptosis-related redox regulation, and immune modulation, and discuss their respective levels of experimental support. Evidence for the FLASH effect is reviewed across in vitro, preclinical in vivo, and early clinical studies, with attention to negative and context-dependent findings. Emerging evidence from transcriptomic, lipidomic, metabolomic, and mitochondrial studies is reviewed to illustrate model-specific biological responses to FLASH-RT, while recognizing that an integrated causal multi-omics framework has not yet been established. Finally, we discuss knowledge gaps, translational challenges, the synergistic potential of combining FLASH-RT with immunotherapy, and the potential to reduce radiation-induced normal-tissue complications. Although FLASH-RT holds substantial promise, adequately powered randomized clinical trials remain essential to validate its therapeutic advantage.
 
 
-[PubMed](https://pubmed.ncbi.nlm.nih.gov/42933259/) · [DOI](https://doi.org/10.1016/j.canrad.2026.104897)
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/43113006/) · [DOI](https://doi.org/10.1016/j.canlet.2026.219004)
+
+
+---
+
+### FLASH Radiotherapy and Cognitive Preservation: Mechanisms of Brain Protection After Whole-Brain Irradiation.
+
+*Hernández-Cerón M, González-Guevara E, Franco-Pérez J* — Medical sciences (Basel, Switzerland) (2026)  
+
+<span class="badge oa">Open access</span> <span class="badge tag">Reviews &amp; Consensus</span> <span class="badge tag">Radiobiology</span>
+
+
+**TL;DR.** FLASH radiotherapy (FLASH-rt) is an emerging cancer treatment approach that has shown promising normal-tissue-sparing effects in preclinical studies. This is particularly relevant for whole-brain irradiation, in which conventional radiotherapy (CONV-rt) can produce long-term cognitive deficits.
+
+
+??? note "Abstract"
+    FLASH radiotherapy (FLASH-rt) is an emerging cancer treatment approach that has shown promising normal-tissue-sparing effects in preclinical studies. This is particularly relevant for whole-brain irradiation, in which conventional radiotherapy (CONV-rt) can produce long-term cognitive deficits. This narrative review summarizes preclinical evidence on the cognitive-sparing effects of FLASH-rt following whole-brain irradiation and examines the neurobiological mechanisms that may underlie these effects. Recent studies indicate that FLASH-rt preserves declarative memory in rodents following both single-dose and fractionated irradiation. Compared with CONV-rt, FLASH-rt is associated with reduced oxidative stress, attenuated neuroinflammation, and preservation of neurogenesis and synaptic plasticity. Together, these findings suggest that FLASH-rt&#x27;s cognitive-sparing effects may result from coordinated attenuation of multiple pathways involved in radiation-induced brain injury. Understanding how these mechanisms interact may clarify FLASH-rt&#x27;s potential to reduce radiation-induced cognitive dysfunction while maintaining effective tumor control.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/43091341/) · [DOI](https://doi.org/10.3390/medsci14070701) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13805835/)
+
+
+---
+
+### Advances in Radiotherapy for Glioblastoma and IDH-Mutant High-Grade Astrocytoma: A Biological and Mechanistic Perspective.
+
+*Fekrmandi F, Chakravarti A* — Cancers (2026)  
+
+<span class="badge oa">Open access</span> <span class="badge tag">Reviews &amp; Consensus</span> <span class="badge tag">Radiobiology</span> <span class="badge tag">Physics &amp; Dosimetry</span> <span class="badge tag">Modeling &amp; Mechanisms</span>
+
+
+**TL;DR.** Glioblastoma (GBM) and IDH-mutant high-grade astrocytoma remain therapeutically challenging. Historical GBM chemoradiation trials reported median overall survival of approximately 15-17 months; contemporary outcomes vary with molecular features, patient selection, and additional therapies.
+
+
+??? note "Abstract"
+    Glioblastoma (GBM) and IDH-mutant high-grade astrocytoma remain therapeutically challenging. Historical GBM chemoradiation trials reported median overall survival of approximately 15-17 months; contemporary outcomes vary with molecular features, patient selection, and additional therapies. The 60 Gy in 30 fractions partial-brain regimen remains the reference standard for fit patients with newly diagnosed GBM. This narrative review examines radiotherapy based on its underlying biology, distinguishing GBM from IDH-mutant astrocytoma under the WHO molecular framework. It links DNA damage, cell-death programs, and radiation-induced immune signaling to the treatment response and DNA repair, stemness, hypoxia, and the microenvironment to resistance. These mechanisms motivate DNA-damage-response inhibitors, molecularly matched radiosensitizers, and immunotherapy combinations. Tumor treating fields are considered as an adjunctive non-ionizing modality. Proton therapy, FLASH, and MRI-guided adaptive radiotherapy are evaluated for their rationale and normal-tissue effects. Neurocognitive injury is discussed alongside the limitations of proposed hippocampal-sparing objectives. Personalization requires molecular selection and mechanism-matched treatment, with the clinical validation of benefits beyond dosimetry or imaging alone.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/43088227/) · [DOI](https://doi.org/10.3390/cancers18223698) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13800937/)
+
+
+---
+
+### Cardio-immune crosstalk in novel radioimmunotherapy: implications for tumor immune remodeling, radiosensitization, and cardiac safety.
+
+*Quan Y, Zhang B, Xie P, Zhang Y* — Frontiers in cell and developmental biology (2026)  
+
+<span class="badge oa">Open access</span> <span class="badge tag">Reviews &amp; Consensus</span> <span class="badge tag">Radiobiology</span> <span class="badge tag">Modeling &amp; Mechanisms</span>
+
+
+**TL;DR.** Emerging radiotherapy modalities are reshaping cancer treatment by combining improved physical dose delivery with distinct immunobiological effects. FLASH radiotherapy, boron neutron capture therapy, spatially fractionated/lattice radiotherapy, proton and carbon-ion radiotherapy, and immunomodulatory stereotactic body radiotherapy can promote immunogenic cell death, innate immune sensing, antigen …
+
+
+??? note "Abstract"
+    Emerging radiotherapy modalities are reshaping cancer treatment by combining improved physical dose delivery with distinct immunobiological effects. FLASH radiotherapy, boron neutron capture therapy, spatially fractionated/lattice radiotherapy, proton and carbon-ion radiotherapy, and immunomodulatory stereotactic body radiotherapy can promote immunogenic cell death, innate immune sensing, antigen presentation, and effector lymphocyte responses, but may also induce checkpoint signaling, suppressive myeloid programs, regulatory T-cell activity, and other mechanisms of adaptive radioresistance. As these approaches are increasingly integrated with immunotherapy, their therapeutic window should be defined not only by tumor control but also by immune-mediated effects in normal tissues. This review focuses on cardio-immune crosstalk as an underexplored dimension of novel radioimmunotherapy, particularly in thoracic malignancies. We discuss how pathways that support tumor radiosensitization-including cGAS-STING-type I interferon signaling, myeloid-stromal remodeling, and checkpoint-regulated T-cell activation-may also perturb cardiac immune homeostasis after cardiac radiation exposure and systemic immune activation. We further examine how radiation modality, spatial dose distribution, dose rate, and cardiac substructure exposure may modify this balance. Direct characterization of cardiac immune responses remains limited for several emerging radiotherapy modalities, highlighting an important translational gap. Finally, we propose an integrated tumor-blood-heart framework combining tumor-response biomarkers, systemic immune profiling, and markers of cardiac vulnerability for future risk stratification and longitudinal assessment. This framework is conceptual and requires prospective clinical validation. Defining tissue-specific immune responses may help optimize novel radioimmunotherapy to maximize durable antitumor immunity while preserving cardiovascular safety.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/43047822/) · [DOI](https://doi.org/10.3389/fcell.2026.2000685) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13774528/)
+
+
+---
+
+### Ferroptosis-Mediated Radiosensitization in Glioblastoma: Preclinical Insights and Translational Opportunities.
+
+*Gilbert OE, Fowler HF, Madarapu A, Reed ME, Fahim AD, John S et al.* — International journal of molecular sciences (2026)  
+
+<span class="badge oa">Open access</span> <span class="badge tag">Reviews &amp; Consensus</span> <span class="badge tag">Radiobiology</span>
+
+
+**TL;DR.** Glioblastoma (GBM) remains the most common and most aggressive primary malignant brain tumor in adults, and despite maximal safe resection with adjuvant radiotherapy (RT) and temozolomide (TMZ), median overall survival remains 12-15 months with near-universal recurrence. Ferroptosis, an iron-dependent form of regulated cell death driven by the accumulation of lipid peroxides, has emerged as a dist…
+
+
+??? note "Abstract"
+    Glioblastoma (GBM) remains the most common and most aggressive primary malignant brain tumor in adults, and despite maximal safe resection with adjuvant radiotherapy (RT) and temozolomide (TMZ), median overall survival remains 12-15 months with near-universal recurrence. Ferroptosis, an iron-dependent form of regulated cell death driven by the accumulation of lipid peroxides, has emerged as a distinctive vulnerability in GBM, whose iron-avid phenotype, polyunsaturated fatty acid-rich milieu, and high oxygen consumption create a permissive substrate for lipid peroxidation. In this review, we synthesize preclinical evidence positioning ferroptosis as a determinant of GBM radiosensitivity and evaluate strategies to exploit it. We first outline core ferroptosis biology and GBM-specific modifiers of ferroptotic susceptibility, including TFR1-mediated iron import, grade-dependent glutathione peroxidase 4 (GPX4) expression, acyl-coenzyme A synthetase long-chain family member 4 (ACSL4) levels, transsulfuration, NRF2, p53, non-coding RNAs, and the relative resistance of mesenchymal tumors and glioma stem cells. We then examine mechanisms of radiation-induced ferroptosis, in which RT upregulates ACSL4 and depletes glutathione (GSH) while simultaneously provoking adaptive responses that induce the cystine transporter solute carrier family 7 member 11 (SLC7A11) and GPX4, alongside hypoxia-, IFI16/HMOX1-, and lncRNA-mediated programs that sustain radioresistance, noting that recurrent tumors display a ferroptosis-primed profile after chemoradiation. Radiosensitization strategies are reviewed across pharmacologic ferroptosis inducers (classes I-IV), repurposed agents, NRF2 inhibition, genetic targeting of ferroptosis mediators, and blood-brain barrier-penetrant nanoplatforms that couple iron delivery, high-Z radiation deposition, and antioxidant disruption. We further address the immunologic consequences of ferroptosis within the immunosuppressive GBM microenvironment, the countervailing problem of radiation-induced brain injury and candidate neuroprotective approaches, the potential convergence of FLASH RT with iron-dependent differential sparing, and comparative evidence of ferroptosis-RT synergy in other treatment-resistant malignancies. Finally, we appraise candidate biomarkers and ferroptosis-related gene signatures, and close by addressing open questions and current translational hurdles facing the field.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/43027756/) · [DOI](https://doi.org/10.3390/ijms27219505) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13762849/)
+
+
+---
+
+### Review of radiobiological dose rate effects at the edge between conventional and FLASH.
+
+*Reimold M, Carroll L, Czerska K, Golomer B, Beyreuther E, Sørensen BS et al.* — Physics in medicine and biology (2026)  
+
+<span class="badge tag">Reviews &amp; Consensus</span> <span class="badge tag">Radiobiology</span> <span class="badge tag">Modeling &amp; Mechanisms</span> <span class="badge tag">Beam Delivery &amp; Technology</span>
+
+
+**TL;DR.** The shift from passive scattering to active pencil beam scanning (PBS) in proton therapy, alongside techniques such as flattening filter-free photon therapy, has increased dose rates in clinical radiotherapy from0.4 Gy sto 0.4-35 Gy s. Meanwhile, ultra-high dose rate radiotherapy (FLASH,40 Gy s) has emerged as a novel modality that spares normal tissue while maintaining tumor control.
+
+
+??? note "Abstract"
+    The shift from passive scattering to active pencil beam scanning (PBS) in proton therapy, alongside techniques such as flattening filter-free photon therapy, has increased dose rates in clinical radiotherapy from0.4 Gy sto 0.4-35 Gy s. Meanwhile, ultra-high dose rate radiotherapy (FLASH,40 Gy s) has emerged as a novel modality that spares normal tissue while maintaining tumor control. Yet, dose rate effects within the 0.4-35 Gy srange have traditionally been considered negligible. Recent reports of unexpected necroses after proton PBS irradiations challenge this assumption, prompting a reevaluation of potential dose-rate-dependent effects in this intermediate range. This review summarizes current evidence on dose rate effects within 0.4-35 Gy s, derived from in-vivo models (including zebrafish embryos and rodents), in-vitro experiments and water radiolysis studies. Selected experimental and retrospective observations suggest that dose rates in this intermediate range may modify the biological response and, under certain conditions, increase toxicity relative to conventional reference dose rates (0.4 Gy s). The magnitude and even direction of dose rate effects appear to depend on radiation quality, total dose, temporal delivery structure, oxygenation, linear energy transfer, tissue type and biological endpoint. The observations described in this review are hypothesis-generating rather than threshold-defining, highlighting the need for further investigation in experimental conditions, preclinical models, and clinical settings.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/42994088/) · [DOI](https://doi.org/10.1088/1361-6560/aebf1f)
+
+
+---
+
+### Opportunities and Challenges in FLASH Radiotherapy: Focusing on Normal Tissue Protection Effects and Clinical Translation Bottleneck.
+
+*He XL, Li HS, Tang F, Zhang Y, Yang W, Lu YT et al.* — Cancer medicine (2026)  
+
+<span class="badge oa">Open access</span> <span class="badge tag">Reviews &amp; Consensus</span> <span class="badge tag">Modeling &amp; Mechanisms</span> <span class="badge tag">Radiobiology</span> <span class="badge tag">Clinical &amp; Translational</span>
+
+
+**TL;DR.** FLASH radiotherapy (FLASH-RT) has garnered significant attention for its &quot;FLASH effect&quot;, which selectively protects normal tissues while maintaining tumor-killing efficacy at ultra-high dose rates (UHDR). This technology represents a promising but still investigational therapeutic strategy in radiation oncology.
+
+
+??? note "Abstract"
+    FLASH radiotherapy (FLASH-RT) has garnered significant attention for its &quot;FLASH effect&quot;, which selectively protects normal tissues while maintaining tumor-killing efficacy at ultra-high dose rates (UHDR). This technology represents a promising but still investigational therapeutic strategy in radiation oncology. Since the initial confirmation of the FLASH effect in mouse experiments in 2014, related research has rapidly advanced in key radiation physics parameters, radiation types, and biological mechanisms. However, a lack of consensus on its critical triggering conditions, tissue-specific thresholds, and standardized parameters has hindered its transition from laboratory to clinical application. This review systematically outlines the physical triggering conditions of the FLASH effect, revealing its dependence on a multidimensional combination of parameters including dose rate, single-fraction dose, pulse time structure, and radiation type. It also delves into the underlying multiscale biological mechanisms, encompassing radiochemical aspects such as transient oxygen depletion and free radical kinetics, cellular processes including DNA damage repair and cell death patterns, and systemic changes like immune microenvironment remodeling. It further examines three core challenges hindering FLASH-RT&#x27;s clinical implementation: technical feasibility and equipment limitations, the complexity and uncertainty of biological mechanisms, and challenges in clinical practice and standardization. This review aims to dissect current research progress and critical issues, providing guidance for advancing FLASH-RT&#x27;s clinical application.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/42984403/) · [DOI](https://doi.org/10.1002/cam4.72392) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13736001/)
 
 
 ---
@@ -86,7 +200,7 @@ Review articles, roadmaps, consensus statements and guidance documents.
 
 *Duan W, Wang Z, Wang R* — Technology in cancer research &amp; treatment (2026)  
 
-<span class="badge tag">Reviews &amp; Consensus</span> <span class="badge tag">Radiobiology</span> <span class="badge tag">Beam Delivery &amp; Technology</span> <span class="badge tag">Physics &amp; Dosimetry</span>
+<span class="badge oa">Open access</span> <span class="badge tag">Reviews &amp; Consensus</span> <span class="badge tag">Radiobiology</span> <span class="badge tag">Beam Delivery &amp; Technology</span> <span class="badge tag">Physics &amp; Dosimetry</span>
 
 
 **TL;DR.** Stereotactic radiosurgery and radiotherapy (SRS/SRT) for brain metastases is a rapidly evolving field, driven by continuous refinement of dosimetric strategies and technological advances in treatment platforms. This narrative review synthesizes current evidence on the dosimetric characteristics of major SRS/SRT platforms-Gamma Knife, CyberKnife, ZAP-X, linear accelerators, helical tomotherapy, and…
@@ -96,7 +210,7 @@ Review articles, roadmaps, consensus statements and guidance documents.
     Stereotactic radiosurgery and radiotherapy (SRS/SRT) for brain metastases is a rapidly evolving field, driven by continuous refinement of dosimetric strategies and technological advances in treatment platforms. This narrative review synthesizes current evidence on the dosimetric characteristics of major SRS/SRT platforms-Gamma Knife, CyberKnife, ZAP-X, linear accelerators, helical tomotherapy, and proton therapy-and evaluates their comparative strengths, limitations, and optimal clinical applications. We identify distinct dosimetric trade-offs among platforms with respect to dose conformity, gradient fall-off, normal tissue sparing, and treatment efficiency. Gamma Knife remains a dosimetric benchmark for dose gradient steepness, particularly for small targets (e.g., &lt;1 cm in diameter). CyberKnife offers high conformity and may benefit lesions adjacent to critical organs, although treatment efficiency diminishes with increasing numbers of metastases. The novel, self-shielded ZAP-X system delivers a dose gradient comparable to that of Gamma Knife and achieves favorable sparing of normal brain tissue at intermediate-to-high dose levels. Linear accelerator-based techniques-especially single-isocenter non-coplanar volumetric modulated arc therapy and dynamic conformal arc therapy-are widely adopted for multiple brain metastases owing to their high delivery efficiency and continually improving plan quality. Helical tomotherapy provides reliable plan deliverability, whereas proton therapy offers a theoretical advantage in reducing low-dose exposure to the whole brain and sparing adjacent organs at risk, owing to the Bragg peak. The available evidence indicates that no single platform is universally optimal, and dosimetric differences should be interpreted with caution given the absence of prospective comparative clinical outcome data. Treatment platform selection should therefore be individualized, integrating disease characteristics (e.g., number, volume, location, and geometry of targets), institutional resources, and established clinical priorities. Future integration of advanced technologies-including FLASH radiotherapy and artificial intelligence-may further personalize the management of brain metastases.
 
 
-[PubMed](https://pubmed.ncbi.nlm.nih.gov/42822518/) · [DOI](https://doi.org/10.1177/15330338261493387)
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/42822518/) · [DOI](https://doi.org/10.1177/15330338261493387) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13735638/)
 
 
 ---

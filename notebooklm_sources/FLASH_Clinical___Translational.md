@@ -1,5 +1,5 @@
 # FLASH Radiotherapy Literature — Clinical & Translational
-AAPM BESC FLASH Working Group. Corpus generated 2026-11-01. 38 papers.
+AAPM BESC FLASH Working Group. Corpus generated 2026-12-02. 37 papers.
 
 Each entry below is one peer-reviewed publication: title, authors, journal/year, identifiers, and the authors' abstract.
 
@@ -280,29 +280,18 @@ Abstract: Radiotherapy (RT) is performed in approximately 75% of patients with c
 
 ---
 
-## 26. Evaluation of intensity-modulated electron FLASH radiotherapy in a clinical setting using veterinary cases.
-Authors: Konradsson E, Szecsenyi RE, Adrian G, Coskun M, Børresen B, Arendt ML, Erhart K, Bäck SÅ et al.
-Journal: Medical physics (2023)
-Identifiers: PMID 37696040; DOI 10.1002/mp.16737
-URL: https://pubmed.ncbi.nlm.nih.gov/37696040/
-Category: Clinical & Translational | Tags: Clinical & Translational, Treatment Planning & Optimization, Beam Delivery & Technology, Radiobiology
+## 26. Evaluation of single-fraction high dose FLASH radiotherapy in a cohort of canine oral cancer patients.
+Authors: Børresen B, Arendt ML, Konradsson E, Bastholm Jensen K, Bäck SÅ, Munck Af Rosenschöld P, Ceberg C, Petersson K
+Journal: Frontiers in oncology (2023)
+Identifiers: PMID 37766866; DOI 10.3389/fonc.2023.1256760; PMC PMC10520273 (open access)
+URL: https://pubmed.ncbi.nlm.nih.gov/37766866/
+Category: Clinical & Translational | Tags: Radiobiology, Clinical & Translational, Beam Delivery & Technology
 
-Abstract: PURPOSE: The increased normal tissue tolerance for FLASH radiotherapy (FLASH-RT), as compared to conventional radiotherapy, was first observed in ultra-high dose rate electron beams. Initial clinical trials in companion animals have revealed a high risk of developing osteoradionecrosis following high-dose single-fraction electron FLASH-RT, which may be related to inhomogeneities in the dose distribution. In the current study, we aim to evaluate the possibilities of intensity-modulated electron FLASH-RT in a clinical setting to ensure a homogeneous dose distribution in future veterinary and human clinical trials. METHODS: Our beam model in the treatment planning system electronRT (.decimal, LLC, Sanford, FL, USA) was based on a 10-MeV electron beam from a clinical linear accelerator used to treat veterinary patients with FLASH-RT in a clinical setting. In electronRT, the beam can be intensity-modulated using tungsten island blocks in the electron block cutout, and range-modulated using a customized bolus with variable thickness. Modulations were first validated in a heterogeneous phantom by comparing measured and calculated dose distributions. To evaluate the impact of intensity modulation in superficial single-fraction FLASH-RT, a treatment planning study was conducted, including eight canine cancer patient cases with simulated tumors in the head-and-neck region. For each case, treatment plans with and without intensity modulation were created for a uniform bolus and a range-modulating bolus. Treatment plans were evaluated using a target dose homogeneity index (HI), a conformity index (CI), the near-maximum dose outside the target (  D 2 % ,  Body - PTV  ${D_{2{\mathrm{\% }},{\mathrm{\ Body}} - {\mathrm{PTV}}}}$  ), and the near-minimum dose to the target (  D 98 %  ${D_{98\% }}$  ). RESULTS: By adding intensity modulation to plans with a uniform bolus, the HI could be improved (p = 0.017). The combination of a range-modulating bolus and intensity modulation provided a further significant improvement of the HI as compared to using intensity modulation in combination with a uniform bolus (p = 0.036). The range-modulating bolus also improved the CI compared to using a uniform bolus, both with an open beam (p = 0.046) and with intensity modulation (p = 0.018), as well as increased the  D 98 %  ${D_{98\% }}$  (p = 0.036 with open beam and p = 0.05 with intensity modulation) and reduced the median  D 2 % ,  Body - PTV  ${D_{2\% ,{\mathrm{\ Body}} - {\mathrm{PTV}}}}$  (not significant). CONCLUSIONS: By using intensity-modulated electron FLASH-RT in combination with range-modulating bolus, the target dose homogeneity and conformity in canine patients with simulated tumors in complex areas in the head-and-neck region could be improved. By utilizing this technique, we hope to decrease the dose outside the target volume and avoid hot spots in future clinical electron FLASH-RT studies, thereby reducing the risk of radiation-induced toxicity.
-
----
-
-## 27. Definition of dose rate for FLASH pencil-beam scanning proton therapy: A comparative study.
-Authors: Deffet S, Hamaide V, Sterpin E
-Journal: Medical physics (2023)
-Identifiers: PMID 37439504; DOI 10.1002/mp.16607
-URL: https://pubmed.ncbi.nlm.nih.gov/37439504/
-Category: Clinical & Translational | Tags: Clinical & Translational
-
-Abstract: BACKGROUND: FLASH proton therapy has the potential to reduce side effects of conventional proton therapy by delivering a high dose of radiation in a very short period of time. However, significant progress is needed in the development of FLASH proton therapy. Increasing the dose rate while maintaining dose conformality may involve the use of advanced beam-shaping technologies and specialized equipment such as 3D patient-specific range modulators, to take advantage of the higher transmission efficiency at the highest energy available. The dose rate is an important factor in FLASH proton therapy, but its definition can vary because of the uneven distribution of the dose over time in pencil-beam scanning (PBS). PURPOSE: Highlight the distinctions, both in terms of concept and numerical values, of the various definitions that can be established for the dose rate in PBS proton therapy. METHODS: In an in silico study, five definitions of the dose rate, namely the PBS dose rate, the percentile dose rate, the maximum percentile dose rate, the average dose rate, and the dose averaged dose rate (DADR) were analyzed first through theoretical comparison, and then applied to a head and neck case. To carry out this study, a treatment plan utilizing a single energy level and requiring the use of a patient-specific range modulator was employed. The dose rate values were compared both locally and by means of dose rate volume histograms (DRVHs). RESULTS: The PBS dose rate, the percentile dose rate, and the maximum percentile dose are definitions that are specifically designed to take into account the time structure of the delivery of a PBS treatment plan. Although they may appear similar, our study shows that they can vary locally by up to 10%. On the other hand, the DADR values were approximately twice as high as those of the PBS, percentile, and maximum percentile dose rates, since the DADR disregards the periods when a voxel does not receive any dose. Finally, the average dose rate can be defined in various ways, as discussed in this paper. The average dose rate is found to be lower by a factor of approximately 1/2 than the PBS, percentile, and maximum percentile dose rates. CONCLUSIONS: We have shown that using different definitions for the dose rate in FLASH proton therapy can lead to variations in calculated values ranging from a few percent to a factor of two. Since the dose rate is a critical parameter in FLASH radiation therapy, it is essential to carefully consider the choice of definition. However, to make an informed decision, additional biological data and models are needed.
+Abstract: BACKGROUND: FLASH radiotherapy (RT) is a novel method for delivering ionizing radiation, which has been shown in preclinical studies to have a normal tissue sparing effect and to maintain anticancer efficacy as compared to conventional RT. Treatment of head and neck tumors with conventional RT is commonly associated with severe toxicity, hence the normal tissue sparing effect of FLASH RT potentially makes it especially advantageous for treating oral tumors. In this work, the objective was to study the adverse effects of dogs with spontaneous oral tumors treated with FLASH RT. METHODS: Privately-owned dogs with macroscopic malignant tumors of the oral cavity were treated with a single fraction of ≥30Gy electron FLASH RT and subsequently followed for 12 months. A modified conventional linear accelerator was used to deliver the FLASH RT. RESULTS: Eleven dogs were enrolled in this prospective study. High grade adverse effects were common, especially if bone was included in the treatment field. Four out of six dogs, who had bone in their treatment field and lived at least 5 months after RT, developed osteoradionecrosis at 3-12 months post treatment. The treatment was overall effective with 8/11 complete clinical responses and 3/11 partial responses. CONCLUSION: This study shows that single-fraction high dose FLASH RT was generally effective in this mixed group of malignant oral tumors, but the risk of osteoradionecrosis is a serious clinical concern. It is possible that the risk of osteonecrosis can be mitigated through fractionation and improved dose conformity, which needs to be addressed before moving forward with clinical trials in human cancer patients.
 
 ---
 
-## 28. Emerging technologies for cancer therapy using accelerated particles.
+## 27. Emerging technologies for cancer therapy using accelerated particles.
 Authors: Graeff C, Volz L, Durante M
 Journal: Progress in particle and nuclear physics (2023)
 Identifiers: PMID 37207092; DOI 10.1016/j.ppnp.2023.104046; PMC PMC7614547 (open access)
@@ -313,7 +302,7 @@ Abstract: Cancer therapy with accelerated charged particles is one of the most v
 
 ---
 
-## 29. Surface guided electron FLASH radiotherapy for canine cancer patients.
+## 28. Surface guided electron FLASH radiotherapy for canine cancer patients.
 Authors: Mannerberg A, Konradsson E, Kügele M, Edvardsson A, Kadhim M, Ceberg C, Peterson K, Thomasson HM et al.
 Journal: Medical physics (2023)
 Identifiers: PMID 37190907; DOI 10.1002/mp.16453
@@ -324,7 +313,7 @@ Abstract: BACKGROUND: During recent years FLASH radiotherapy (FLASH-RT) has show
 
 ---
 
-## 30. Proton FLASH Radiotherapy for the Treatment of Symptomatic Bone Metastases: The FAST-01 Nonrandomized Trial.
+## 29. Proton FLASH Radiotherapy for the Treatment of Symptomatic Bone Metastases: The FAST-01 Nonrandomized Trial.
 Authors: Mascia AE, Daugherty EC, Zhang Y, Lee E, Xiao Z, Sertorio M, Woo J, Backus LR et al.
 Journal: JAMA oncology (2023)
 Identifiers: PMID 36273324; DOI 10.1001/jamaoncol.2022.5843; PMC PMC9589460 (open access)
@@ -335,7 +324,7 @@ Abstract: IMPORTANCE: To our knowledge, there have been no clinical trials of ul
 
 ---
 
-## 31. FLASH Radiotherapy for the Treatment of Symptomatic Bone Metastases (FAST-01): Protocol for the First Prospective Feasibility Study.
+## 30. FLASH Radiotherapy for the Treatment of Symptomatic Bone Metastases (FAST-01): Protocol for the First Prospective Feasibility Study.
 Authors: Daugherty EC, Mascia A, Zhang Y, Lee E, Xiao Z, Sertorio M, Woo J, McCann C et al.
 Journal: JMIR research protocols (2023)
 Identifiers: PMID 36206189; DOI 10.2196/41812; PMC PMC9893728 (open access)
@@ -346,7 +335,7 @@ Abstract: BACKGROUND: In preclinical studies, FLASH therapy, in which radiation 
 
 ---
 
-## 32. Clinical feasibility of combining intraoperative electron radiation therapy with minimally invasive surgery: a potential for electron-FLASH clinical development.
+## 31. Clinical feasibility of combining intraoperative electron radiation therapy with minimally invasive surgery: a potential for electron-FLASH clinical development.
 Authors: Calvo Manuel FÁ, Serrano J, Solé C, Cambeiro M, Palma J, Aristu J, Garcia-Sabrido JL, Cuesta MA et al.
 Journal: Clinical & translational oncology : official publication of the Federation of Spanish Oncology Societies and of the National Cancer Institute of Mexico (2023)
 Identifiers: PMID 36169803; DOI 10.1007/s12094-022-02955-z; PMC PMC9873754 (open access)
@@ -357,7 +346,7 @@ Abstract: BACKGROUND: Local cancer therapy by combining real-time surgical explo
 
 ---
 
-## 33. Evaluation of a conventionally shielded proton treatment room for FLASH radiotherapy.
+## 32. Evaluation of a conventionally shielded proton treatment room for FLASH radiotherapy.
 Authors: Xiao Z, Zhang Y, Speth J, Lee E, Mascia A, Lamba M
 Journal: Medical physics (2022)
 Identifiers: PMID 36114793; DOI 10.1002/mp.15964; PMC PMC10091931 (open access)
@@ -368,7 +357,7 @@ Abstract: PURPOSE: FLASH radiotherapy (FLASH-RT) is the potential for a major br
 
 ---
 
-## 34. Comparable Long-Term Tumor Control for Hypofractionated FLASH Versus Conventional Radiation Therapy in an Immunocompetent Rat Glioma Model.
+## 33. Comparable Long-Term Tumor Control for Hypofractionated FLASH Versus Conventional Radiation Therapy in an Immunocompetent Rat Glioma Model.
 Authors: Konradsson E, Liljedahl E, Gustafsson E, Adrian G, Beyer S, Ilaahi SE, Petersson K, Ceberg C et al.
 Journal: Advances in radiation oncology (2022)
 Identifiers: PMID 36092986; DOI 10.1016/j.adro.2022.101011; PMC PMC9449779 (open access)
@@ -379,7 +368,7 @@ Abstract: PURPOSE: To ensure a clinical translation of FLASH radiation therapy (
 
 ---
 
-## 35. Shining a FLASHlight on Ultrahigh Dose-Rate Radiation and Possible Late Toxicity.
+## 34. Shining a FLASHlight on Ultrahigh Dose-Rate Radiation and Possible Late Toxicity.
 Authors: Maity A, Koumenis C
 Journal: Clinical cancer research : an official journal of the American Association for Cancer Research (2022)
 Identifiers: PMID 35736814; DOI 10.1158/1078-0432.CCR-22-1255; PMC PMC9444945 (open access)
@@ -390,7 +379,7 @@ Abstract: A recent study reported results from a clinical trial in cats and from
 
 ---
 
-## 36. Establishment and Initial Experience of Clinical FLASH Radiotherapy in Canine Cancer Patients.
+## 35. Establishment and Initial Experience of Clinical FLASH Radiotherapy in Canine Cancer Patients.
 Authors: Konradsson E, Arendt ML, Bastholm Jensen K, Børresen B, Hansen AE, Bäck S, Kristensen AT, Munck Af Rosenschöld P et al.
 Journal: Frontiers in oncology (2021)
 Identifiers: PMID 34055624; DOI 10.3389/fonc.2021.658004; PMC PMC8155542 (open access)
@@ -401,7 +390,7 @@ Abstract: FLASH radiotherapy has emerged as a treatment technique with great pot
 
 ---
 
-## 37. Re: Differential impact of FLASH versus conventional dose rate irradiation: Spitz et al.
+## 36. Re: Differential impact of FLASH versus conventional dose rate irradiation: Spitz et al.
 Authors: Koch CJ
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2019)
 Identifiers: PMID 31431380; DOI 10.1016/j.radonc.2019.07.004
@@ -412,7 +401,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 38. Ultrahigh Dose-rate Radiotherapy: Next Steps for FLASH-RT.
+## 37. Ultrahigh Dose-rate Radiotherapy: Next Steps for FLASH-RT.
 Authors: Harrington KJ
 Journal: Clinical cancer research : an official journal of the American Association for Cancer Research (2019)
 Identifiers: PMID 30093447; DOI 10.1158/1078-0432.CCR-18-1796

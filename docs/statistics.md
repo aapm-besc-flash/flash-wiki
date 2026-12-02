@@ -1,7 +1,7 @@
 # Statistics
 
-Corpus generated **2026-11-01** — **1,278** curated FLASH-RT records,
-**686** with open-access full text.
+Corpus generated **2026-12-02** — **1,303** curated FLASH-RT records,
+**699** with open-access full text.
 
 ## Publications per year
 ![Per year](assets/per_year.png)

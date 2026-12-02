@@ -25,6 +25,537 @@ KW  - FLASH:Radiobiology
 ER  - 
 
 TY  - JOUR
+TI  - FLASH Radiotherapy: A Paradigm Shift in Radiation Oncology from Physical to Biological Precision.
+AU  - Yuan R
+AU  - Li H
+AU  - Lv S
+AU  - Xu Z
+AU  - Yang W
+AU  - Zhang Y
+AU  - Meng W
+AU  - Guo J
+AU  - Lu Y
+AU  - Peng L
+AU  - Luo F
+AU  - Peng X
+PY  - 2026
+JO  - Cancer letters
+AB  - FLASH radiotherapy (FLASH-RT) delivers radiation at ultra-high dose rates within milliseconds and has shown context-dependent normal-tissue sparing while generally maintaining tumor responses comparable to those observed with conventional dose-rate radiotherapy in selected preclinical models. This review provides a comprehensive synthesis of current evidence spanning physical, biological, and translational aspects of FLASH-RT. We first trace the historical development and modern revival of the field and examine the progress of electron, proton, photon, and very-high-energy electron platforms, including the critical beam parameters governing FLASH triggering. We then evaluate proposed biological mechanisms, including radiolytic oxygen depletion, free radical recombination, DNA damage and repair responses, mitochondrial preservation, ferroptosis-related redox regulation, and immune modulation, and discuss their respective levels of experimental support. Evidence for the FLASH effect is reviewed across in vitro, preclinical in vivo, and early clinical studies, with attention to negative and context-dependent findings. Emerging evidence from transcriptomic, lipidomic, metabolomic, and mitochondrial studies is reviewed to illustrate model-specific biological responses to FLASH-RT, while recognizing that an integrated causal multi-omics framework has not yet been established. Finally, we discuss knowledge gaps, translational challenges, the synergistic potential of combining FLASH-RT with immunotherapy, and the potential to reduce radiation-induced normal-tissue complications. Although FLASH-RT holds substantial promise, adequately powered randomized clinical trials remain essential to validate its therapeutic advantage.
+DO  - 10.1016/j.canlet.2026.219004
+AN  - 43113006
+UR  - https://pubmed.ncbi.nlm.nih.gov/43113006/
+KW  - FLASH:Reviews & Consensus
+KW  - FLASH:Radiobiology
+KW  - FLASH:Modeling & Mechanisms
+KW  - FLASH:Clinical & Translational
+KW  - FLASH:Physics & Dosimetry
+ER  - 
+
+TY  - JOUR
+TI  - Monte Carlo simulations as the cornerstone of next-generation patient-specific quality assurance in particle therapy.
+AU  - Grevillot L
+PY  - 2026
+JO  - Frontiers in oncology
+AB  - Phantom-based Patient-Specific QA (PSQA) methods are resource-intensive and lack sensitivity, especially for Intensity Modulated Particle Therapy (IMPT) with steep dose gradients. To address these challenges, the European Particle Therapy Network (EPTN/ESTRO) has developed guidelines for phantom-less PSQA methods, including Monte Carlo (MC)-based Independent Dose Calculation (IDC) and log file-based QA. Although IDC can be standardized across clinics, the quality and availability of machine log files vary significantly by vendor, underscoring the need for manufacturers to standardize log file information and accessibility for the user community. Rapid Particle Therapy (PT) advancements (e.g. Linear Energy Transfer (LET) painting, Particle Arc Therapy (PAT), Multi-Ion Therapy (MIT), FLASH, Spatially Fractionated Radiation Therapy (SFRT), etc.) are reshaping established treatment paradigms. The future prescription may include not only dose, but also LET, dose rate, spatial dose modulation and biological information. Once treatment quality depends on quantities that cannot be measured in patient-specific phantoms, computational verification becomes unavoidable. To ensure the safe integration of these innovations, MC-based PSQA becomes essential, releasing machine and human resources, providing more time for patient treatment and substantially reducing the ecological impact of PSQA.
+DO  - 10.3389/fonc.2026.2007889
+AN  - 43100638
+UR  - https://pubmed.ncbi.nlm.nih.gov/43100638/
+KW  - FLASH:Modeling & Mechanisms
+KW  - FLASH:Treatment Planning & Optimization
+ER  - 
+
+TY  - JOUR
+TI  - A multi-scale extension of the oxygen effect-incorporated stochastic microdosimetric kinetic model for FLASH radiotherapy: unifying radiochemical pathways and macroscopic inter-track saturation.
+AU  - Yagi M
+AU  - Minami K
+AU  - Gan JK
+AU  - Fu K
+AU  - Lim W
+AU  - Chua CGA
+AU  - Lew KS
+AU  - Koh CWY
+AU  - Master Z
+AU  - Wibawa A
+AU  - Yeap PL
+AU  - Lee JCL
+AU  - Park SY
+AU  - Shimizu S
+AU  - Tan HQ
+PY  - 2026
+JO  - Physics in medicine and biology
+AB  - Objective This study aims to develop a unified biophysical framework to resolve prevailing paradoxes in FLASH radiotherapy, including normoxic protection, high-LET sparing, and phenotypic variability, which macroscopic radiochemical models cannot consistently explain.&#xD;Approach We established the Multi-Scale Oxygen effect-incorporated Stochastic Microdosimetric Kinetic (MS-OSMK) model utilizing an Event-by-Event formalism. This framework integrates radiolytic oxygen depletion (ROD, characterized by depletion rate g), radical recombination (RR), and introduces a novel macroscopic inter-track saturation mechanism (threshold D_"sat" ). Model parameters were optimized via global simultaneous fitting to clonogenic survival datasets. A rigorous ablation study employing the Akaike Information Criterion (AIC) and newly developed phase-space visualizations, namely sparing advantage and mechanistic contribution maps, was conducted to isolate specific drivers.&#xD;Main results The comprehensive MS-OSMK model achieved the lowest AIC, statistically validating the necessity of integrating physical and chemical pathways. Contribution maps revealed profound phenotypic dependence: protection in low-metabolic HDF cells (g=0.00 "mmHg\/Gy" ) was strictly governed by oxygen-independent physical saturation (D_"sat" =8.2 "Gy" ), whereas highly oxidative HSG cells (g=2.00 "mmHg\/Gy" ) were driven by a robust ROD-saturation synergy (D_"sat" =1.7 "Gy" ). Furthermore, advantage maps visually quantified that significant normoxic sparing mathematically necessitates dual thresholds: ultra-high dose rates and large fractional doses (≧10 "Gy" ). By decoupling intra-track overkill from macroscopic saturation, the model successfully resolved the high-LET paradox.&#xD;Significance The MS-OSMK model provides a robust computational foundation that resolves major FLASH paradoxes without non-physical parameterization. It reveals that the FLASH effect is not a universal "normal-tissue advantage" but a highly dynamic, phenotype-dependent synergy of physical and chemical mechanisms, thereby establishing a rigorous theoretical basis for future clinical translation.
+DO  - 10.1088/1361-6560/aec757
+AN  - 43097727
+UR  - https://pubmed.ncbi.nlm.nih.gov/43097727/
+KW  - FLASH:Modeling & Mechanisms
+KW  - FLASH:Physics & Dosimetry
+KW  - FLASH:Radiobiology
+KW  - FLASH:Clinical & Translational
+ER  - 
+
+TY  - JOUR
+TI  - FLASH Radiotherapy and Cognitive Preservation: Mechanisms of Brain Protection After Whole-Brain Irradiation.
+AU  - Hernández-Cerón M
+AU  - González-Guevara E
+AU  - Franco-Pérez J
+PY  - 2026
+JO  - Medical sciences (Basel, Switzerland)
+AB  - FLASH radiotherapy (FLASH-rt) is an emerging cancer treatment approach that has shown promising normal-tissue-sparing effects in preclinical studies. This is particularly relevant for whole-brain irradiation, in which conventional radiotherapy (CONV-rt) can produce long-term cognitive deficits. This narrative review summarizes preclinical evidence on the cognitive-sparing effects of FLASH-rt following whole-brain irradiation and examines the neurobiological mechanisms that may underlie these effects. Recent studies indicate that FLASH-rt preserves declarative memory in rodents following both single-dose and fractionated irradiation. Compared with CONV-rt, FLASH-rt is associated with reduced oxidative stress, attenuated neuroinflammation, and preservation of neurogenesis and synaptic plasticity. Together, these findings suggest that FLASH-rt's cognitive-sparing effects may result from coordinated attenuation of multiple pathways involved in radiation-induced brain injury. Understanding how these mechanisms interact may clarify FLASH-rt's potential to reduce radiation-induced cognitive dysfunction while maintaining effective tumor control.
+DO  - 10.3390/medsci14070701
+AN  - 43091341
+UR  - https://pubmed.ncbi.nlm.nih.gov/43091341/
+KW  - FLASH:Reviews & Consensus
+KW  - FLASH:Radiobiology
+ER  - 
+
+TY  - JOUR
+TI  - Advances in Radiotherapy for Glioblastoma and IDH-Mutant High-Grade Astrocytoma: A Biological and Mechanistic Perspective.
+AU  - Fekrmandi F
+AU  - Chakravarti A
+PY  - 2026
+JO  - Cancers
+AB  - Glioblastoma (GBM) and IDH-mutant high-grade astrocytoma remain therapeutically challenging. Historical GBM chemoradiation trials reported median overall survival of approximately 15-17 months; contemporary outcomes vary with molecular features, patient selection, and additional therapies. The 60 Gy in 30 fractions partial-brain regimen remains the reference standard for fit patients with newly diagnosed GBM. This narrative review examines radiotherapy based on its underlying biology, distinguishing GBM from IDH-mutant astrocytoma under the WHO molecular framework. It links DNA damage, cell-death programs, and radiation-induced immune signaling to the treatment response and DNA repair, stemness, hypoxia, and the microenvironment to resistance. These mechanisms motivate DNA-damage-response inhibitors, molecularly matched radiosensitizers, and immunotherapy combinations. Tumor treating fields are considered as an adjunctive non-ionizing modality. Proton therapy, FLASH, and MRI-guided adaptive radiotherapy are evaluated for their rationale and normal-tissue effects. Neurocognitive injury is discussed alongside the limitations of proposed hippocampal-sparing objectives. Personalization requires molecular selection and mechanism-matched treatment, with the clinical validation of benefits beyond dosimetry or imaging alone.
+DO  - 10.3390/cancers18223698
+AN  - 43088227
+UR  - https://pubmed.ncbi.nlm.nih.gov/43088227/
+KW  - FLASH:Reviews & Consensus
+KW  - FLASH:Radiobiology
+KW  - FLASH:Physics & Dosimetry
+KW  - FLASH:Modeling & Mechanisms
+ER  - 
+
+TY  - JOUR
+TI  - X-ray FLASH: Technologies, evidence and challenges to translation.
+AU  - Brown KH
+AU  - Ghita-Pettigrew M
+AU  - McDowell MP
+AU  - McIvor MP
+AU  - Moss DY
+AU  - Kerr BN
+AU  - McMahon SJ
+AU  - Butterworth KT
+PY  - 2026
+JO  - The British journal of radiology
+AB  - The FLASH effect describes the unique radiobiological advantages of ultra-high dose rate (UHDR) exposures in widening the therapeutic window by reducing normal tissue complications while maintaining tumour control. Since 2014, there has been renewed interest in responses to UHDR exposures with many studies demonstrating the FLASH effect in a range of preclinical models using proton and electron sources. In comparison, fewer studies have reported the FLASH effect in response to X-rays due to the challenges of achieving UHDR X-rays. However, several recent innovations have enabled more widespread access to UHDR X-ray sources providing evidence for the X-ray FLASH effect. In this review, we provide an update on recent developments in UHDR X-ray technologies, evaluate current preclinical evidence supporting the X-ray FLASH effect and discuss the challenges and considerations for future translation.
+DO  - 10.1093/bjr/tqag289
+AN  - 43082239
+UR  - https://pubmed.ncbi.nlm.nih.gov/43082239/
+KW  - FLASH:Radiobiology
+ER  - 
+
+TY  - JOUR
+TI  - In silicofeasibility and robustness evaluation of a single-spot proton Bragg peak FLASH platform for small-animal irradiation using a generalised 3D-printed bolus.
+AU  - de Koster RJC
+AU  - Gunawan JP
+AU  - Barazzuol L
+AU  - van Goethem MJ
+AU  - Coppes RP
+AU  - Gerbershagen A
+AU  - Both S
+PY  - 2026
+JO  - Physics in medicine and biology
+AB  - Objective.FLASH radiotherapy has shown potential to reduce normal tissue toxicity while maintaining tumour control, motivating the development of clinical delivery strategies. However, most preclinical proton FLASH studies rely on transmission beams or spread-out Bragg peaks, which do not reflect conformal clinical dose distributions. This work aims to develop and evaluate an irradiation setup for ultra-high dose-rate Bragg peak proton delivery to orthotopic mammary tumours in mice, employable in image-guided research rooms powered by clinical cyclotrons.Approach.We built a simulation framework (Python + TOPAS) to assess a single-spot, ablative configuration comprising a copper degrader, collimator, and generalised (3D-printed) bolus. Performance was investigated on a Phantom Mice Cohort (N= 6) using personalised boluses and a real mice cohort (N= 10;µCT/PET) using a cohort-derived generalised bolus. Planning goals wereD99%,GTV= 19.0 Gy and HIGTV⩽ 1.30. Physical dose-rate feasibility was evaluated against a nominal 40 Gy s-1DRmin,skinthreshold under an assumed 500 nA beam current cap; this metric does not establish a biological FLASH effect. Robustness evaluation included 0.35 and 0.5 mm setup errors and ±3% range uncertainties.Main results.Simulated plans met target and heterogeneity goals across cohorts, with the 40 Gy s-1DRmin,skincriterion met under the assumed beam current conditions (Dmean,skin≈ 18.5-19.3 Gy). The modelled dose-rate criterion was met below the 500 nA beam current limit in both cohorts. Under the evaluated 0.35 mm setup and ±3% range uncertainties, the reduction inD99%,GTVremained within 3% for nine of ten real mouse cases. The generalised bolus achieved the simulated dosimetric performance across ten anatomically distinct mice; applicability to independent cohorts remains unestablished.Significance.Thisin silicoevaluation supports the simulated dosimetric and physical dose-rate feasibility of conformal Bragg peak proton delivery in small animals using a generalised bolus. The presented framework enables further development in image-guided proton research facilities, forming a strong basis for experimental validation and commissioning towardin situsmall-animal studies.
+DO  - 10.1088/1361-6560/aec530
+AN  - 43063603
+UR  - https://pubmed.ncbi.nlm.nih.gov/43063603/
+KW  - FLASH:Radiobiology
+KW  - FLASH:Modeling & Mechanisms
+KW  - FLASH:Physics & Dosimetry
+KW  - FLASH:Beam Delivery & Technology
+KW  - FLASH:Treatment Planning & Optimization
+ER  - 
+
+TY  - JOUR
+TI  - Multi-beam FLASH-RT preserves skin sparing and reveals novel tissue oxygen dynamics in a murine model.
+AU  - Narita C
+AU  - Willy K
+AU  - Gunn J
+AU  - Ilina A
+AU  - Hunter DI
+AU  - Cao X
+AU  - Bruza P
+AU  - Gladstone DJ
+AU  - Pogue BW
+PY  - 2026
+JO  - Physics in medicine and biology
+AB  - Objective. The goal of this project was to investigate whether the FLASH skin-sparing effect is preserved across multi-beam ultra-high-dose-rate (UHDR) deliveries and to characterize the accompanyingin vivotissue oxygen dynamics near a 5-second total treatment window previously shown to maintain sparing.Approach.Mice were irradiated at three dose levels (23.6, 25.2, and 25.9 Gy) across five experimental groups: single-beam UHDR, two-beam UHDR, six-beam UHDR, twelve-beam UHDR, and conventional dose rate (CDR). To evaluate normal tissue toxicity, a skin damage cohort was monitored photographically for four weeks post-irradiation, with acute reactions evaluated by a trained observer. In a separate cohort, real-time tissue oxygenation (pO2) was tracked via a fiber-optic phosphorometer using the phosphorescent probe Oxyphor PtG4 to evaluate physiological kinetics independently of the longitudinal toxicity study.Main results.The FLASH skin-sparing effect was statistically indistinguishable for all experimentally tested UHDR configurations at the 23.6 Gy and 25.2 Gy dose levels. Mixed-effects regression analysis demonstrated that all four UHDR groups developed significantly lower skin toxicity scores compared to the CDR group (p< 0.05). At the highest dose level (25.9 Gy), no significant differences were observed among any radiation groups, which was attributed to a saturation effect of the visual skin score assay at severe damage thresholds.In vivooximetry showed that tissue oxygen resupply accelerated during UHDR treatment, driven by localized concentration gradients and amplified post-RT by acute biological mechanisms.Significance. This study represents a promising step toward UHDR multi-beam delivery, a prerequisite for clinical conformal treatment planning. Multiple UHDR beams delivered within five seconds provide a statistically indistinguishable degree of normal tissue sparing as a single UHDR beam. Furthermore, the observed tissue oxygen dynamics reveal an acute biological response potentially unique to UHDR delivery, shedding light on a novel physiological component of the FLASH mechanism.
+DO  - 10.1088/1361-6560/aec4b7
+AN  - 43056861
+UR  - https://pubmed.ncbi.nlm.nih.gov/43056861/
+KW  - FLASH:Radiobiology
+KW  - FLASH:Treatment Planning & Optimization
+ER  - 
+
+TY  - JOUR
+TI  - Ultrahigh-Dose-Rate Radiation Therapy Spares Lymphocytes and Increases T cell Infiltration in Human Papillomavirus-Positive Tumors.
+AU  - Saenz FR
+AU  - Velasquez B
+AU  - Waldrop T
+AU  - Aguilar E
+AU  - Cox KR
+AU  - Delahoussaye A
+AU  - Laberiano-Fernandez C
+AU  - Clemente LC
+AU  - Connell L
+AU  - Mims N
+AU  - Neill D
+AU  - Parra ER
+AU  - Clise-Dwyer K
+AU  - Schüler E
+AU  - Spiotto MT
+PY  - 2026
+JO  - Advances in radiation oncology
+AB  - PURPOSE: Radiation therapy (RT) delivered at conventional dose rates (CONV RT) can both stimulate antitumor immune responses and inhibit them by depleting circulating lymphocytes. Given the observed normal tissue sparing associated with ultrahigh-dose-rate (FLASH) RT, we hypothesized that it may protect lymphocytes while increasing the immunogenicity of human papillomavirus (HPV)-positive tumors. METHODS AND MATERIALS: We irradiated HPV-positive cancer cell lines, TC-1 and mEER, in vitro with either FLASH RT or CONV RT and assessed immunogenic messenger RNA and protein expression; we also irradiated tumors in syngeneic C57BL/6 mice with 27 Gy in 3 fractions with FLASH RT or CONV RT and assessed changes in lymphocyte populations. RESULTS: Both cell lines showed upregulation of Calr, Hmgb1, and cGAS-STING family members after FLASH RT but not after CONV RT in vitro. In tumor-bearing mice treated with FLASH-RT, tumor-draining lymph nodes had greater numbers of CD8+ T cells (1.7 × 104 vs 0.8 × 104 CONV RT; P < .001) and CD4+ T cells (2.3 × 104 vs 1.2 × 104 CONV RT; P < .001). FLASH RT was also associated with an increased number of antigen-experienced CD44+CD62LloCD8+ and CD4+ lymphocytes. In irradiated tumors, FLASH RT was associated with increased CD8+ tumor-infiltrating lymphocytes, increased program cell death protein 1 (PD-1) expression on these lymphocytes, and increased programmed death-ligand 1 expression on macrophages. Compared with CONV RT, FLASH RT spared antigen-experienced effector-like T cells in tumors and in tumor-draining lymph nodes, but showed higher intratumoral CD8+ T cell counts with increased checkpoint inhibitor PD-1 expression. CONCLUSIONS: These results indicate that FLASH RT preserves lymphocyte numbers while maintaining radiation-induced immunogenic signaling, suggesting that FLASH RT supports antitumor responses in HPV-positive cancer models. This response may be further amplified by combining FLASH RT with immune checkpoint blockade.
+DO  - 10.1016/j.adro.2026.102138
+AN  - 43054448
+UR  - https://pubmed.ncbi.nlm.nih.gov/43054448/
+KW  - FLASH:Radiobiology
+ER  - 
+
+TY  - JOUR
+TI  - Cardio-immune crosstalk in novel radioimmunotherapy: implications for tumor immune remodeling, radiosensitization, and cardiac safety.
+AU  - Quan Y
+AU  - Zhang B
+AU  - Xie P
+AU  - Zhang Y
+PY  - 2026
+JO  - Frontiers in cell and developmental biology
+AB  - Emerging radiotherapy modalities are reshaping cancer treatment by combining improved physical dose delivery with distinct immunobiological effects. FLASH radiotherapy, boron neutron capture therapy, spatially fractionated/lattice radiotherapy, proton and carbon-ion radiotherapy, and immunomodulatory stereotactic body radiotherapy can promote immunogenic cell death, innate immune sensing, antigen presentation, and effector lymphocyte responses, but may also induce checkpoint signaling, suppressive myeloid programs, regulatory T-cell activity, and other mechanisms of adaptive radioresistance. As these approaches are increasingly integrated with immunotherapy, their therapeutic window should be defined not only by tumor control but also by immune-mediated effects in normal tissues. This review focuses on cardio-immune crosstalk as an underexplored dimension of novel radioimmunotherapy, particularly in thoracic malignancies. We discuss how pathways that support tumor radiosensitization-including cGAS-STING-type I interferon signaling, myeloid-stromal remodeling, and checkpoint-regulated T-cell activation-may also perturb cardiac immune homeostasis after cardiac radiation exposure and systemic immune activation. We further examine how radiation modality, spatial dose distribution, dose rate, and cardiac substructure exposure may modify this balance. Direct characterization of cardiac immune responses remains limited for several emerging radiotherapy modalities, highlighting an important translational gap. Finally, we propose an integrated tumor-blood-heart framework combining tumor-response biomarkers, systemic immune profiling, and markers of cardiac vulnerability for future risk stratification and longitudinal assessment. This framework is conceptual and requires prospective clinical validation. Defining tissue-specific immune responses may help optimize novel radioimmunotherapy to maximize durable antitumor immunity while preserving cardiovascular safety.
+DO  - 10.3389/fcell.2026.2000685
+AN  - 43047822
+UR  - https://pubmed.ncbi.nlm.nih.gov/43047822/
+KW  - FLASH:Reviews & Consensus
+KW  - FLASH:Radiobiology
+KW  - FLASH:Modeling & Mechanisms
+ER  - 
+
+TY  - JOUR
+TI  - A condensed matter inspired framework for the FLASH effect in radiotherapy.
+AU  - Shvydka D
+AU  - Karpov V
+AU  - Gupta N
+PY  - 2026
+JO  - Medical physics
+AB  - BACKGROUND: The FLASH radiation treatment utilizes ultra-high dose rates (UHDR) with short exposure times, while exhibiting a unique feature of reduced damage to healthy tissues (sparing effect). FLASH physics remains unknown. PURPOSE: To develop a quantitative bio-physical model of FLASH radiation treatment. METHODS: We explore a two-phase system of cancer inclusions embedded in a healthy host. The important morphological difference between the phases is that the cancer phase is structurally disordered, while the healthy host material is more organized. Correspondingly, the recombination times for radiation generated charge carriers are much shorter in the cancer phase than in the normal tissue host phase. RESULTS: In the host material, the nonequilibrium charge density under UHDR can be high enough to form electron-hole liquid suppressing generation of active radicals; hence, sparing effect. A disordered tumor phase renders channels producing radicals capable of cells destruction. The FLASH thresholds for dose and dose rates are predicted. CONCLUSIONS: The proposed two-phase model provides quantitative description of FLASH radiation treatment.
+DO  - 10.1002/mp.70764
+AN  - 43040609
+UR  - https://pubmed.ncbi.nlm.nih.gov/43040609/
+KW  - FLASH:Radiobiology
+KW  - FLASH:Clinical & Translational
+KW  - FLASH:Physics & Dosimetry
+KW  - FLASH:Modeling & Mechanisms
+ER  - 
+
+TY  - JOUR
+TI  - Optimization and Performance Assessment of a Low-Dose Alanine Electron Paramagnetic Resonance Dosimetry Procedure for Potential Application in Electron Beam FLASH Radiotherapy.
+AU  - Sebinanyane B
+AU  - Gryczka U
+AU  - Kureba CO
+AU  - Hillhouse GC
+AU  - Sterniczuk A
+AU  - Walo M
+PY  - 2026
+JO  - Molecules (Basel, Switzerland)
+AB  - Alanine Electron Paramagnetic Resonance (EPR) is an established reference and transfer dosimetry method in high-dose applications, valued for its high accuracy and long-term stability. However, it exhibits increased uncertainties for doses below 10 Gy, where the Signal-to-Noise Ratio (SNR) is reduced. This work presents the optimization and performance assessment of an alanine EPR measurement procedure for quantitative dose measurements below 10 Gy using a traceable 60Co reference irradiation source under conventional irradiation conditions. The effects of pellet position within the resonant cavity, number of pellets measured simultaneously, microwave power, modulation amplitude, and acquisition time were systematically investigated. The optimized procedure used a two-pellet configuration positioned at a cavity holder control screw length of 9 mm, a microwave power of 1.8 mW, and a modulation amplitude of 0.4 mT. The total spectral acquisition time was 20 min, made of 120 s sweep time and 10 accumulated scans for a magnetic field sweep width of 2 mT. Although consistent spectral resolution was achieved at 1 Gy, exploratory measurements from 1 to 10 Gy showed an uncertainty of 15.88% (k = 2), providing a coverage probability of approximately 95%. This did not support the establishment of a reliable quantitative calibration. As such, a practical calibration range of 4-10 Gy was then established using dose points at 4, 5, 6, 8, and 10 Gy and verified at 4.5, 7.0, and 9.0 Gy, with absolute percentage dose differences ranging from 0.00 to 4.44%. A repeatability test assessed at 7 Gy gave a relative standard deviation of 0.77%, indicating consistent EPR response under repeated measurements for the optimized procedure. The uncertainty of measurements in the range of 4-10 Gy was determined to be 5.40%, with a coverage factor of k = 2. These findings demonstrate the performance of the optimized low-dose alanine EPR procedure over a practical range of 4-10 Gy. This supports further investigation of alanine EPR as a potential independent dosimetry method for electron beam FLASH RT studies.
+DO  - 10.3390/molecules31214029
+AN  - 43029341
+UR  - https://pubmed.ncbi.nlm.nih.gov/43029341/
+KW  - FLASH:Physics & Dosimetry
+ER  - 
+
+TY  - JOUR
+TI  - Ferroptosis-Mediated Radiosensitization in Glioblastoma: Preclinical Insights and Translational Opportunities.
+AU  - Gilbert OE
+AU  - Fowler HF
+AU  - Madarapu A
+AU  - Reed ME
+AU  - Fahim AD
+AU  - John S
+AU  - Shen CJ
+AU  - Higgins DMO
+PY  - 2026
+JO  - International journal of molecular sciences
+AB  - Glioblastoma (GBM) remains the most common and most aggressive primary malignant brain tumor in adults, and despite maximal safe resection with adjuvant radiotherapy (RT) and temozolomide (TMZ), median overall survival remains 12-15 months with near-universal recurrence. Ferroptosis, an iron-dependent form of regulated cell death driven by the accumulation of lipid peroxides, has emerged as a distinctive vulnerability in GBM, whose iron-avid phenotype, polyunsaturated fatty acid-rich milieu, and high oxygen consumption create a permissive substrate for lipid peroxidation. In this review, we synthesize preclinical evidence positioning ferroptosis as a determinant of GBM radiosensitivity and evaluate strategies to exploit it. We first outline core ferroptosis biology and GBM-specific modifiers of ferroptotic susceptibility, including TFR1-mediated iron import, grade-dependent glutathione peroxidase 4 (GPX4) expression, acyl-coenzyme A synthetase long-chain family member 4 (ACSL4) levels, transsulfuration, NRF2, p53, non-coding RNAs, and the relative resistance of mesenchymal tumors and glioma stem cells. We then examine mechanisms of radiation-induced ferroptosis, in which RT upregulates ACSL4 and depletes glutathione (GSH) while simultaneously provoking adaptive responses that induce the cystine transporter solute carrier family 7 member 11 (SLC7A11) and GPX4, alongside hypoxia-, IFI16/HMOX1-, and lncRNA-mediated programs that sustain radioresistance, noting that recurrent tumors display a ferroptosis-primed profile after chemoradiation. Radiosensitization strategies are reviewed across pharmacologic ferroptosis inducers (classes I-IV), repurposed agents, NRF2 inhibition, genetic targeting of ferroptosis mediators, and blood-brain barrier-penetrant nanoplatforms that couple iron delivery, high-Z radiation deposition, and antioxidant disruption. We further address the immunologic consequences of ferroptosis within the immunosuppressive GBM microenvironment, the countervailing problem of radiation-induced brain injury and candidate neuroprotective approaches, the potential convergence of FLASH RT with iron-dependent differential sparing, and comparative evidence of ferroptosis-RT synergy in other treatment-resistant malignancies. Finally, we appraise candidate biomarkers and ferroptosis-related gene signatures, and close by addressing open questions and current translational hurdles facing the field.
+DO  - 10.3390/ijms27219505
+AN  - 43027756
+UR  - https://pubmed.ncbi.nlm.nih.gov/43027756/
+KW  - FLASH:Reviews & Consensus
+KW  - FLASH:Radiobiology
+ER  - 
+
+TY  - JOUR
+TI  - Data-driven evaluation of quantitative metrics and models for normal-tissue sparing in FLASH radiotherapy.
+AU  - Hecker Á
+AU  - Fix MK
+AU  - Manser P
+AU  - Poulsen PR
+AU  - Moeckli R
+AU  - Böhlen TT
+PY  - 2026
+JO  - Physics in medicine and biology
+AB  - OBJECTIVE: Preclinical studies demonstrated that ultrahigh dose rate (UHDR) irradiation can spare normal tissue compared to conventional dose rate (CDR) irradiation while maintaining tumor control. However, the conditions and magnitude of that FLASH sparing remain uncertain, limiting clinical translation. Most proposed metrics and models for predicting FLASH sparing lack rigorous experimental validation. This study systematically benchmarks them against extensive in vivo data. APPROACH: Normal tissue toxicity electron and proton data comparing CDR and UHDR irradiations were compiled from murine skin, gut, and zebrafish studies. The dataset encompassed single-fraction, fractionated, dose-rate scan, and split-dose experiments.Isoeffective dose ratios were derived, referred to as FLASH-modifying factors (FMF).Metrics exhibiting the strongest correlations with experimental data were identified and used to model FMF via empirical transition functions. Model performance was compared for two metric-based models established in this work and proposed models from literature, including the FLASH effectiveness and equilibrium state dynamics (ESD) models. MAIN RESULTS: FMF correlated stronger with fractional dose (Spearman's ρ ≈ -0.64) than with total dose (ρ ≈ -0.11), following a piecewise-linear dependence in terms of FMF-weighted dose versus dose. Among the investigated temporal dose delivery metrics, mean and pencil beam scanning (PBS) dose rates showed the strongest correlations (ρ ≈ -0.75 to -0.80) and the associated FMF values were well captured by exponential relationships. Metrics such as dose-averaged dose rate and UHDR-contribution did not account for loss of FLASH sparing due to delivery pauses. The ESD model provided a more accurate description of FMF than metric-based models or the FLASH-effectiveness model. SIGNIFICANCE: Among the assessed metrics, fractional dose combined with mean or PBS dose rate best captured FLASH-induced normal-tissue sparing, while ESD models provided the highest descriptive accuracy across all evaluated datasets. Validating FLASH metrics and models is essential to standardize FLASH treatment planning, inform delivery system design, and enable optimized clinical translation.
+DO  - 10.1088/1361-6560/aec215
+AN  - 43024961
+UR  - https://pubmed.ncbi.nlm.nih.gov/43024961/
+KW  - FLASH:Radiobiology
+KW  - FLASH:Treatment Planning & Optimization
+KW  - FLASH:Beam Delivery & Technology
+KW  - FLASH:Clinical & Translational
+ER  - 
+
+TY  - JOUR
+TI  - Feasibility of ESR measurements in living zebrafish embryos following conventional and ultra-high dose rate irradiation.
+AU  - Pehlivan J
+AU  - Govorukhin A
+AU  - Brand M
+AU  - Hans S
+AU  - Horst F
+AU  - Jäkel O
+AU  - Leichtle D
+AU  - Lessmann E
+AU  - Pawelke J
+AU  - Zöller D
+AU  - Holzapfel B
+AU  - Beyreuther E
+PY  - 2026
+JO  - Physics in medicine and biology
+AB  - Objective.The FLASH effect has been reported to reduce normal tissue toxicity while maintaining tumour control, yet the underlying mechanisms remain incompletely understood. Radiochemical processes, including oxygen-dependent radical reactions, have been proposed as potential contributors. To support future investigations of these processes, this feasibility and method-development study aimed to establish an electron spin resonance (ESR) workflow for detecting radical signals in living zebrafish embryos (ZFE) following conventional dose rate (CDR) and ultra-high dose rate (UHDR) electron irradiation, and to assess its compatibility with subsequent biological endpoint assessment.Approach.A nitroxide spin probe was used to quantify radical formation in irradiated E3 medium and living ZFE exposed to both radiation qualities under two different oxygenation conditions. In parallel, survival, hatching, body length, eye diameter, pericardial oedema, and spine curvature were assessed to evaluate biological radiation effects. Potential influences of spin probe exposure and the complete ESR workflow on ZFE development were analysed separately.Main results.ESR measurements in E3 medium reproduced previously reported dose-rate- and oxygen-dependent differences in radical formation. In ZFE, radical signals could be reliably detected under the applied experimental conditions, demonstrating the feasibility of ESR measurements in living embryos. Exploratory comparisons revealed no statistically significant differences in ZFE ESR signals between CDR and UHDR irradiation. Neither spin probe exposure nor ESR measurements resulted in significant effects on survival, growth, or structural abnormalities. Under hypoxic conditions, significant healthy tissue sparing of UHDR relative to CDR irradiation was observed for body length and eye diameter, whereas no significant effect was detected under physioxic conditions.Significance.These findings demonstrate the feasibility of ESR measurements in living ZFE and support their application in future studies investigating the relationship between radical formation and biological radiation effects.
+DO  - 10.1088/1361-6560/aec216
+AN  - 43024954
+UR  - https://pubmed.ncbi.nlm.nih.gov/43024954/
+KW  - FLASH:Radiobiology
+KW  - FLASH:Modeling & Mechanisms
+KW  - FLASH:Clinical & Translational
+ER  - 
+
+TY  - JOUR
+TI  - An evaluation of Geant4-DNA early radiochemical yields.
+AU  - Paillet A
+AU  - Tran HN
+AU  - Zein S
+AU  - Fattori S
+AU  - Okada S
+AU  - Ramos-Méndez JR
+AU  - Anh LT
+AU  - Ivantchenko V
+AU  - Emfietzoglou D
+AU  - Kyriakou I
+AU  - Incerti S
+PY  - 2026
+JO  - Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB)
+AB  - PURPOSE: To evaluate Geant4-DNA for the simulation of radiochemical yields in liquid water up to 1µs after irradiation, for incident electrons, protons and alpha particles beams in the keV-MeV kinetic energy range. METHODS: Simulations of radiochemical yields are presented as a function of time for electrons and as a function of the beam parameter MZ2/E for protons and alpha particles. They use the "chem6" and "UHDR" reference examples available in Geant4 version 11.4.0 (December 2025). The impact of physics, chemistry and time step models is investigated, and quantitatively compared to experimental data. RESULTS: The option 4 physics constructor shows better plausibility for the simulation of G-values versus time and G-values versus MZ2/E. The option 3 chemistry constructor shows a global better agreement with experimental data. The micro/mesoscopic "UHDR" example is able to reproduce "chem6" results for simulations up to 1µs. CONCLUSION: It remains difficult to clearly favor one physics or chemistry model over another because of the dispersion of experimental radiolysis data at short times. We recommend continuing experimental radiolysis measurements to help benchmark simulations.
+DO  - 10.1016/j.ejmp.2026.107214
+AN  - 43019649
+UR  - https://pubmed.ncbi.nlm.nih.gov/43019649/
+KW  - FLASH:Modeling & Mechanisms
+ER  - 
+
+TY  - JOUR
+TI  - Tissue microvascular dynamics as a functional imaging biomarker of the FLASH effect in radiotherapy.
+AU  - Demidov VV
+AU  - Cao X
+AU  - Ashraf MR
+AU  - Rahman M
+AU  - Demidova O
+AU  - Zhang R
+AU  - Williams BB
+AU  - Gladstone DJ
+AU  - Jarvis LA
+AU  - Hoopes PJ
+AU  - Pogue BW
+PY  - 2026
+JO  - Scientific reports
+AB  - Ultra-high dose rate radiotherapy (UHDR) has shown promise in reducing normal tissue damage (the so-called FLASH effect) compared to conventional dose-rate irradiation (CDR), while maintaining tumor control. However, the spatiotemporal dynamics underlying this effect remain incompletely characterized in vivo, particularly in studies relying on endpoint or sparsely sampled measurements. In this study, we used optical coherence tomography (OCT) to perform dense longitudinal imaging of epidermal and microvascular responses following single-fraction irradiation of mouse thighs with CDR and UHDR. OCT enabled simultaneous, non-invasive quantification of epidermal thickness and vascular volume density (VVD), with histological correlation. At 20 Gy, CDR induced a transient increase in VVD, followed by a reduction and incomplete recovery, whereas UHDR produced a more controlled response, with stabilization near baseline by week 25. At 30 Gy, CDR resulted in a marked reduction in angiographic signal, with partial recovery, whereas UHDR showed a more gradual decline followed by a restoration toward baseline. At both doses, UHDR vascular density remained significantly higher than CDR at late time points. Epidermal responses paralleled vascular dynamics: UHDR-treated skin demonstrated thicker and more organized epidermis at day 10 and greater long-term preservation. Histology confirmed improved structural integrity under UHDR compared to CDR. These results demonstrate that OCT enables longitudinal, in vivo characterization of coupled epithelial and microvascular responses to radiation and reveal distinct modality-dependent response trajectories. By capturing both structural and functional dynamics in the same tissue over time, this approach provides insight not accessible through endpoint analyses. The findings support a role for vascular dynamics in normal tissue sparing associated with UHDR irradiation and highlight OCT as a translational tool for monitoring radiation-induced tissue response.
+DO  - 10.1038/s41598-026-66601-2
+AN  - 43019218
+UR  - https://pubmed.ncbi.nlm.nih.gov/43019218/
+KW  - FLASH:Radiobiology
+ER  - 
+
+TY  - JOUR
+TI  - Dynamic range modulation via integrated universal range shifter and ridge filter: enabling simplified delivery for FLASH-enabled IMPT.
+AU  - Wang H
+AU  - Quan H
+AU  - Pang B
+AU  - Zhang Q
+AU  - Xie Q
+AU  - Tan P
+AU  - Liu X
+AU  - Lin Q
+AU  - Cai H
+AU  - Chang Y
+AU  - Zhang S
+AU  - Yang K
+AU  - Wang Z
+AU  - Yang Z
+PY  - 2026
+JO  - Physics in medicine and biology
+AB  - Objective. In proton FLASH therapy, using a transmission beam (TB) with hypofractionated doses can minimize energy layer switching interruptions to preserve FLASH effect. However, intensity-modulated proton therapy (IMPT) struggles to achieve high FLASH dose rates. This study proposes a novel system that combines universal range shifters (URSs) and universal ridge filters (URFs) to enable FLASH effect in IMPT.Approach. Water equivalent thickness optimization was first performed to determine the URS thickness relative to tumor depth, followed by URF modulation to broaden the monoenergetic Bragg peak for longitudinal target coverage. Plan optimization incorporated a spot sparsification algorithm. The proposed system using 218 MeV beams was evaluated in three anatomical sites (brain, liver, and lung tumors) for 10 cases each. Furthermore, this study evaluated the impact of hardware switching speeds and two delivery strategies: (1) bi-URS, constraining URS transitions to binary states, and (2) bi-URF, restricting URF modulation to binary configurations.Main Results. The bi-URS and TB plans achieved mean D98% of 98.30% ± 0.80% versus 98.60% ± 0.90% in brain cases, and 98.40% ± 0.50% versus 97.20% ± 1.00% in liver cases, respectively. Compared to bi-URF, the bi-URS modality significantly reduced delivery time (e.g. brain: 0.305 ± 0.09 s vs 1.031 ± 0.096 s,p< 0.001). And it demonstrated superior target conformity index (CI) (brain: 0.660 ± 0.020 and liver: 0.653 ± 0.022) compared to TB plans (brain: 0.357 ± 0.082,p <0.001 and liver: 0.479 ± 0.100,p =0.012) while maintaining high FLASH average dose rate coverage (V40 Gy/sof 87.60 ± 15.96% for brain and 91.21 ± 14.42% for liver cases) with URF 20 ms switching speed. Furthermore, it effectively spared theDmaxof hippocampus (bi-URS: 19.00 ± 5.80 Gy, TB: 37.71 ± 17.71 Gy,p= 0.041) in brain cases and the residual liverV5 Gyin liver cases (bi-URS: 27.79 ± 10.9%, TB: 68.64 ± 18.72%,p= 0.002). However, in lung cases, the CI of the bi-URS modality, while superior to that of the TB modality, remained below the clinical expectation of 0.6.Significance. The combined URS and URF delivery strategy (bi-URS) improved dose conformity of the target, and maintained high FLASH effect coverage in brain and liver cases, demonstrating its potential as a Bragg-peak pencil beam scanning approach for FLASH radiotherapy.
+DO  - 10.1088/1361-6560/aec05f
+AN  - 43008392
+UR  - https://pubmed.ncbi.nlm.nih.gov/43008392/
+KW  - FLASH:Treatment Planning & Optimization
+KW  - FLASH:Radiobiology
+KW  - FLASH:Beam Delivery & Technology
+ER  - 
+
+TY  - JOUR
+TI  - Characteristics of electrometers on ionization chamber dosimetry in ultra-high dose-rate proton beam irradiation.
+AU  - Yamada R
+AU  - Nishio T
+PY  - 2026
+JO  - Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB)
+AB  - PURPOSE: This study investigated the influence of differences in electrometers on the dosimetry of UHDR scanning proton beam irradiation. METHOD: A measurement system that combined ionization measurements using an ionization chamber and electrometers with luminescence observations of an intensifying screen was used. Proton beams were delivered to this system at various doses and dose rates, and dose-to-luminescence ratios were calculated. Performance was compared among three different electrometers: RAMTEC DUO (RAMTEC), Sakura Proof (Sakura), which are charge accumulation-type, and UNIDOS webline (UNIDOS), which is current integration-type. RESULTS: The differences between the maximum and minimum dose-to-luminescence values were 0.851 % (4 Gy) and 1.543 % (20 Gy) for the RAMTEC, 0.913 % (4 Gy) and 1.626 % (20 Gy) for the Sakura, and 1.885 % (4 Gy) and 1.672 % (20 Gy) for the UNIDOS. A comparison of the variances showed that the UNIDOS exhibited significantly larger variances at 20.0, 50.0, and 100.0 Gy/s for 4 Gy and at 124.0 and 167.0 Gy/s for 20 Gy. Regarding dose rate correlations, at 4 Gy, RAMTEC and Sakura showed a positive correlation at dose rates of 10 Gy/s or less. At 20 Gy, no difference was observed among the three electrometers for dose rates up to 50 Gy/s. However, only the UNIDOS showed a negative correlation at dose rates of 100 Gy/s or higher. CONCLUSION: Our findings suggest that current integration-type electrometers perform better with conventional dose rates, whereas charge accumulation-type electrometers allow for more stable measurements in UHDR environments.
+DO  - 10.1016/j.ejmp.2026.107221
+AN  - 43002893
+UR  - https://pubmed.ncbi.nlm.nih.gov/43002893/
+KW  - FLASH:Physics & Dosimetry
+ER  - 
+
+TY  - JOUR
+TI  - Dose-rate metrics for ionization-chamber recombination in synchrotron-based ultra-high-dose-rate proton and carbon-ion beams: application and validity of quasi-static response models.
+AU  - Charuchinda W
+AU  - Boscolo D
+AU  - Witt M
+AU  - Baumann KS
+AU  - Zink K
+AU  - Brons S
+AU  - Paz-Martín J
+AU  - Apel M
+AU  - Durante M
+AU  - Weber U
+PY  - 2026
+JO  - Zeitschrift fur medizinische Physik
+AB  - Synchrotron-based ultra-high-dose-rate (UHDR) beams exhibit spatially and temporally heterogeneous delivery, complicating the definition of dose rate relevant to ionization-chamber recombination. This study compared field-averaged dose rate (DRField), pencil-beam-scanning dose rate (DRPBS), and dose-averaged dose rate (DADR) for predicting the saturation correction factor, ks. Measurements were performed at the Heidelberg Ion-Beam Therapy Center using 274.98 MeV/u carbon-ion and 146.56 MeV proton beams under scattered and scanned delivery. Three commercial PTW ionization chambers were investigated using Boag calculations. Additionally, the chamber-specific numerical responses were evaluated for the cylindrical chambers by the self-developed transport program FICM (FLASH Ionization Chamber Model). Within the Boag model, DADR consistently produced the largest recombination correction and generally agreed more closely with measurements than DRField or DRPBS, particularly for scanned beams. For the cylindrical chambers, the transport model FICM improved the voltage dependence compared to the Boag formula, indicating that residual discrepancies were associated not only with dose-rate definition but also with the effective-gap representation of cylindrical chamber response. The quasi-static DADR approximation was most reliable when beam-intensity variations were slow relative to the chamber-response time and charge-collection efficiency remained high. Under the investigated conditions, the PTW 34045 Advanced Markus and PTW 31023 PinPoint showed the most robust behavior, whereas the larger PTW 31009 exhibited greater recombination and larger discrepancies between measured and model-predicted correction factors. DADR combined with an appropriate chamber-response model provides a practical, detector-specific framework for recombination assessment in synchrotron UHDR beams.
+DO  - 10.1016/j.zemedi.2026.10.006
+AN  - 42998949
+UR  - https://pubmed.ncbi.nlm.nih.gov/42998949/
+KW  - FLASH:Physics & Dosimetry
+KW  - FLASH:Treatment Planning & Optimization
+KW  - FLASH:Beam Delivery & Technology
+ER  - 
+
+TY  - JOUR
+TI  - Review of radiobiological dose rate effects at the edge between conventional and FLASH.
+AU  - Reimold M
+AU  - Carroll L
+AU  - Czerska K
+AU  - Golomer B
+AU  - Beyreuther E
+AU  - Sørensen BS
+AU  - Vozenin MC
+AU  - Knopf AC
+AU  - Daartz J
+AU  - Meijers A
+PY  - 2026
+JO  - Physics in medicine and biology
+AB  - The shift from passive scattering to active pencil beam scanning (PBS) in proton therapy, alongside techniques such as flattening filter-free photon therapy, has increased dose rates in clinical radiotherapy from0.4 Gy sto 0.4-35 Gy s. Meanwhile, ultra-high dose rate radiotherapy (FLASH,40 Gy s) has emerged as a novel modality that spares normal tissue while maintaining tumor control. Yet, dose rate effects within the 0.4-35 Gy srange have traditionally been considered negligible. Recent reports of unexpected necroses after proton PBS irradiations challenge this assumption, prompting a reevaluation of potential dose-rate-dependent effects in this intermediate range. This review summarizes current evidence on dose rate effects within 0.4-35 Gy s, derived from in-vivo models (including zebrafish embryos and rodents), in-vitro experiments and water radiolysis studies. Selected experimental and retrospective observations suggest that dose rates in this intermediate range may modify the biological response and, under certain conditions, increase toxicity relative to conventional reference dose rates (0.4 Gy s). The magnitude and even direction of dose rate effects appear to depend on radiation quality, total dose, temporal delivery structure, oxygenation, linear energy transfer, tissue type and biological endpoint. The observations described in this review are hypothesis-generating rather than threshold-defining, highlighting the need for further investigation in experimental conditions, preclinical models, and clinical settings.
+DO  - 10.1088/1361-6560/aebf1f
+AN  - 42994088
+UR  - https://pubmed.ncbi.nlm.nih.gov/42994088/
+KW  - FLASH:Reviews & Consensus
+KW  - FLASH:Radiobiology
+KW  - FLASH:Modeling & Mechanisms
+KW  - FLASH:Beam Delivery & Technology
+ER  - 
+
+TY  - JOUR
+TI  - Pulse-width-specific phase space modeling and reference beam characterization for UHDR electron LINAC in FLASH-RT.
+AU  - Carballeira R
+AU  - Gladstone DJ
+AU  - Willy KJ
+AU  - Von-Voigts Rhetz P
+AU  - Zhang R
+PY  - 2026
+JO  - Physics in medicine and biology
+AB  - Objective. FLASH radiotherapy requires ultra-high dose rates (UHDR) (), yet commercial treatment planning systems are currently unavailable. Monte Carlo (MC) simulation offers high transport accuracy, but full-head modeling for every setup is computationally prohibitive. This work establishes a methodology for generating pulse-width-specific phase-space files for the Mobetron UHDR (), accounting for systematic beam quality shifts observed with pulse width (PW) across theoperating range, consistent with an upstream source-level origin.Approach. Using GAMOS 6.2.0 MC simulations, voxelized dose distributions were post-processed via an iterative script to refine source-level parameters against experimental targets. Mean energy was optimized by matching phantom-measured, while energy spread was refined using surface dose and build-up gradients. Relationships derived from a mid-range applicator-aperture configuration (A6I6, a 6 cm circular aperture on the short-cone applicator) were applied across all clinical applicator-aperture configurations (2.5-10 cm diameter) to test aperture-independence. The geometric mean of experimental PWs () was evaluated as a single reference condition.Main results. Phase space files were generated across PWs and apertures. For the A6I6 reference configuration, mean energy decreased monotonically from-with PW, best described by a logarithmic model (). Energy spread increased linearly from-(). Cross-aperture validation confirmed these shifts occur upstream of collimation. Evaluating the 2.28μs reference predicted 9.30 MeV mean energy and 0.215 MeV energy spread, yieldingR50deviations ⩽ 0.41 mm at each PW and reference-vs-extreme depth-dose deviations ⩽ 1.27 mm, both within the AAPM TG-106 ±2 mm electronR50tolerance.Significance.This work provides pulse-width-specific phase-space characterization for Mobetron FLASH commissioning. Cross-validated regression models enable beam parameter prediction within, and thereference phase space streamlines routine planning while maintaining clinical accuracy.
+DO  - 10.1088/1361-6560/aebf1e
+AN  - 42994087
+UR  - https://pubmed.ncbi.nlm.nih.gov/42994087/
+KW  - FLASH:Modeling & Mechanisms
+KW  - FLASH:Beam Delivery & Technology
+KW  - FLASH:Treatment Planning & Optimization
+ER  - 
+
+TY  - JOUR
+TI  - Platinum Nanoparticle Radioenhancement is Preserved Under FLASH Very High-Energy Electron Irradiation: An in vitro Tumor Spheroid Study.
+AU  - Feghali F
+AU  - Maury P
+AU  - Schott C
+AU  - Korysko P
+AU  - Gilardi A
+AU  - Tangari G
+AU  - Farabolini W
+AU  - Ollivier J
+AU  - Vozenin MC
+AU  - Corsini R
+AU  - Lacombe S
+AU  - Porcel E
+PY  - 2026
+JO  - International journal of nanomedicine
+AB  - INTRODUCTION: Nanoparticle (NP) mediated radioenhancement has been widely studied under conventional dose rate (CDR) irradiation, but its interaction with ultra-high dose rate (UHDR) electron irradiation remains poorly explored. While conventional electron beams are limited to superficial tumors, very high-energy electrons (VHEE) enable the treatment of deep-seated tumors. However, the combination of VHEE with NPs has not yet been investigated. This study represents the first in vitro work combining UHDR irradiation, VHEE, and platinum nanoparticles (Pt NPs). Pt NPs were selected for their biocompatibility, enhanced radiation induced secondary electron emission, potential for faster renal clearance while maintaining sufficient enhanced permeability and retention, and functionalizable surface chemistry. The objectives are to evaluate and compare the radioenhancement effect of Pt NPs under CDR and UHDR irradiations using a tumor spheroid model. METHODS: Three-dimensional HeLa spheroids were incubated for 12 h with 0.5 mM Pt NPs. Pt uptake was quantified by inductively coupled plasma mass spectrometry (ICP-MS). Radioenhancement was evaluated by clonogenic assays following irradiation with VHEE (195 MeV) under CDR (~0.4 Gy/s) and UHDR (5x108 Gy/s to 8×108 Gy/s), at doses ranging from 0 to 10 Gy. Cell proliferation was assessed by Ki67 immunohistochemistry. RESULTS: Clonogenic assays demonstrated the radioenhancement effect of Pt NPs under both irradiation modalities (SERs of 19% to 22% at 2 Gy and 42% to 56% at 8 Gy, and DEF values of 1.43 to 1.60 at SF=37%), characterized by an increase of directly lethal damage. The magnitude of radioenhancement was similar between UHDR and CDR, suggesting independence from dose rate at 195 MeV. Proliferation analyses revealed cytostatic effects of Pt NPs, consistent with radiation-induced mitotic catastrophe. CONCLUSION: This first experimental study combining UHDR, VHEE, and NPs shows that the Pt NP radioenhancement effect is preserved under ultra-high dose rate irradiation. These findings highlight the strong potential of this combination to improve tumor control in deep-seated tumors while expecting a possible normal-tissue sparing (FLASH effect) associated with UHDR. However, the normal-tissue sparing effect, which was not the objective of this study, remains to be validated in the experimental conditions of this work. In addition, given the limitations of the in vitro spheroid model, further studies are needed to validate these findings in vivo.
+DO  - 10.2147/IJN.S631911
+AN  - 42992148
+UR  - https://pubmed.ncbi.nlm.nih.gov/42992148/
+KW  - FLASH:Radiobiology
+KW  - FLASH:Beam Delivery & Technology
+ER  - 
+
+TY  - JOUR
+TI  - Opportunities and Challenges in FLASH Radiotherapy: Focusing on Normal Tissue Protection Effects and Clinical Translation Bottleneck.
+AU  - He XL
+AU  - Li HS
+AU  - Tang F
+AU  - Zhang Y
+AU  - Yang W
+AU  - Lu YT
+AU  - Guo JM
+AU  - Meng WJ
+AU  - Liu Z
+AU  - Zhang Y
+AU  - Peng XC
+PY  - 2026
+JO  - Cancer medicine
+AB  - FLASH radiotherapy (FLASH-RT) has garnered significant attention for its "FLASH effect", which selectively protects normal tissues while maintaining tumor-killing efficacy at ultra-high dose rates (UHDR). This technology represents a promising but still investigational therapeutic strategy in radiation oncology. Since the initial confirmation of the FLASH effect in mouse experiments in 2014, related research has rapidly advanced in key radiation physics parameters, radiation types, and biological mechanisms. However, a lack of consensus on its critical triggering conditions, tissue-specific thresholds, and standardized parameters has hindered its transition from laboratory to clinical application. This review systematically outlines the physical triggering conditions of the FLASH effect, revealing its dependence on a multidimensional combination of parameters including dose rate, single-fraction dose, pulse time structure, and radiation type. It also delves into the underlying multiscale biological mechanisms, encompassing radiochemical aspects such as transient oxygen depletion and free radical kinetics, cellular processes including DNA damage repair and cell death patterns, and systemic changes like immune microenvironment remodeling. It further examines three core challenges hindering FLASH-RT's clinical implementation: technical feasibility and equipment limitations, the complexity and uncertainty of biological mechanisms, and challenges in clinical practice and standardization. This review aims to dissect current research progress and critical issues, providing guidance for advancing FLASH-RT's clinical application.
+DO  - 10.1002/cam4.72392
+AN  - 42984403
+UR  - https://pubmed.ncbi.nlm.nih.gov/42984403/
+KW  - FLASH:Reviews & Consensus
+KW  - FLASH:Modeling & Mechanisms
+KW  - FLASH:Radiobiology
+KW  - FLASH:Clinical & Translational
+ER  - 
+
+TY  - JOUR
+TI  - A prototype system for fast clinical treatment with carbon ions using a 3D range modulator.
+AU  - Nguyen HH
+AU  - Alot HE
+AU  - Boscolo D
+AU  - Charuchinda W
+AU  - Simeonov Y
+AU  - Schuy C
+AU  - Baumann KS
+AU  - Volz L
+AU  - Graeff C
+AU  - Adeberg S
+AU  - Zink K
+AU  - Durante M
+AU  - Weber U
+PY  - 2026
+JO  - Zeitschrift fur medizinische Physik
+AB  - BACKGROUND: Carbon-ion radiotherapy provides highly conformal dose distributions and enhanced biological effectiveness; however, energy-switching delays in the multi-energy beam scanning system remain a challenge for fast dose delivery to minimize the interplay effect for moving tumors, and ultra-fast dose delivery to trigger the FLASH effect in clinical treatment. PURPOSE: This study presents a novel treatment workflow based on patient-specific 3D range modulators (3DRMs) that enables fast, single-energy carbon-ion treatments while maintaining conformal dose distributions and demonstrating feasibility for clinical application. METHODS: We developed and validated a patient-specific 3DRM workflow in the TRiP treatment planning system that converts a conventionally optimized multi-layer virtual range shifter plan into a single-energy delivery. Multiple Coulomb scattering introduced by the modulator material was quantified via the Highland formula and incorporated into beam modeling, spot optimization, and dose calculation. The workflow was demonstrated for a non-small cell lung cancer (NSCLC) case using three patient-specific 3DRMs with modulator-to-target distances (MTD) of 50, 70, and 100 cm and a prescription dose of 3 Gy(RBE) delivered in a single fraction. The impact of MTD to plan quality was assessed using dose-volume histogram (DVH) metrics for the planning target volume (PTV) and relevant organs at risk (OARs). The 3DRMs were manufactured using high-precision 3D printing. The workflow was validated by cross-comparison of phantom-based dose distributions obtained from TRiP calculations, FLUKA Monte Carlo simulations, and experimental measurements. RESULTS: By integrating the 3DRM into the beamline, all 3DRM-based plans achieved full target coverage using a single energy layer, the irradiation times were reduced to 25-33 s per field, corresponding to 4 synchrotron cycles - significantly faster than conventional beam scanning, which requires approximately 2-5 min. Increasing MTDs resulted in predictable lateral penumbra broadening and increased low- and medium-dose exposure to surrounding lung tissue; however, all plans maintained OAR doses within clinical constraints and good target coverage, with PTV V95 values exceeding 99% and inhomogeneity coefficients (IC) of approximately 0.05. Good agreement (γglobal(2%/2 mm, 10% dose threshold) = 91%-99%) was observed between treatment planning calculations, FLUKA simulations, and experimental measurements in phantom-based validations. CONCLUSION: This study demonstrates that patient-specific 3DRMs enable precise and efficient fast carbon-ion treatments. The proposed workflow maintains high dosimetric quality while reducing irradiation time, providing a scalable and clinically feasible pathway toward motion-robust and FLASH-compatible carbon-ion radiotherapy.
+DO  - 10.1016/j.zemedi.2026.10.005
+AN  - 42982689
+UR  - https://pubmed.ncbi.nlm.nih.gov/42982689/
+KW  - FLASH:Modeling & Mechanisms
+KW  - FLASH:Beam Delivery & Technology
+KW  - FLASH:Treatment Planning & Optimization
+KW  - FLASH:Radiobiology
+KW  - FLASH:Clinical & Translational
+KW  - FLASH:Physics & Dosimetry
+ER  - 
+
+TY  - JOUR
 TI  - VHEE beam parameter extraction from depth-dose and lateral profile measurements: a Monte Carlo parametric study.
 AU  - Rezzoug M
 AU  - Oulhouq Y
@@ -148,7 +679,6 @@ AB  - PURPOSE OF THE RESEARCH: Particle therapy is rapidly evolving beyond highl
 DO  - 10.1016/j.canrad.2026.104897
 AN  - 42933259
 UR  - https://pubmed.ncbi.nlm.nih.gov/42933259/
-KW  - FLASH:Reviews & Consensus
 KW  - FLASH:Physics & Dosimetry
 KW  - FLASH:Radiobiology
 KW  - FLASH:Treatment Planning & Optimization
@@ -165,7 +695,7 @@ AU  - Flandroy Q
 AU  - Nys J
 PY  - 2026
 JO  - Physics in medicine and biology
-AB  - Ultra-high dose rate (UHDR) irradiation used in FLASH radiotherapy can lead to significant reductions in charge collection efficiency (CCE) in plane-parallel ionisation chambers (PPICs) due to enhanced ion recombination, while the high charge densities involved can also induce strong space-charge-induced electric-field distortions. This work aims to develop a Monte Carlo framework for investigating these coupled effects.&#xD;&#xD;Approach: We extended the Garfield++ Monte Carlo particle-transport framework by implementing ion-ion recombination and self-consistent space-charge electric field calculations. The resulting model couples particle transport, electron attachment, recombination processes, and dynamic electric-field distortions. The implementation was validated against analytical and numerical models from the literature.&#xD;&#xD;Main results: Excellent agreement was obtained for the free electron fraction (FEF), CCE, induced current, and electric field evolution under UHDR conditions. The simulations show that space charge can locally increase the electric field by more than a factor of four or reduce it to nearly zero in some regions of the chamber. The results further suggest that the decrease in the FEF caused by electric-field-dependent electron attachment plays a major role in the reduction of the CCE under UHDR conditions.&#xD;&#xD;Significance: These findings highlight the importance of accurately describing the evolution of the FEF for modelling recombination under UHDR conditions, opening up prospects for improved analytical models and real-time correction methods for ionisation chamber dosimetry. More broadly, this work provides a flexible and self-consistent Monte Carlo framework for investigating recombination phenomena and improving dosimetry models for FLASH radiotherapy.
+AB  - Objective.Ultra-high dose rate (UHDR) irradiation used in FLASH radiotherapy can lead to significant reductions in charge collection efficiency (CCE) in plane-parallel ionisation chambers due to enhanced ion recombination, while the high charge densities involved can also induce strong space-charge-induced electric-field distortions. This work aims to develop a Monte Carlo framework for investigating these coupled effects.Approach.We extended the Garfield++ Monte Carlo particle-transport framework by implementing ion-ion recombination and self-consistent space-charge electric field calculations. The resulting model couples particle transport, electron attachment, recombination processes, and dynamic electric-field distortions. The implementation was validated against analytical and numerical models from the literature.Main results.Excellent agreement was obtained for the free electron fraction (FEF), CCE, induced current, and electric field evolution under UHDR conditions. The simulations show that space charge can locally increase the electric field by more than a factor of four or reduce it to nearly zero in some regions of the chamber. The results further suggest that the decrease in the FEF caused by electric-field-dependent electron attachment plays a major role in the reduction of the CCE under UHDR conditions.Significance.These findings highlight the importance of accurately describing the evolution of the FEF for modelling recombination under UHDR conditions, opening up prospects for improved analytical models and real-time correction methods for ionisation chamber dosimetry. More broadly, this work provides a flexible and self-consistent Monte Carlo framework for investigating recombination phenomena and improving dosimetry models for FLASH radiotherapy.
 DO  - 10.1088/1361-6560/aeb99e
 AN  - 42933125
 UR  - https://pubmed.ncbi.nlm.nih.gov/42933125/

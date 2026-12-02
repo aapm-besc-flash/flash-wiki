@@ -2,7 +2,7 @@
 
 Accelerators, LINAC conversions, laser-driven and VHEE sources, and beam-delivery hardware for UHDR.
 
-*121 records. Newest first.*
+*122 records. Newest first.*
 
 ---
 
@@ -25,6 +25,29 @@ Accelerators, LINAC conversions, laser-driven and VHEE sources, and beam-deliver
 
 
 [PubMed](https://pubmed.ncbi.nlm.nih.gov/42959518/) · [DOI](https://doi.org/10.1016/j.phro.2026.101110) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13717095/)
+
+
+---
+
+### Preclinical highlights from the 64th Annual Meeting of the Particle Therapy Co-Operative Group (PTCOG 64): Breakthroughs and timelines for potential applications in radiotherapy.
+
+*Geoffrin-Tanner B, Frelin AM, Chevalier F, Haghdoost S, Rodriguez-Lafrasse C, Marcatili S et al.* — Cancer radiotherapie : journal de la Societe francaise de radiotherapie oncologique (2026)  
+
+<span class="badge tag">Physics &amp; Dosimetry</span> <span class="badge tag">Radiobiology</span> <span class="badge tag">Treatment Planning &amp; Optimization</span> <span class="badge tag">Modeling &amp; Mechanisms</span>
+
+
+**TL;DR.** Particle therapy is rapidly evolving beyond highly conformal dose delivery toward biologically informed, image-guided, and patient-specific treatment strategies. MATERIALS AND METHODS: Selected preclinical and translational advances presented at the 64th Annual Meeting of the Particle Therapy Co-Operative Group (PTCOG 64) are reported with emphasis on their potential impact and expected timeline f…
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    A conference proceedings review of particle therapy advances presented at PTCOG 64, covering accelerator technologies, treatment delivery systems, dosimetry methods, imaging modalities, radiobiology, and predictive modeling. The paper discusses near-term innovations including compact accelerator concepts, software-driven treatment acceleration, linear energy transfer-aware quality assurance, and emerging approaches such as optically stimulated luminescence detectors and flash irradiation in carbon-ion therapy. The work emphasizes the transition from dose-centered to integrated biologically informed treatment planning.
+
+
+??? note "Abstract"
+    PURPOSE OF THE RESEARCH: Particle therapy is rapidly evolving beyond highly conformal dose delivery toward biologically informed, image-guided, and patient-specific treatment strategies. MATERIALS AND METHODS: Selected preclinical and translational advances presented at the 64th Annual Meeting of the Particle Therapy Co-Operative Group (PTCOG 64) are reported with emphasis on their potential impact and expected timeline for clinical implementation. RESULTS: Recent developments span accelerator technologies, treatment delivery, dosimetry, imaging, radiobiology, and predictive modeling. Near-term innovations include compact accelerator concepts, software-driven treatment acceleration, photon-counting computed tomography, prompt-gamma range verification, linear energy transfer-aware quality assurance, and uncertainty-aware normal tissue complication probability models for proton therapy selection. Emerging approaches such as optically stimulated luminescence detectors, nanodroplet ultrasound imaging, radioactive and mixed-ion beams, and mechanistic digital twins expand capabilities for biological dosimetry, adaptive imaging, and prediction of late toxicity events. Carbon-ion research is simultaneously progressing toward biologically optimized treatment through advances in immunoradiobiology, flash irradiation, predictive biomarkers, functional imaging, and multi-ion optimization. Quantum technologies represent a longer-term perspective for imaging, dosimetry, and treatment planning. CONCLUSION: Particle therapy is transitioning from a dose-centered discipline to an integrated framework combining advanced imaging, radiation quality, biological modeling, and patient-specific decision support. Several technologies are sufficiently mature for near-term clinical translation, with digital twins, biologically optimized multi-ion therapy, and quantum-enabled systems represent innovations likely to shape the next generation of precision particle therapy and guide future priorities within the RadioTransNet network.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/42933259/) · [DOI](https://doi.org/10.1016/j.canrad.2026.104897)
 
 
 ---
@@ -1639,25 +1662,6 @@ Accelerators, LINAC conversions, laser-driven and VHEE sources, and beam-deliver
 
 ---
 
-### Time dynamics of the dose deposited by relativistic ultra-short electron beams.
-
-*Horváth D, Grittani G, Precek M, Versaci R, Bulanov SV, Olšovcová V* — Physics in medicine and biology (2023)  
-
-<span class="badge tag">Beam Delivery &amp; Technology</span> <span class="badge tag">Modeling &amp; Mechanisms</span> <span class="badge tag">Radiobiology</span>
-
-
-**TL;DR.** Ultra-short electron beams are used as ultra-fast radiation source for radiobiology experiments aiming at very high energy electron beams (VHEE) radiotherapy with very high dose rates. Laser plasma accelerators are capable of producing electron beams as short as 1 fs and with tunable energy from few MeV up to multi-GeV with compact footprint.
-
-
-??? note "Abstract"
-    Ultra-short electron beams are used as ultra-fast radiation source for radiobiology experiments aiming at very high energy electron beams (VHEE) radiotherapy with very high dose rates. Laser plasma accelerators are capable of producing electron beams as short as 1 fs and with tunable energy from few MeV up to multi-GeV with compact footprint. This makes them an attractive source for applications in different fields, where the ultra-short (fs) duration plays an important role. The time dynamics of the dose deposited by electron beams with energies in the range 50-250 MeV have been studied and the results are presented here. The results set a quantitative limit to the maximum dose rate at which the electron beams can impart dose.
-
-
-[PubMed](https://pubmed.ncbi.nlm.nih.gov/37797651/) · [DOI](https://doi.org/10.1088/1361-6560/ad00a3)
-
-
----
-
 ### Enabling ultra-high dose rate electron beams at a clinical linear accelerator for isocentric treatments.
 
 *Dal Bello R, von der Grün J, Fabiano S, Rudolf T, Saltybaeva N, Stark LS et al.* — Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2023)  
@@ -1666,6 +1670,10 @@ Accelerators, LINAC conversions, laser-driven and VHEE sources, and beam-deliver
 
 
 **TL;DR.** Radiotherapy delivery with ultra-high dose rates (UHDR) has consistently produced normal tissue sparing while maintaining efficacy for tumour control in preclinical studies, known as the FLASH effect. Modified clinical electron linacs have been used for pre-clinical studies at reduced source-surface distance (SSD) and novel intra-operative devices are becoming available.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    A clinical Varian TrueBeam linear accelerator was converted into a research platform to deliver 16 MeV ultra-high dose rate electron beams with isocentric setup. Modifications by Varian included software patching, thinner scattering foil, and beam tuning. At 100 cm source-surface distance, the system achieved dose per pulse up to 1.28 Gy/pulse, corresponding to average dose rates of 256 Gy/s and instantaneous dose rates of 3×10⁵ Gy/s. Beam characteristics remained equivalent to conventional-rate 16 MeV delivery for field sizes up to 10×10 cm², with overall reproducibility within ±2.5%.
 
 
 ??? note "Abstract"
@@ -1677,78 +1685,117 @@ Accelerators, LINAC conversions, laser-driven and VHEE sources, and beam-deliver
 
 ---
 
-### Mean dose rate in ultra-high dose rate electron irradiation is a significant predictor for O2consumption and H2O2yield.
+### Shielding Analysis of a Preclinical Bremsstrahlung X-ray FLASH Radiotherapy System within a Clinical Radiation Therapy Vault.
 
-*Sunnerberg JP, Zhang R, Gladstone DJ, Swartz HM, Gui J, Pogue BW* — Physics in medicine and biology (2023)  
+*Rosenstrom A, Santana-Leitner M, Rokni S, Shumail M, Tantawi S, Kwofie J et al.* — Health physics (2023)  
 
-<span class="badge oa">Open access</span> <span class="badge tag">Beam Delivery &amp; Technology</span> <span class="badge tag">Radiobiology</span> <span class="badge tag">Modeling &amp; Mechanisms</span>
+<span class="badge oa">Open access</span> <span class="badge tag">Modeling &amp; Mechanisms</span> <span class="badge tag">Beam Delivery &amp; Technology</span>
 
 
-**TL;DR.** Objective. The objective of this study was to investigate the impact of mean and instantaneous dose rates on the production of reactive oxygen species (ROS) during ultra-high dose rate (UHDR) radiotherapy.
+**TL;DR.** A preclinical radiotherapy system producing FLASH dose rates with 12 MV bremsstrahlung x rays is being developed at Stanford University and SLAC National Accelerator Laboratory. Because of the high expected workload of 6,800 Gy w -1 at the isocenter, an efficient shielding methodology is needed to protect operators and the public while the preclinical system is operated in a radiation therapy vaul…
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    Monte Carlo and empirical shielding analysis for a preclinical 12 MV bremsstrahlung x-ray system operating at ultra-high dose rate (6,800 Gy/min at isocenter) in a clinical vault designed for 6 MV. Multilayered high-Z/low-Z shielding reduced neutron fluence leakage by 17% compared to single-layer designs, and Monte Carlo optimization showed superior performance to conventional empirical methods for treatment head shielding in UHDR bremsstrahlung systems.
 
 
 ??? note "Abstract"
-    Objective. The objective of this study was to investigate the impact of mean and instantaneous dose rates on the production of reactive oxygen species (ROS) during ultra-high dose rate (UHDR) radiotherapy. The study aimed to determine whether either dose rate type plays a role in driving the FLASH effect, a phenomenon where UHDR radiotherapy reduces damage to normal tissues while maintaining tumor control.Approach. Assays of hydrogen peroxide (H2O2) production and oxygen consumption (ΔpO2) were conducted using UHDR electron irradiation. Aqueous solutions of 4% albumin were utilized as the experimental medium. The study compared the effects of varying mean dose rates and instantaneous dose rates on ROS yields. Instantaneous dose rate was varied by changing the source-to-surface distance (SSD), resulting in instantaneous dose rates ranging from 102to 106Gy s-1. Mean dose rate was manipulated by altering the pulse frequency of the linear accelerator (linac) and by changing the SSD, ranging from 0.14 to 1500 Gy s-1.Main results. The study found that both ΔH2O2and ΔpO2decreased as the mean dose rate increased. Multivariate analysis indicated that instantaneous dose rates also contributed to this effect. The variation in ΔpO2was dependent on the initial oxygen concentration in the solution. Based on the analysis of dose rate variation, the study estimated that 7.51 moles of H2O2were produced for every mole of O2consumed.Significance. The results highlight the significance of mean dose rate as a predictor of ROS production during UHDR radiotherapy. As the mean dose rate increased, there was a decrease in oxygen consumption and in H2O2production. These findings have implications for understanding the FLASH effect and its potential optimization. The study sheds light on the role of dose rate parameters and their impact on radiochemical outcomes, contributing to the advancement of UHDR radiotherapy techniques.
+    A preclinical radiotherapy system producing FLASH dose rates with 12 MV bremsstrahlung x rays is being developed at Stanford University and SLAC National Accelerator Laboratory. Because of the high expected workload of 6,800 Gy w -1 at the isocenter, an efficient shielding methodology is needed to protect operators and the public while the preclinical system is operated in a radiation therapy vault designed for 6 MV x rays. In this study, an analysis is performed to assess the shielding of the local treatment head and radiation vault using the Monte Carlo code FLUKA and the empirical methodology given in the National Council on Radiation Protection and Measurements Report 151. Two different treatment head shielding designs were created to compare single-layer and multilayer shielding methodologies using high-Z and low-Z materials. The multilayered shielding methodology produced designs with a 17% reduction in neutron fluence leaking from the treatment head compared to the single layered design of the same size, resulting in a decreased effective dose to operators and the public. The conservative assumptions used in the empirical methods can lead to over-shielding when treatment heads use polyethylene or multilayered shielding. High-Z/Low-Z multilayered shielding optimized via Monte Carlo is shown to be effective in the case of treatment head shielding and provide more effective shielding design for external beam radiotherapy systems that use 12 MV bremsstrahlung photons. Modifications to empirical methods used in the assessment of MV radiotherapy systems may be warranted to capture the effects of polyethylene in treatment head shielding.
 
 
-[PubMed](https://pubmed.ncbi.nlm.nih.gov/37463588/) · [DOI](https://doi.org/10.1088/1361-6560/ace877) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10405361/)
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/37459481/) · [DOI](https://doi.org/10.1097/HP.0000000000001718) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10502918/)
 
 
 ---
 
-### Luminescence imaging of water irradiated by protons under FLASH radiation therapy conditions.
+### Increased flexibility and efficiency of a double-scattering FLASH proton beamline configuration forin vivoSOBP radiotherapy treatments.
 
-*Yogo K, Kodaira S, Kusumoto T, Kitamura H, Toshito T, Iwata H et al.* — Physics in medicine and biology (2023)  
+*Hachadorian R, Cascio E, Schuemann J* — Physics in medicine and biology (2023)  
 
-<span class="badge tag">Beam Delivery &amp; Technology</span> <span class="badge tag">Radiobiology</span>
+<span class="badge oa">Open access</span> <span class="badge tag">Modeling &amp; Mechanisms</span> <span class="badge tag">Beam Delivery &amp; Technology</span> <span class="badge tag">Treatment Planning &amp; Optimization</span>
 
 
-**TL;DR.** Objective.FLASH radiation therapy with ultrahigh dose rates (UHDR) has the potential to reduce damage to normal tissue while maintaining anti-tumor efficacy. However, rapid and precise dose distribution measurements remain difficult for FLASH radiation therapy with proton beams.
+**TL;DR.** Objective. To commission a proton, double-scattering FLASH beamline by maximizing efficiency and field size, enabling higher-linear energy transfer FLASH radiotherapy to cells and small animals using a spread-out Bragg peak (SOBP) treatment configuration.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    The authors commissioned a proton double-scattering FLASH beamline optimized for in vivo small-animal radiotherapy using a spread-out Bragg peak (SOBP) configuration. Monte Carlo simulations in TOPAS guided the design of scattering foils, ridge filters, range compensators, and apertures. The optimized configuration increased the field size to 2 cm × 1.5 cm, improved efficiency by 50% through foil thickness reduction, achieved dose rates exceeding 135 Gy/s, and enabled SOBP treatments with Bragg peak flatness under 5%.
 
 
 ??? note "Abstract"
-    Objective.FLASH radiation therapy with ultrahigh dose rates (UHDR) has the potential to reduce damage to normal tissue while maintaining anti-tumor efficacy. However, rapid and precise dose distribution measurements remain difficult for FLASH radiation therapy with proton beams. To solve this problem, we performed luminescence imaging of water following irradiation by a UHDR proton beam captured using a charge-coupled device camera.Approach. We used 60 MeV proton beams with dose rates of 0.03-837 Gy s-1from a cyclotron. Therapeutic 139.3 MeV proton beams with dose rates of 0.45-4320 Gy s-1delivered by a synchrotron-based proton therapy system were also tested. The luminescent light intensity induced by the UHDR beams was compared with that produced by conventional beams to compare the dose rate dependency of the light intensity and its profile.Main results. Luminescence images of water were clearly visualized under UHDR conditions, with significantly shorter exposure times than those with conventional beams. The light intensity was linearly proportional to the delivered dose, which is similar to that of conventional beams. No significant dose-rate dependency was observed for 0.03-837 Gy s-1. The light-intensity profiles of the UHDR beams agreed with those of conventional beams. The results did not differ between accelerators (synchrotron or cyclotron) and beam energies.Significance. Luminescence imaging of water is achievable with UHDR proton beams as well as with conventional beams. The proposed method should be suitable for rapid and easy quality assurance investigations for proton FLASH therapy, because it facilitates real-time, filmless measurements of dose distributions, and is useful for rapid feedback.
+    Objective. To commission a proton, double-scattering FLASH beamline by maximizing efficiency and field size, enabling higher-linear energy transfer FLASH radiotherapy to cells and small animals using a spread-out Bragg peak (SOBP) treatment configuration. We further aim to provide a configuration guide for the design of future FLASH proton double-scattering (DS) beamlines.Approach. Beam spot size and spread were measured with film and implemented into TOol for PArticle Simulation (TOPAS). Monte Carlo simulations were optimized to verify the ideal positioning, dimensions, and material of scattering foils, secondary scatterers, ridge filters, range compensators, and apertures. A ridge filter with three discrete heights was used to create a spread-out Bragg peak (SOBP) and was experimentally verified using our in-house experimental FLASH beamline. The increase in dose rate was compared to nominal shoot-through techniques.Results. The configuration and scatterer distance producing the largest field size of acceptable flatness, without drastically compromising dose rate was determined to be an elliptical field of 2 cm × 1.5 cm (25% larger than a previous configuration). SOBP testing yielded three distinct but connected spikes in dose with flatness under 5%. Reducing the thickness of the (first) scattering foil by a factor of two was found to increase efficiency by 50%. The new settings increased the field size, provided a Bragg peak treatment option, and increased the maximum available dose rate by 85%, as compared to the previous, shoot through method.Significance. Beam line updates established FLASH dose rates of over 135 Gy s-1(potentially higher) at our double-scattering beamline, increased the efficiency and field size, and enabled SOBP treatments by incorporating an optimized ridge filter. Based on our simulations we provide parametric suggestions when commissioning a new proton DS beamline. This enhanced FLASH beamline for SOBP irradiations with higher dose rates and larger field sizes will enable a wider variety of experimentation in future studies.
 
 
-[PubMed](https://pubmed.ncbi.nlm.nih.gov/37429310/) · [DOI](https://doi.org/10.1088/1361-6560/ace60b)
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/37369231/) · [DOI](https://doi.org/10.1088/1361-6560/ace23c) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10652226/)
 
 
 ---
 
-### Single Ultra-High Dose Rate Proton Transmission Beam for Whole Breast FLASH-Irradiation: Quantification of FLASH-Dose and Relation with Beam Parameters.
+### Secondary radiation dose modeling in passive scattering and pencil beam scanning very high energy electron (VHEE) radiation therapy.
 
-*van Marlen P, van de Water S, Dahele M, Slotman BJ, Verbakel WFAR* — Cancers (2023)  
+*Deut U, Ronga MG, Bonfrate A, De Marzi L* — Medical physics (2023)  
 
-<span class="badge oa">Open access</span> <span class="badge tag">Beam Delivery &amp; Technology</span> <span class="badge tag">Radiobiology</span> <span class="badge tag">Treatment Planning &amp; Optimization</span>
+<span class="badge tag">Modeling &amp; Mechanisms</span> <span class="badge tag">Beam Delivery &amp; Technology</span>
 
 
-**TL;DR.** Healthy tissue-sparing effects of FLASH (≥40 Gy/s, ≥4-8 Gy/fraction) radiotherapy (RT) make it potentially useful for whole breast irradiation (WBI), since there is often a lot of normal tissue within the planning target volume (PTV). We investigated WBI plan quality and determined FLASH-dose for various machine settings using ultra-high dose rate (UHDR) proton transmission beams (TBs).
+**TL;DR.** Electrons with kinetic energy up to a few hundred MeV, also called very high energy electrons (VHEE), are currently considered a promising technique for the future of radiation therapy (RT) and in particular ultra-high dose rate (UHDR) therapy. However, the feasibility of a clinical application is still being debated and VHEE therapy remains an active area of research for which the optimal conform…
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    Monte Carlo and analytical models of secondary radiation (bremsstrahlung photons and neutrons) in very high energy electron (VHEE) beams in the range 6–200 MeV are developed and compared for passive scattering and pencil beam scanning delivery geometries. Analytical models parametrized using Gaussian multiple-Coulomb scattering theory predict central-axis and off-axis photon doses behind the practical range with mean differences below 2.1% relative to Geant4/TOPAS Monte Carlo simulations across field sizes 5 × 5 and 10 × 10 cm². Relative contributions of photons generated in the medium or scattering system reach up to 50% of total dose on-axis and vary with electron energy.
 
 
 ??? note "Abstract"
-    Healthy tissue-sparing effects of FLASH (≥40 Gy/s, ≥4-8 Gy/fraction) radiotherapy (RT) make it potentially useful for whole breast irradiation (WBI), since there is often a lot of normal tissue within the planning target volume (PTV). We investigated WBI plan quality and determined FLASH-dose for various machine settings using ultra-high dose rate (UHDR) proton transmission beams (TBs). While five-fraction WBI is commonplace, a potential FLASH-effect might facilitate shorter treatments, so hypothetical 2- and 1-fraction schedules were also analyzed. Using one tangential 250 MeV TB delivering 5 × 5.7 Gy, 2 × 9.74 Gy or 1 × 14.32 Gy, we evaluated: (1) spots with equal monitor units (MUs) in a uniform square grid with variable spacing; (2) spot MUs optimized with a minimum MU-threshold; and (3) splitting the optimized TB into two sub-beams: one delivering spots above an MU-threshold, i.e., at UHDRs; the other delivering the remaining spots necessary to improve plan quality. Scenarios 1-3 were planned for a test case, and scenario 3 was also planned for three other patients. Dose rates were calculated using the pencil beam scanning dose rate and the sliding-window dose rate. Various machine parameters were considered: minimum spot irradiation time (minST): 2 ms/1 ms/0.5 ms; maximum nozzle current (maxN): 200 nA/400 nA/800 nA; two gantry-current (GC) techniques: energy-layer and spot-based. For the test case (PTV = 819 cc) we found: (1) a 7 mm grid achieved the best balance between plan quality and FLASH-dose for equal-MU spots; (2) near the target boundary, lower-MU spots are necessary for homogeneity but decrease FLASH-dose; (3) the non-split beam achieved &gt;95% FLASH for favorable (not clinically available) machine parameters (SB GC, low minST, high maxN), but &lt;5% for clinically available settings (EB GC, minST = 2 ms, maxN = 200 nA); and (4) splitting gave better plan quality and higher FLASH-dose (~50%) for available settings. The clinical cases achieved ~50% (PTV = 1047 cc) or &gt;95% (PTV = 477/677 cc) FLASH after splitting. A single UHDR-TB for WBI can achieve acceptable plan quality. Current machine parameters limit FLASH-dose, which can be partially overcome using beam-splitting. WBI FLASH-RT is technically feasible.
+    BACKGROUND: Electrons with kinetic energy up to a few hundred MeV, also called very high energy electrons (VHEE), are currently considered a promising technique for the future of radiation therapy (RT) and in particular ultra-high dose rate (UHDR) therapy. However, the feasibility of a clinical application is still being debated and VHEE therapy remains an active area of research for which the optimal conformal technique is also yet to be determined. PURPOSE: In this work, we will apply two existing formalisms based on analytical Gaussian multiple-Coulomb scattering theory and Monte Carlo (MC) simulations to study and compare the electron and bremsstrahlung photon dose distributions arising from two beam delivery systems (passive scattering with or without a collimator or active scanning). METHODS: We therefore tested the application of analytical and MC models to VHEE beams and assessed their performance and parameterization in the energy range of 6-200 MeV. The optimized electron beam fluence, the bremsstrahlung, an estimation of central-axis and off-axis x-ray dose at the practical range and neutron contributions to the total dose, along with an extended parameterization for the photon dose model were developed, together with a comparison between double scattering (DS) and pencil beam scanning (PBS) techniques. MC simulations were performed with the TOPAS/Geant4 toolkit to verify the dose distributions predicted by the analytical calculations. RESULTS: The results for the clinical energy range (between 6 and 20 MeV) as well as for higher energies (VHEE range between 20 and 200 MeV) and for two treatment field sizes (5 × 5 and 10 × 10 cm2 ) are reported, showing a reasonable agreement with MC simulations with mean differences below 2.1%. The relative contributions of photons generated in the medium or by the scattering system along the central-axis (up to 50% of the total dose) are also illustrated, along with their relative variations with electron energy. CONCLUSIONS: The fast analytical models parametrized in this study allow an estimation of the amount of photons produced behind the practical range by a DS system with an accuracy lower than 3%, providing important information for the eventual design of a VHEE system. The results of this work could support future research on VHEE radiotherapy.
 
 
-[PubMed](https://pubmed.ncbi.nlm.nih.gov/37174045/) · [DOI](https://doi.org/10.3390/cancers15092579) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10177419/)
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/37227704/) · [DOI](https://doi.org/10.1002/mp.16443)
 
 
 ---
 
-### Comparison of Gonadal Toxicity of Single-Fraction Ultra-High Dose Rate and Conventional Radiation in Mice.
+### Clinical Linear Accelerator-Based Electron FLASH: Pathway for Practical Translation to FLASH Clinical Trials.
 
-*Cuitiño MC, Fleming JL, Jain S, Cetnar A, Ayan AS, Woollard J et al.* — Advances in radiation oncology (2023)  
+*No HJ, Wu YF, Dworkin ML, Manjappa R, Skinner L, Ashraf MR et al.* — International journal of radiation oncology, biology, physics (2023)  
 
-<span class="badge oa">Open access</span> <span class="badge tag">Beam Delivery &amp; Technology</span> <span class="badge tag">Radiobiology</span>
+<span class="badge oa">Open access</span> <span class="badge tag">Physics &amp; Dosimetry</span> <span class="badge tag">Beam Delivery &amp; Technology</span> <span class="badge tag">Clinical &amp; Translational</span> <span class="badge tag">Radiobiology</span>
 
 
-**TL;DR.** Increasing evidence suggests that ultra-high-dose-rate (UHDR) radiation could result in similar tumor control as conventional (CONV) radiation therapy (RT) while reducing toxicity to surrounding healthy tissues. Considering that radiation toxicity to gonadal tissues can cause hormone disturbances and infertility in young patients with cancer, the purpose of this study was to assess the possible ro…
+**TL;DR.** Ultrahigh-dose-rate (UHDR) radiation therapy (RT) has produced the FLASH effect in preclinical models: reduced toxicity with comparable tumor control compared with conventional-dose-rate RT. Early clinical trials focused on UHDR RT feasibility using specialized devices.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    This study demonstrates technical feasibility of ultra-high dose rate electron delivery on a standard clinical linear accelerator without hardware modification, using program board tuning and respiratory gating control. Short source-to-surface distance setup with standard scattering foil achieved mean dose rates of 36.82 to 112.83 Gy/s depending on distance, with 60 Gy/s maintained across collimated field sizes at 80 cm SSD and 17.5 MeV energy. Dose homogeneity was &lt;5% with asymmetry of 2.2% to 6.2% over field sizes of 3 to 20 cm, demonstrating practical feasibility for reverting to standard clinical use.
 
 
 ??? note "Abstract"
-    PURPOSE: Increasing evidence suggests that ultra-high-dose-rate (UHDR) radiation could result in similar tumor control as conventional (CONV) radiation therapy (RT) while reducing toxicity to surrounding healthy tissues. Considering that radiation toxicity to gonadal tissues can cause hormone disturbances and infertility in young patients with cancer, the purpose of this study was to assess the possible role of UHDR-RT in reducing toxicity to healthy gonads in mice compared with CONV-RT. METHODS AND MATERIALS: Radiation was delivered to the abdomen or pelvis of female (8 or 16 Gy) and male (5 Gy) C57BL/6J mice, respectively, at conventional (∼0.4 Gy/s) or ultrahigh (&gt;100 Gy/s) dose rates using an IntraOp Mobetron linear accelerator. Organ weights along with histopathology and immunostaining of irradiated gonads were used to compare toxicity between radiation modalities. RESULTS: CONV-RT and UHDR-RT induced a similar decrease in uterine weights at both studied doses (∼50% of controls), which indicated similarly reduced ovarian follicular activity. Histologically, ovaries of CONV- and UHDR-irradiated mice exhibited a comparable lack of follicles. Weights of CONV- and UHDR-irradiated testes were reduced to ∼30% of controls, and the percentage of degenerate seminiferous tubules was also similar between radiation modalities (∼80% above controls). Pairwise comparisons of all quantitative data indicated statistical significance between irradiated (CONV or UHDR) and control groups (from P ≤ .01 to P ≤ .0001) but not between radiation modalities. CONCLUSIONS: The data presented here suggest that the short-term effects of UHDR-RT on the mouse gonads are comparable to those of CONV-RT.
+    PURPOSE: Ultrahigh-dose-rate (UHDR) radiation therapy (RT) has produced the FLASH effect in preclinical models: reduced toxicity with comparable tumor control compared with conventional-dose-rate RT. Early clinical trials focused on UHDR RT feasibility using specialized devices. We explore the technical feasibility of practical electron UHDR RT on a standard clinical linear accelerator (LINAC). METHODS AND MATERIALS: We tuned the program board of a decommissioned electron energy for UHDR electron delivery on a clinical LINAC without hardware modification. Pulse delivery was controlled using the respiratory gating interface. A short source-to-surface distance (SSD) electron setup with a standard scattering foil was configured and tested on an anthropomorphic phantom using circular blocks with 3- to 20-cm field sizes. Dosimetry was evaluated using radiochromic film and an ion chamber profiler. RESULTS: UHDR open-field mean dose rates at 100, 80, 70, and 59 cm SSD were 36.82, 59.52, 82.01, and 112.83 Gy/s, respectively. At 80 cm SSD, mean dose rate was ∼60 Gy/s for all collimated field sizes, with an R80 depth of 6.1 cm corresponding to an energy of 17.5 MeV. Heterogeneity was &lt;5.0% with asymmetry of 2.2% to 6.2%. The short SSD setup was feasible under realistic treatment conditions simulating broad clinical indications on an anthropomorphic phantom. CONCLUSIONS: Short SSD and tuning for high electron beam current on a standard clinical LINAC can deliver flat, homogenous UHDR electrons over a broad, clinically relevant range of field sizes and depths with practical working distances in a configuration easily reversible to standard clinical use.
 
 
-[PubMed](https://pubmed.ncbi.nlm.nih.gov/37008254/) · [DOI](https://doi.org/10.1016/j.adro.2023.101201) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10050676/)
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/37105403/) · [DOI](https://doi.org/10.1016/j.ijrobp.2023.04.011) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12359654/)
+
+
+---
+
+### Monte Carlo simulation of shielding designs for a cabinet form factor preclinical MV-energy photon FLASH radiotherapy system.
+
+*Rosenstrom A, Santana-Leitner M, Rokni SH, Shumail M, Tantawi S, Dewji S et al.* — Medical physics (2023)  
+
+<span class="badge tag">Modeling &amp; Mechanisms</span> <span class="badge tag">Beam Delivery &amp; Technology</span>
+
+
+**TL;DR.** A preclinical MV-energy photon FLASH radiotherapy system is being designed at Stanford and SLAC National Accelerator Laboratory. Because of the higher energy and dose rate compared to conventional kV-energy photon laboratory-scale irradiators, adequate shielding in a stand-alone cabinet form factor is more challenging to achieve.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    Monte Carlo simulation using FLUKA to design multilayered shielding for a compact, cabinet form factor preclinical MV-energy photon FLASH radiotherapy system under development at Stanford and SLAC. The work demonstrates that alternating high-Z and low-Z material layers, including borated polyethylene at 5 wt%, produce significantly lower effective dose rates at the regulatory boundary compared to monolayer designs of equivalent thickness, enabling operation in a Controlled Radiation Area without a dedicated radiation vault.
+
+
+??? note "Abstract"
+    PURPOSE: A preclinical MV-energy photon FLASH radiotherapy system is being designed at Stanford and SLAC National Accelerator Laboratory. Because of the higher energy and dose rate compared to conventional kV-energy photon laboratory-scale irradiators, adequate shielding in a stand-alone cabinet form factor is more challenging to achieve. We present a Monte Carlo simulation of multilayered shielding for a compact self-shielding system without the need for a radiation therapy vault. METHODS: A multilayered shielding approach using multiple alternating layers of high-Z and low-Z materials is applied to the self-shielded cabinet to effectively mitigate the secondary radiation produced and to allow the device to be housed in a Controlled Radiation Area outside of a radiation vault. The multilayered shielding approach takes advantage of the properties of high-Z and low-Z radiation shielding materials such as density, cross-section, atomic number of the shielding elements, and products of radiation interactions within each layer. The Monte Carlo radiation transport code, FLUKA, is used to simulate the total effective dose produced by the operation. RESULTS: The multilayered shielding designs proposed and simulated produced effective dose rates significantly lower than monolayer designs with the same total material thickness at the regulatory boundary; this is accomplished through the manipulation of the locations where secondary radiation is produced and reactions due to material properties such as neutron back reflection in hydrogen. Borated polyethylene at 5 wt% significantly increased the shielding performance as compared to regular polyethylene, with the magnitude of the reduction depending upon the order of the shielding material. CONCLUSIONS: The multilayered shielding provides a path for shielding preclinical FLASH systems that deliver MV-energy bremsstrahlung photons. This approach promises to be more efficient with respect to the shielding material mass and space claim as compared to shielded vaults typically required for clinical radiation therapy with MV photons.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/36780153/) · [DOI](https://doi.org/10.1002/mp.16290)
 
 
 ---
@@ -1763,6 +1810,10 @@ Accelerators, LINAC conversions, laser-driven and VHEE sources, and beam-deliver
 **TL;DR.** The focus of this report is establishing an irradiation arrangement to realize an ultra-high dose-rate (uHDR; FLASH) of scanned carbon-ion irradiation possible with a compact commonly available medical synchrotron. MATERIALS AND METHODS: Following adjustments to the operation it became possible to extract ≥1.0×109 carbon ions at 208.3 MeV/u (86 mm in range) per 100 ms.
 
 
+??? abstract "Summary — AI-generated, curator-reviewed"
+    This work describes the technical development of an ultra-high dose-rate carbon-ion scanning beam system using a compact medical synchrotron. The apparatus extracts ≥1.0×10⁹ carbon ions per 100 ms at 208.3 MeV/u, achieving dose rates of 92.3 Gy/s (±1.3%) with homogeneous dose delivery of 6.5±0.08 Gy over 16×16 mm² fields. The beam bypasses conventional monitoring hardware to prevent damage at UHDR. Dosimetry was performed with an Advanced Markus chamber at 400 V and Gafchromic film at a plateau depth.
+
+
 ??? note "Abstract"
     BACKGROUND/AIM: The focus of this report is establishing an irradiation arrangement to realize an ultra-high dose-rate (uHDR; FLASH) of scanned carbon-ion irradiation possible with a compact commonly available medical synchrotron. MATERIALS AND METHODS: Following adjustments to the operation it became possible to extract ≥1.0×109 carbon ions at 208.3 MeV/u (86 mm in range) per 100 ms. The design takes the utmost care to prevent damage to monitors, particularly in the nozzle, achieved by the uHDR beam not passing through this part of the apparatus. Doses were adjusted by extraction times, using a function generator. After one scan by the carbon-ion beam it became possible to create a field within the extraction time. The Advanced Markus chamber (AMC) and Gafchromic film are then able to measure the absolute dose and field size at a plateau depth, with the operating voltage of the chamber at 400 V at the uHDR for the AMC. RESULTS: The beam scanning utilizing this uHDR irradiation could be confirmed at a dose of 6.5±0.08 Gy (±3% homogeneous) at this volume over at least 16×16 mm2 corresponding to a dose-rate of 92.3 Gy/s (±1.3%). The dose was ca. 0.7, 1.5, 2.9, and 5.4 Gy depending on dose-rate and field size, with the rate of killed cells increasing with the irradiation dose. CONCLUSION: The compact medical synchrotron achieved FLASH dose-rates of &gt;40 Gy/s at different dose levels and in useful field sizes for research with the apparatus and arrangement developed here.
 
@@ -1772,21 +1823,25 @@ Accelerators, LINAC conversions, laser-driven and VHEE sources, and beam-deliver
 
 ---
 
-### Cellular irradiations with laser-driven carbon ions at ultra-high dose rates.
+### Development of a compact linear accelerator to generate ultrahigh dose rate high-energy X-rays for FLASH radiotherapy applications.
 
-*Chaudhary P, Milluzzo G, McIlvenny A, Ahmed H, McMurray A, Maiorino C et al.* — Physics in medicine and biology (2023)  
+*Liu F, Shi J, Zha H, Li G, Li A, Gu W et al.* — Medical physics (2023)  
 
-<span class="badge tag">Beam Delivery &amp; Technology</span> <span class="badge tag">Radiobiology</span> <span class="badge tag">Clinical &amp; Translational</span>
+<span class="badge tag">Physics &amp; Dosimetry</span> <span class="badge tag">Beam Delivery &amp; Technology</span> <span class="badge tag">Modeling &amp; Mechanisms</span> <span class="badge tag">Radiobiology</span>
 
 
-**TL;DR.** Objective.Carbon is an ion species of significant radiobiological interest, particularly in view of its use in cancer radiotherapy, where its large Relative Biological Efficiency is often exploited to overcome radio resistance. A growing interest in highly pulsed carbon delivery has arisen in the context of the development of the FLASH radiotherapy approach, with recent studies carried out at dose…
+**TL;DR.** In recent years, the FLASH effect, in which ultrahigh dose rate (UHDR) radiotherapy (RT) can significantly reduce toxicity to normal tissue while maintaining antitumor efficacy, has been verified in many studies and even applied in human clinical cases. This work evaluates whether a room-temperature radio-frequency (RF) linear accelerator (linac) system can produce UHDR high-energy X-rays exceedin…
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    The authors describe development and characterization of a compact room-temperature S-band linear accelerator designed to produce ultrahigh dose rate X-rays for FLASH radiotherapy. A 1.65 m backward-traveling-wave electron linac generated 300-mA-pulse 11 MeV electron beams (29 kW mean power) that were converted to X-rays via a tungsten-copper target optimized by Monte Carlo and thermal finite element analysis. Measured maximum mean dose rates exceeded 80 Gy/s at 50 cm source-to-surface distance and 45 Gy/s at 67.9 cm, both at 2.1 cm depth in water phantom, using radiochromic film (EBT3, EBT-XD) and ionization chamber dosimetry.
 
 
 ??? note "Abstract"
-    Objective.Carbon is an ion species of significant radiobiological interest, particularly in view of its use in cancer radiotherapy, where its large Relative Biological Efficiency is often exploited to overcome radio resistance. A growing interest in highly pulsed carbon delivery has arisen in the context of the development of the FLASH radiotherapy approach, with recent studies carried out at dose rates of 40 Gy s-1. Laser acceleration methods, producing ultrashort ion bursts, can now enable the delivery of Gy-level doses of carbon ions at ultra-high dose rates (UHDRs), exceeding 109Gy s-1. While studies at such extreme dose rate have been carried out so far using low LET particles such as electrons and protons, the radiobiology of high-LET, UHDR ions has not yet been explored. Here, we report the first application of laser-accelerated carbon ions generated by focussing 1020W cm-2intense lasers on 10-25 nm carbon targets, to irradiate radioresistant patient-derived Glioblastoma stem like cells (GSCs).Approach.We exposed GSCs to 1 Gy of 9.5 ± 0.5 MeV/n carbon ions delivered in a single ultra-short (∼400-picosecond) pulse, at a dose rate of 2 × 109Gy s-1, generated using the ASTRA GEMINI laser of the Central Laser Facility at the Rutherford Appleton Laboratory, Didcot, Oxfordshire, UK. We quantified carbon ion-induced DNA double strand break (DSB) damage using the 53BP1 foci formation assay and used 225 kVp x-rays as a reference radiation.Main Results.Laser-accelerated carbon ions induced complex DNA DSB damage, as seen through persistent 53BP1 foci (11.5 ± 0.4 foci/cell/Gy) at 24 h and significantly larger foci (1.69 ± 0.07μm2) than x-rays induced ones (0.63 ± 0.02μm2). The relative foci induction value for laser-driven carbon ions relative to conventional x-rays was 3.2 ± 0.3 at 24 h post-irradiation also confirming the complex nature of the induced damage.Significance.Our study demonstrates the feasibility of radiobiology investigations at unprecedented dose rates using laser-accelerated high-LET carbon ions in clinically relevant models.
+    PURPOSE: In recent years, the FLASH effect, in which ultrahigh dose rate (UHDR) radiotherapy (RT) can significantly reduce toxicity to normal tissue while maintaining antitumor efficacy, has been verified in many studies and even applied in human clinical cases. This work evaluates whether a room-temperature radio-frequency (RF) linear accelerator (linac) system can produce UHDR high-energy X-rays exceeding a dose rate of 40 Gy/s at a clinical source-surface distance (SSD), exploring the possibility of a compact and economical clinical FLASH RT machine suitable for most hospital treatmentrooms. METHODS: A 1.65 m long S-band backward-traveling-wave (BTW) electron linac was developed to generate high-current electron beams, supplied by a commercial klystron-based power source. A tungsten-copper electron-to-photon conversion target for UHDR X-rays was designed and optimized with Monte Carlo (MC) simulations using Geant4 and thermal finite element analysis (FEA) simulations using ANSYS. EBT3 and EBT-XD radiochromic films, which were calibrated with a clinical machine Varian VitalBeam, were used for absolute dose measurements. A PTW ionization chamber detector was used to measure the relative total dose and a plane-parallel ionization chamber detector was used to measure the relative normalized dose of each pulse. RESULTS: The BTW linac generated 300-mA-pulse-current 11 MeV electron beams with 29 kW mean beam power, and the conversion target could sustain this high beam power within a maximum irradiation duration of 0.75 s. The mean energy of the produced X-rays was 1.66 MeV in the MC simulation. The measured flat-filter-free (FFF) maximum mean dose rate of the room-temperature linac exceeded 80 Gy/s at an SSD of 50 cm and 45 Gy/s at an SSD of 67.9 cm, both at a 2.1 cm depth of the water phantom. The FFF radiation fields at 50 cm and 67.9 cm SSD at a 2.1 cm depth of the water phantom showed Gaussian-like distributions with 14.3 and 20 cm full-width at half-maximum (FWHM) values, respectively. CONCLUSION: This work demonstrated the feasibility of UHDR X-rays produced by a room-temperature RF linac, and explored the further optimization of system stability. It shows that a simple and compact UHDR X-ray solution can be facilitated for both FLASH-RT scientific research and clinical applications.
 
 
-[PubMed](https://pubmed.ncbi.nlm.nih.gov/36625355/) · [DOI](https://doi.org/10.1088/1361-6560/aca387)
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/36583665/) · [DOI](https://doi.org/10.1002/mp.16199)
 
 
 ---
@@ -1799,6 +1854,10 @@ Accelerators, LINAC conversions, laser-driven and VHEE sources, and beam-deliver
 
 
 **TL;DR.** The use of a linear accelerator (LINAC) in ultrahigh-dose-rate (UHDR) mode can provide a conduit for wider access to UHDR FLASH effects, sparing normal tissue, but care needs to be taken in the use of such systems to ensure errors are minimized. The failure mode and effects analysis was carried out in a team that has been involved in converting a LINAC between clinical use and UHDR experimental mo…
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    A failure mode and effects analysis (FMEA) was conducted on a clinical linear accelerator converted for ultra-high-dose-rate experimental use, following TG-100 methodology. A multidisciplinary team of nine experts identified 46 potential failure modes, five with risk priority numbers exceeding 100, involving patient setup, gating mechanisms, and beam-stop detectors. Mitigation strategies included post-conversion checklists, robust radiation detectors, automated quality assurance, and surface guidance during delivery.
 
 
 ??? note "Abstract"
