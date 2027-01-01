@@ -1,11 +1,22 @@
 # FLASH Radiotherapy Literature — Radiobiology
-AAPM BESC FLASH Working Group. Corpus generated 2026-12-02. 385 papers.
+AAPM BESC FLASH Working Group. Corpus generated 2027-01-01. 380 papers.
 
 Each entry below is one peer-reviewed publication: title, authors, journal/year, identifiers, and the authors' abstract.
 
 ---
 
-## 1. FLASH reduces radiation-induced oral mucositis in a mouse model of Fanconi anemia.
+## 1. Defining the impact of dose per pulse for FLASH-RT in the lung using ex vivo PCLS.
+Authors: Dubail M, Bastian J, Giuliano L, Londoño-Vallejo JA, Boivin G, Vilalta M, Favaudon V, Créhange G et al.
+Journal: Clinical and translational radiation oncology (2027)
+Identifiers: PMID 43219612; DOI 10.1016/j.ctro.2026.101380; PMC PMC13889276 (open access)
+URL: https://pubmed.ncbi.nlm.nih.gov/43219612/
+Category: Radiobiology | Tags: Radiobiology, Physics & Dosimetry
+
+Abstract: BACKGROUND: FLASH radiotherapy (FLASH-RT), delivering radiation at ultra-high dose rates (UHDR), reduces normal tissue toxicity while preserving tumor control in preclinical models. A mean dose rate (MDR) of about 40 to 100 Gy/s or more and a high single dose (10-20 Gy) are commonly associated with the FLASH effect, but additional beam parameters, such as the dose per pulse (DPP), may also influence its occurrence and magnitude. We investigated the impact of these parameters in the lung. METHODS: We used a precision-cut lung slice (PCLS) model as a rapid ex vivo screening system, based on acute toxicity, to investigate physical parameters influencing FLASH sparing of healthy tissue. We first assessed the impact of MDR and compared it with late pulmonary toxicity in an in vivo whole-thorax irradiation model. We then used PCLS to study how the temporal structure of irradiation, including DPP and pulse number, influences the FLASH effect. The response was evaluated by quantifying the proportion of cycling (EdU-positive) cells during the 24 h following irradiation. RESULTS: An MDR above 112.5 Gy/s was required to reduce the impact on cycling lung cells, with a partial effect at 225 Gy/s and maximal sparing from 337.5 Gy/s. Consistently, in vivo, whole-thorax irradiation at 433 Gy/s mitigated late pulmonary fibrosis better than at 43 Gy/s, at constant DPP. Additionally, a DPP of at least 1.5 Gy was required to maintain the differential response, which was lost at 1 Gy per pulse irrespective of the number of pulses. CONCLUSION: Our study identifies quantitative thresholds for key temporal parameters governing the FLASH effect in lung tissue. The PCLS model provides a rapid ex vivo platform to screen irradiation conditions on early biological responses, and a basis for the rational design of FLASH-RT strategies in thoracic oncology.
+
+---
+
+## 2. FLASH reduces radiation-induced oral mucositis in a mouse model of Fanconi anemia.
 Authors: Loo P, Pan M, Zhao M, Melemenidis S, Schulz JB, Chen D, Whitmore L, Richter S et al.
 Journal: Clinical and translational radiation oncology (2027)
 Identifiers: PMID 42964716; DOI 10.1016/j.ctro.2026.101334; PMC PMC13721873 (open access)
@@ -16,7 +27,84 @@ Abstract: This study demonstrates that FLASH radiotherapy reduces oral mucositis
 
 ---
 
-## 2. X-ray FLASH: Technologies, evidence and challenges to translation.
+## 3. Mind the data: pitfalls and perspectives in acquiring and interpreting preclinical evidence for the FLASH effect.
+Authors: Böhlen TT, Sesink A, Adrian G, Beyreuther E, Desmet A, Grilj V, Guckenberger M, Montay-Gruel P et al.
+Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2027)
+Identifiers: PMID 42925959; DOI 10.1016/j.radonc.2026.111819
+URL: https://pubmed.ncbi.nlm.nih.gov/42925959/
+Category: Radiobiology | Tags: Radiobiology, Physics & Dosimetry, Clinical & Translational
+
+Abstract: FLASH radiotherapy (FLASH-RT) has rapidly emerged as a promising approach to widen the therapeutic window through differential sparing of normal tissue. However, despite substantial experimental activity, uncertainties remain regarding the magnitude, reproducibility, and determinants of the FLASH effect. This work reviews common pitfalls and sources of ambiguity in the acquisition and interpretation of preclinical FLASH data to support clinical application. In particular, the widespread use of fixed single-dose study designs, over-reliance on differential endpoint-based metrics, and limited quantification of effect size may obscure the true magnitude and clinical relevance of observed effects. Moreover, small dose-modifying effects are highly susceptible to experimental and biological variability, including dosimetric uncertainties, endpoint sensitivity, and environmental factors such as oxygenation. Heterogeneity in experimental protocols and endpoints further complicates cross-study comparisons. Addressing these challenges through improved quantitative characterisation, harmonised methodologies, and transparent reporting will be essential to enable robust interpretation and support the clinical translation of FLASH-RT.
+
+---
+
+## 4. Photon FLASH spares radiation-induced lung injury and pulmonary hypertension in a preclinical model.
+Authors: Brown KH, Ghita-Pettigrew M, McCabe L, McDowell MP, Kerr BN, Walls GM, McMahon SJ, Butterworth KT
+Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2027)
+Identifiers: PMID 42925958; DOI 10.1016/j.radonc.2026.111822
+URL: https://pubmed.ncbi.nlm.nih.gov/42925958/
+Category: Radiobiology | Tags: Radiobiology
+
+Abstract: INTRODUCTION: Ultra-high dose rate (UHDR) radiotherapy has shown significant promise in reducing normal tissue toxicities with equivalent tumour control compared to conventional (CONV) dose rates termed the FLASH effect. In this study, we compared radiation-induced lung injury and changes in the pulmonary circulation following localised right lung irradiation at UHDR and CONV exposures using photons. METHODS: Acute and late pulmonary radiation responses were assessed in pneumonitis (C3H/NeJ) and fibrosis prone (C57BL/6) mice. 18 Gy was delivered to the right lung at CONV (0.05 Gy/s), FLASH (76.2 Gy/s) and FLASH split dose (FSD, average 2.6 Gy/s) exposures. Early responses (72 h and 4 weeks after irradiation) were investigated by immunohistochemistry (Ly6G, F4/80), fluorescence staining (EdU) and serum profiling (cytokines and lipid peroxidation assays). Fibrosis was assessed at 30 weeks after irradiation by cone-beam CT (CBCT) analysis and quantification of collagen, senescence (p21) and TGF-β levels. Changes in pulmonary vasculature and transthoracic echocardiography (TTE) was assessed in C57BL/6 mice at 30 weeks to characterise changes in the pulmonary circulation associated with pulmonary hypertension (PH). RESULTS: At early timepoints, UHDR exposures led to reduced immune cell infiltration (neutrophils and macrophages) and tissue damage in comparison to CONV and FSD groups. Serum analysis supported FLASH sparing with decreased levels of markers associated with chronic inflammation and increased markers of tissue repair in comparison to CONV and FSD groups. At 30 weeks after irradiation at a UHDR, the lung parenchyma was structurally similar to controls (p = 0.33) with minimal collagen deposition supported by CBCT tissue density analysis. In contrast, CONV and FSD animals showed significant collagen deposition (p < 0.01) with thickened alveolar septa and reduced alveolar air spaces. UHDR exposures significantly reduced functional and histological metrics of PH (p < 0.05) compared to CONV. CONCLUSIONS: UHDR photons significantly reduce radiation-induced pneumonitis and fibrosis with secondary effects on the pulmonary circulation sparing PH.
+
+---
+
+## 5. From clinical to synchrotron irradiations: boosting brain cancer treatment though a synergistic combination of TMZ and BrUdR with radiation.
+Authors: Hollis C, Khochaiche A, Valceski M, Engels E, Vogel S, Paino J, Potter D, Cameron M et al.
+Journal: International journal of radiation biology (2027)
+Identifiers: PMID 42720999; DOI 10.1080/09553002.2026.2728690
+URL: https://pubmed.ncbi.nlm.nih.gov/42720999/
+Category: Radiobiology | Tags: Radiobiology, Beam Delivery & Technology
+
+Abstract: PURPOSE: DNA incorporated bromodeoxyuridine (BrUdR) can locally enhance tumor damage when irradiated with the optimal energy for the Z of bromine in BrUdR. This research investigates the potential for improved treatment outcomes for brain cancer patients by combining the current standard treatment of radiotherapy and Temozolomide (TMZ) with DNA incorporated BrUdR and irradiation with megavoltage, kilovoltage or synchrotron radiations. MATERIALS AND METHODS: Clonogenic assay was the endpoint for the assessment of 9LGS gliosarcoma cells pre-exposed to TMZ or BrUdR singly or co-administered. 9LGS cells were irradiated with x-rays at either clinically available low dose rate megavoltage, or orthovoltage and ultra-high dose rate synchrotron radiations. Results were supported by cell cycle, BrUdR uptake, senescence, and γH2AX double strand break analysis. RESULTS: BrUdR incorporation increased when combined with TMZ compared to 9LGS treated with BrUdR alone. For all beams tested, increased cell death was observed for 9LGS treated with BrUdR and BrUdR + TMZ with greatest radiosensitivity for 9LGS pre-exposed to BrUdR + TMZ. This correlated with additional incorporation of BrUdR and more cells in the radiosensitive G2/M phase. Maximum radiosensitivity was observed for 9LGS treated with BrUdR + TMZ and irradiated at an ultra-high dose rate. CONCLUSION: This study demonstrated significant and synergistic, increases in cell death are achievable when BrUdR + TMZ treated cells are irradiated with ultra-high dose rate synchrotron radiation, highlighting the potential of this novel combination to treat brain cancer. Of equal significance is that co-administration of BrUdR and TMZ increased cell death with 6 MV irradiation.
+
+---
+
+## 6. Radiation Dose-Dependent Skin Toxicity and Therapeutic Advantage of FLASH Radiation Therapy Via Immune Modulation.
+Authors: Paillas S, Then CK, Suárez-Bonnet A, Priestnall SL, Kumaran G, Ruan JL, Tullis IDC, Olcina MM et al.
+Journal: International journal of radiation oncology, biology, physics (2027)
+Identifiers: PMID 42176866; DOI 10.1016/j.ijrobp.2026.05.015
+URL: https://pubmed.ncbi.nlm.nih.gov/42176866/
+Category: Radiobiology | Tags: Radiobiology
+
+Abstract: PURPOSE: FLASH radiation therapy shows promise in reducing normal tissue toxicity compared with conventional radiation therapy. Although several studies report skin-sparing effects of FLASH, few have quantitatively assessed this effect or explored underlying immunological mechanisms. METHODS AND MATERIALS: We quantified the skin-sparing effect of FLASH after single and fractionated hemithorax irradiation in mice. Multiplex gene expression analysis and immune profiling were performed to assess the immune status of irradiated skin. We also investigated the impact of CD8+ T-cell depletion for the different irradiation conditions. RESULTS: FLASH irradiation significantly delayed the onset and reduced the severity of skin toxicity compared with conventional irradiation for both single and fractionated irradiation (P < .001), with a dose-modifying factor of ≈1.5 after single dose irradiation and a similar level of dose-modifying factor (∼1.5) for fractionated irradiation. FLASH-irradiated mice showed dampened immune activation and greater preservation of immune cell populations. CD8+ T-cell depletion exacerbated skin toxicity and inflammatory response after conventional but not FLASH irradiation. CONCLUSIONS: Conventional radiation-induced skin toxicity is dose dependent and strongly linked to subsequent immune dysfunction, with stronger toxicity under immunocompromised conditions. FLASH irradiation provides significant reduction in skin toxicity, an effect maintained with hypofractionated regimens and in immunocompromised conditions. These findings underscore the clinical potential of FLASH radiation therapy, where normal tissue toxicity limits treatment and reveal an immune-mediated contribution to its protective effect.
+
+---
+
+## 7. Glycolytic reprogramming and immune ecosystem remodelling in the nasopharyngeal carcinoma tumour microenvironment at single-cell resolution, with a parallel preclinical radiation-induced cardiac injury context.
+Authors: Hu S, Su X, Wu Y, Qiu X, Zhu W, Zhu Z
+Journal: Frontiers in cardiovascular medicine (2026)
+Identifiers: PMID 43207677; DOI 10.3389/fcvm.2026.1964534; PMC PMC13877349 (open access)
+URL: https://pubmed.ncbi.nlm.nih.gov/43207677/
+Category: Radiobiology | Tags: Radiobiology, Modeling & Mechanisms
+
+Abstract: BACKGROUND: Nasopharyngeal carcinoma (NPC) exhibits marked metabolic and immune heterogeneity. Tumour glycolytic reprogramming can reinforce hypoxia-associated and immunosuppressive states, whereas irradiation can induce inflammatory and fibrotic responses in cardiac tissue. We therefore examined glycolytic and immune-state remodelling in NPC and interpreted these findings alongside a separate preclinical radiation-induced cardiac transcriptomic model. METHODS: Public single-cell RNA sequencing data from GSE162025 were re-analysed using 10 patient-matched NPC tumour/peripheral blood pairs, cell type annotation, glycolysis and hypoxia module scoring, and paired patient-level pseudobulk contrasts. Targeted qRT-PCR assessed selected glycolytic transcripts in CNE-2 and HONE-1 NPC cells relative to NP69 cells and measured VCAM1, ICAM1, and IL6 transcripts in HUVECs after 24 h exposure to NPC-cell conditioned medium. Separately, GSE261367 mouse heart-apex bulk RNA sequencing data [non-irradiated controls (NR), n = 4; standard proton radiotherapy (S-PRT), n = 4; FLASH proton radiotherapy (F-PRT), n = 3] collected 2 weeks after a single 40 Gy dose to the cardiac apex were analysed for differential expression and prespecified inflammatory, fibrotic, endothelial, hypoxia, and glycolysis modules. RESULTS: After quality control, 176,430 cells were retained. Epithelial and expression-defined malignant cells had the highest mean glycolysis scores (0.20 and 0.19, respectively). Fifteen of 19 glycolytic genes were more highly expressed in tumour than blood, and paired patient-level contrasts identified 13 genes with nominal p < 0.05, led by lactate dehydrogenase A (LDHA) (median log2FC 0.67). Tumours also exhibited higher frequencies of exhaustion/regulatory markers, including PDCD1 and CTLA4. Targeted qRT-PCR showed higher glycolytic transcript abundance in NPC cell lines, and NPC-cell conditioned medium increased VCAM1, ICAM1, and IL6 expression in HUVECs. In the mouse cardiac dataset, inflammatory module scores increased after irradiation, and S-PRT showed higher fibrosis and lower endothelial module scores than non-irradiated hearts; neither the S-PRT-vs.-NR nor the F-PRT-vs.-NR transcript-level contrast survived false discovery rate (FDR)< 0.05, and predefined module profiles summarise the cardiac response at the level of coordinated biological programmes. CONCLUSIONS: NPC glycolytic reprogramming is associated with hypoxia-linked and immunosuppressive tumour microenvironment states. The conditioned-medium experiments showed endothelial activation in response to tumour-derived soluble factors. In parallel, the mouse cardiac transcriptomes described inflammatory, fibrotic, and endothelial module patterns after focal irradiation.
+
+---
+
+## 8. Impact of Dose, Time, and Increasing Gaps in Dose Delivery on the FLASH Effect in Mouse Skin.
+Authors: Huang Q, Gerweck L, Cascio E, Huang P, Rothwell B, González TR, Schuemann J
+Journal: Radiation research (2026)
+Identifiers: PMID 43164213; DOI 10.1667/RADE-25-00238.1
+URL: https://pubmed.ncbi.nlm.nih.gov/43164213/
+Category: Radiobiology | Tags: Radiobiology, Modeling & Mechanisms, Physics & Dosimetry
+
+Abstract: Preclinical FLASH animal studies have primarily employed large single doses of radiation. These results suggest that the FLASH normal tissue-sparing effect may most readily be observed in the context of radiosurgery and stereotactic body radiotherapy, whereas most clinical schedules employ small doses per fraction. The present study examines the impact of dose size, dose rate, and overall treatment time on the magnitude of the FLASH sparing effect in mouse skin. Mouse skin contraction was evaluated 55 days after 27 Gy irradiation, delivered at FLASH (127.5 ± 2.5 Gy/s for 0.213 s) and conventional dose rates (CDR, 0.5 ± 0.01 Gy/s for 54 s). In addition, we introduced time gaps in dose delivery. This approach was based on the hypothesis that oxygen depletion is the mechanism of FLASH tissue sparing, with the loss of tissue sparing corresponding to the time for tissue to reoxygenate. Tissue irradiated with proton spot scanning FLASH treatments may experience similar time structures. To evaluate the impact of dose per pulse size, we delivered 27 Gy in 2 pulses of 13.5 Gy, 4 pulses of 6.75 Gy and 8 pulses of 3.375 Gy over the same 54 s time frame to deliver 27 Gy conventional dose rate irradiation. For each of the beam pulses, the instantaneous FLASH dose rate was 127.5 ± 2.5 Gy/s. To evaluate the impact of longer time intervals that would occur, for example, between treatment fields, two FLASH pulses of 13.5 Gy/pulse were administered, each lasting 0.125 s and separated by up to 150 s. To measure skin contraction, two tattoo dots were placed ∼1 cm apart on the hind leg of each mouse. The legs were then irradiated with a 1.6 × 1.2 cm2 elliptical beam covering the tattoos. The decrease in the distance between the dots was evaluated at four-day intervals from day 4 to day 20 and weekly thereafter. Delivering a dose of 27 Gy in 2, 4, or 8 equally spaced pulses over 54 s, which is the same as the CDR irradiation time for 27 Gy, resulted in no observed difference in the contraction fraction for any spacing. When a single 27 Gy FLASH dose was administered or the dose was delivered in two 13.5 Gy pulses separated by only 0.125 s, a tissue sparing effect was observed compared to CDR. However, the FLASH effect was no longer observed at pulse separations of 0.463 s or longer, corresponding to dose rates of 40 Gy/s or lower. Our data show that administration of two dose pulses of FLASH irradiation does not elicit a tissue-sparing effect when a time of 0.463 s or longer elapses between pulses. The results indicate that the FLASH effect depends on the total time required to deliver the total dose. This study does not prove oxygen depletion as the mechanism of the FLASH effect, but it is consistent with it, with tissue reoxygenation during a 0.463 s interval or longer between irradiation pulses resulting in a loss of the FLASH tissue effect.
+
+---
+
+## 9. Tumor control and normal tissue sparing of FLASH versus conventional radiotherapy in MC38 tumor-bearing mice.
+Authors: Wang N, He X, Fang Z, Wang J, Yu J, Zhao Z, Zhang Y, Chen Y et al.
+Journal: International journal of radiation biology (2026)
+Identifiers: PMID 43147554; DOI 10.1080/09553002.2026.2765917
+URL: https://pubmed.ncbi.nlm.nih.gov/43147554/
+Category: Radiobiology | Tags: Radiobiology
+
+Abstract: PURPOSE: This preliminary study aimed to compare two dose rates of ultra-high-dose-rate FLASH radiotherapy and evaluate their effects on tumor control and acute normal tissue injury at a single radiation dose. MATERIALS AND METHODS: Using an MC38 colon cancer tumor-bearing mouse model, we compared the therapeutic efficacy and systemic responses to conventional radiotherapy (2 Gy/min; CONV) and FLASH radiotherapy delivered at two dose rates (100 Gy/s, FLASH 100; 200 Gy/s, FLASH 200). Tumor DNA damage, cell proliferation, and necrosis were assessed, together with intestinal mucosal architecture, splenic lymphoid tissue integrity, peripheral blood cell counts, and inflammatory cytokine levels 3 days after irradiation. RESULTS: The two FLASH dose rates tested produced different outcomes. FLASH 100 showed the most favorable overall profile, inducing more pronounced tumor DNA damage, greater inhibition of cell proliferation, and more extensive necrosis, while better preserving intestinal mucosal architecture, splenic lymphoid tissue integrity, and peripheral blood cell counts. Systemically, FLASH 100 attenuated the increase in inflammatory cytokines observed after CONV radiotherapy and was associated with a significant increase in TNF-α, a cytokine linked to antitumor immune responses. In contrast, FLASH 200 showed less favorable effects on both tumor control and normal tissue protection, with no statistically significant differences from CONV radiotherapy. CONCLUSIONS: In this pilot study, single-fraction 12 Gy FLASH radiotherapy delivered at 100 Gy/s showed a more favorable overall efficacy profile than conventional radiotherapy and FLASH delivered at 200 Gy/s in a subcutaneous MC38 tumor model. It enhanced tumor growth inhibition while partially sparing radiosensitive normal tissues. These findings are limited to the specific dose-rate conditions and preclinical model investigated; validation across multiple parameters and in larger cohorts is needed before 100 Gy/s can be considered a clinically translatable strategy for colorectal FLASH radiotherapy.
+
+---
+
+## 10. X-ray FLASH: Technologies, evidence and challenges to translation.
 Authors: Brown KH, Ghita-Pettigrew M, McDowell MP, McIvor MP, Moss DY, Kerr BN, McMahon SJ, Butterworth KT
 Journal: The British journal of radiology (2026)
 Identifiers: PMID 43082239; DOI 10.1093/bjr/tqag289
@@ -27,10 +115,10 @@ Abstract: The FLASH effect describes the unique radiobiological advantages of ul
 
 ---
 
-## 3. Multi-beam FLASH-RT preserves skin sparing and reveals novel tissue oxygen dynamics in a murine model.
+## 11. Multi-beam FLASH-RT preserves skin sparing and reveals novel tissue oxygen dynamics in a murine model.
 Authors: Narita C, Willy K, Gunn J, Ilina A, Hunter DI, Cao X, Bruza P, Gladstone DJ et al.
 Journal: Physics in medicine and biology (2026)
-Identifiers: PMID 43056861; DOI 10.1088/1361-6560/aec4b7
+Identifiers: PMID 43056861; DOI 10.1088/1361-6560/aec4b7; PMC PMC13842577 (open access)
 URL: https://pubmed.ncbi.nlm.nih.gov/43056861/
 Category: Radiobiology | Tags: Radiobiology, Treatment Planning & Optimization
 
@@ -38,7 +126,7 @@ Abstract: Objective. The goal of this project was to investigate whether the FLA
 
 ---
 
-## 4. Ultrahigh-Dose-Rate Radiation Therapy Spares Lymphocytes and Increases T cell Infiltration in Human Papillomavirus-Positive Tumors.
+## 12. Ultrahigh-Dose-Rate Radiation Therapy Spares Lymphocytes and Increases T cell Infiltration in Human Papillomavirus-Positive Tumors.
 Authors: Saenz FR, Velasquez B, Waldrop T, Aguilar E, Cox KR, Delahoussaye A, Laberiano-Fernandez C, Clemente LC et al.
 Journal: Advances in radiation oncology (2026)
 Identifiers: PMID 43054448; DOI 10.1016/j.adro.2026.102138; PMC PMC13779116 (open access)
@@ -49,7 +137,7 @@ Abstract: PURPOSE: Radiation therapy (RT) delivered at conventional dose rates (
 
 ---
 
-## 5. Feasibility of ESR measurements in living zebrafish embryos following conventional and ultra-high dose rate irradiation.
+## 13. Feasibility of ESR measurements in living zebrafish embryos following conventional and ultra-high dose rate irradiation.
 Authors: Pehlivan J, Govorukhin A, Brand M, Hans S, Horst F, Jäkel O, Leichtle D, Lessmann E et al.
 Journal: Physics in medicine and biology (2026)
 Identifiers: PMID 43024954; DOI 10.1088/1361-6560/aec216
@@ -60,7 +148,7 @@ Abstract: Objective.The FLASH effect has been reported to reduce normal tissue t
 
 ---
 
-## 6. Tissue microvascular dynamics as a functional imaging biomarker of the FLASH effect in radiotherapy.
+## 14. Tissue microvascular dynamics as a functional imaging biomarker of the FLASH effect in radiotherapy.
 Authors: Demidov VV, Cao X, Ashraf MR, Rahman M, Demidova O, Zhang R, Williams BB, Gladstone DJ et al.
 Journal: Scientific reports (2026)
 Identifiers: PMID 43019218; DOI 10.1038/s41598-026-66601-2; PMC PMC13751290 (open access)
@@ -71,7 +159,7 @@ Abstract: Ultra-high dose rate radiotherapy (UHDR) has shown promise in reducing
 
 ---
 
-## 7. Platinum Nanoparticle Radioenhancement is Preserved Under FLASH Very High-Energy Electron Irradiation: An in vitro Tumor Spheroid Study.
+## 15. Platinum Nanoparticle Radioenhancement is Preserved Under FLASH Very High-Energy Electron Irradiation: An in vitro Tumor Spheroid Study.
 Authors: Feghali F, Maury P, Schott C, Korysko P, Gilardi A, Tangari G, Farabolini W, Ollivier J et al.
 Journal: International journal of nanomedicine (2026)
 Identifiers: PMID 42992148; DOI 10.2147/IJN.S631911; PMC PMC13738228 (open access)
@@ -82,7 +170,7 @@ Abstract: INTRODUCTION: Nanoparticle (NP) mediated radioenhancement has been wid
 
 ---
 
-## 8. Differences in Biological Responses to Ultra-high Dose Rate Proton Irradiation Between Entrance and SOBP Regions In Vitro.
+## 16. Differences in Biological Responses to Ultra-high Dose Rate Proton Irradiation Between Entrance and SOBP Regions In Vitro.
 Authors: Nomura S, Hasegawa M, Inoue J, Inoue K, Yoshimura H, Isohashi F, Mori E
 Journal: Anticancer research (2026)
 Identifiers: PMID 42946440; DOI 10.21873/anticanres.18439
@@ -93,29 +181,7 @@ Abstract: BACKGROUND/AIM: Ultra-high dose rate (FLASH) radiotherapy has been rep
 
 ---
 
-## 9. Mind the data: pitfalls and perspectives in acquiring and interpreting preclinical evidence for the FLASH effect.
-Authors: Böhlen TT, Sesink A, Adrian G, Beyreuther E, Desmet A, Grilj V, Guckenberger M, Montay-Gruel P et al.
-Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2026)
-Identifiers: PMID 42925959; DOI 10.1016/j.radonc.2026.111819
-URL: https://pubmed.ncbi.nlm.nih.gov/42925959/
-Category: Radiobiology | Tags: Radiobiology, Physics & Dosimetry, Clinical & Translational
-
-Abstract: FLASH radiotherapy (FLASH-RT) has rapidly emerged as a promising approach to widen the therapeutic window through differential sparing of normal tissue. However, despite substantial experimental activity, uncertainties remain regarding the magnitude, reproducibility, and determinants of the FLASH effect. This work reviews common pitfalls and sources of ambiguity in the acquisition and interpretation of preclinical FLASH data to support clinical application. In particular, the widespread use of fixed single-dose study designs, over-reliance on differential endpoint-based metrics, and limited quantification of effect size may obscure the true magnitude and clinical relevance of observed effects. Moreover, small dose-modifying effects are highly susceptible to experimental and biological variability, including dosimetric uncertainties, endpoint sensitivity, and environmental factors such as oxygenation. Heterogeneity in experimental protocols and endpoints further complicates cross-study comparisons. Addressing these challenges through improved quantitative characterisation, harmonised methodologies, and transparent reporting will be essential to enable robust interpretation and support the clinical translation of FLASH-RT.
-
----
-
-## 10. Photon FLASH spares radiation-induced lung injury and pulmonary hypertension in a preclinical model.
-Authors: Brown KH, Ghita-Pettigrew M, McCabe L, McDowell MP, Kerr BN, Walls GM, McMahon SJ, Butterworth KT
-Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2026)
-Identifiers: PMID 42925958; DOI 10.1016/j.radonc.2026.111822
-URL: https://pubmed.ncbi.nlm.nih.gov/42925958/
-Category: Radiobiology | Tags: Radiobiology
-
-Abstract: INTRODUCTION: Ultra-high dose rate (UHDR) radiotherapy has shown significant promise in reducing normal tissue toxicities with equivalent tumour control compared to conventional (CONV) dose rates termed the FLASH effect. In this study, we compared radiation-induced lung injury and changes in the pulmonary circulation following localised right lung irradiation at UHDR and CONV exposures using photons. METHODS: Acute and late pulmonary radiation responses were assessed in pneumonitis (C3H/NeJ) and fibrosis prone (C57BL/6) mice. 18 Gy was delivered to the right lung at CONV (0.05 Gy/s), FLASH (76.2 Gy/s) and FLASH split dose (FSD, average 2.6 Gy/s) exposures. Early responses (72 h and 4 weeks after irradiation) were investigated by immunohistochemistry (Ly6G, F4/80), fluorescence staining (EdU) and serum profiling (cytokines and lipid peroxidation assays). Fibrosis was assessed at 30 weeks after irradiation by cone-beam CT (CBCT) analysis and quantification of collagen, senescence (p21) and TGF-β levels. Changes in pulmonary vasculature and transthoracic echocardiography (TTE) was assessed in C57BL/6 mice at 30 weeks to characterise changes in the pulmonary circulation associated with pulmonary hypertension (PH). RESULTS: At early timepoints, UHDR exposures led to reduced immune cell infiltration (neutrophils and macrophages) and tissue damage in comparison to CONV and FSD groups. Serum analysis supported FLASH sparing with decreased levels of markers associated with chronic inflammation and increased markers of tissue repair in comparison to CONV and FSD groups. At 30 weeks after irradiation at a UHDR, the lung parenchyma was structurally similar to controls (p = 0.33) with minimal collagen deposition supported by CBCT tissue density analysis. In contrast, CONV and FSD animals showed significant collagen deposition (p < 0.01) with thickened alveolar septa and reduced alveolar air spaces. UHDR exposures significantly reduced functional and histological metrics of PH (p < 0.05) compared to CONV. CONCLUSIONS: UHDR photons significantly reduce radiation-induced pneumonitis and fibrosis with secondary effects on the pulmonary circulation sparing PH.
-
----
-
-## 11. Impact of proton LET and ultrahigh dose-rate on the structural integrity of DNA in solution.
+## 17. Impact of proton LET and ultrahigh dose-rate on the structural integrity of DNA in solution.
 Authors: Adhikary A, Sforza DM, Yin L, Bunz F, Rezaee M
 Journal: International journal of radiation biology (2026)
 Identifiers: PMID 42905122; DOI 10.1080/09553002.2026.2747690
@@ -126,7 +192,7 @@ Abstract: PURPOSE: Ultra-high dose-rate (UHDR) irradiation reduces normal tissue
 
 ---
 
-## 12. FLASH effect on the liver and spleen of mice-a transcriptional perspective.
+## 18. FLASH effect on the liver and spleen of mice-a transcriptional perspective.
 Authors: Ma Y, Zhu X, Yang T, Lv J, Yan X, Yang G, Lin X, Cao Z
 Journal: Medical physics (2026)
 Identifiers: PMID 42904553; DOI 10.1002/mp.70720
@@ -137,7 +203,7 @@ Abstract: BACKGROUND: FLASH radiotherapy (FLASH-RT), delivered at an ultra-high 
 
 ---
 
-## 13. Selective lipid metabolic remodelling in radiosensitive normal tissues after FLASH radiotherapy.
+## 19. Selective lipid metabolic remodelling in radiosensitive normal tissues after FLASH radiotherapy.
 Authors: Aramaki S, Dubail M, Sertorio M, Rahman MM, Afroz MS, Zhang C, Tang L, Wakabayashi K et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2026)
 Identifiers: PMID 42874779; DOI 10.1016/j.radonc.2026.111825
@@ -148,7 +214,7 @@ Abstract: BACKGROUND AND PURPOSE: FLASH radiotherapy, delivered at ultra-high do
 
 ---
 
-## 14. Context-Dependent Radioenhancement by Platinum Nanoparticles Under Conventional and Ultra-High Dose-Rate "FLASH" Radiotherapy.
+## 20. Context-Dependent Radioenhancement by Platinum Nanoparticles Under Conventional and Ultra-High Dose-Rate "FLASH" Radiotherapy.
 Authors: Schott C, Feghali F, Gerbé de Thoré M, Joudat A, Meziani L, Rajpal A, Liu W, Manoliu T et al.
 Journal: Small (Weinheim an der Bergstrasse, Germany) (2026)
 Identifiers: PMID 42816461; DOI 10.1002/smll.75792; PMC PMC13805470 (open access)
@@ -159,7 +225,7 @@ Abstract: Metallic nanoparticles (NPs) and ultra-high dose rate (UHDR, FLASH) ir
 
 ---
 
-## 15. Very high energy electron radiotherapy and gold nanoparticle radiosensitisation: Quantifying DNA damage enhancement in pBR322 plasmids.
+## 21. Very high energy electron radiotherapy and gold nanoparticle radiosensitisation: Quantifying DNA damage enhancement in pBR322 plasmids.
 Authors: Small KL, Korysko P, Gilardi A, Tangari G, Farabolini W, Corsini R, Jones RM
 Journal: Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB) (2026)
 Identifiers: PMID 42801889; DOI 10.1016/j.ejmp.2026.107177
@@ -170,7 +236,7 @@ Abstract: While novel radiotherapy modalities such as VHEE (Very High Energy Ele
 
 ---
 
-## 16. BKCa channel deletion modulates the DNA damage response to electron ultra-high dose rate irradiation in glioblastoma cells.
+## 22. BKCa channel deletion modulates the DNA damage response to electron ultra-high dose rate irradiation in glioblastoma cells.
 Authors: Maliszewska-Olejniczak K, Fryc M, Kustra A, Wiktorska K, Lenartowicz-Gasik A, Soroka W, Rzadkiewicz J, Żochowska M et al.
 Journal: Journal of neuro-oncology (2026)
 Identifiers: PMID 42773351; DOI 10.1007/s11060-026-05804-z; PMC PMC13597620 (open access)
@@ -181,7 +247,7 @@ Abstract: PURPOSE: Large-conductance Ca2 +-activated potassium (BKCa) channels h
 
 ---
 
-## 17. Corrigendum to "Impact of oxygen deprivation on the FLASH effect for skin toxicity in a murine model" [Radiother. Oncol. 214 (2026) 111277].
+## 23. Corrigendum to "Impact of oxygen deprivation on the FLASH effect for skin toxicity in a murine model" [Radiother. Oncol. 214 (2026) 111277].
 Authors: Hansen AH, Poulsen PR, Kristensen L, Møller VV, Sinha PM, Johansen JG, Sørensen BS
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2026)
 Identifiers: PMID 42759211; DOI 10.1016/j.radonc.2026.111772
@@ -192,7 +258,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 18. X‑ray FLASH RT inhibits lung cancer bone metastasis via activating CD4⁺ T-cell‑mediated antitumor immunity with modulation of Th17 cell response.
+## 24. X‑ray FLASH RT inhibits lung cancer bone metastasis via activating CD4⁺ T-cell‑mediated antitumor immunity with modulation of Th17 cell response.
 Authors: Huang Y, Wu T, Yang W, Liang YY, Sun YF, Ma CF, Tang R, Liang RC et al.
 Journal: Oncoimmunology (2026)
 Identifiers: PMID 42752269; DOI 10.1080/2162402X.2026.2706271; PMC PMC13596902 (open access)
@@ -203,18 +269,7 @@ Abstract: Lung cancer is characterized by rapid progression and poor prognosis, 
 
 ---
 
-## 19. From clinical to synchrotron irradiations: boosting brain cancer treatment though a synergistic combination of TMZ and BrUdR with radiation.
-Authors: Hollis C, Khochaiche A, Valceski M, Engels E, Vogel S, Paino J, Potter D, Cameron M et al.
-Journal: International journal of radiation biology (2026)
-Identifiers: PMID 42720999; DOI 10.1080/09553002.2026.2728690
-URL: https://pubmed.ncbi.nlm.nih.gov/42720999/
-Category: Radiobiology | Tags: Radiobiology, Beam Delivery & Technology
-
-Abstract: Purpose DNA incorporated bromodeoxyuridine (BrUdR) can locally enhance tumor damage when irradiated with the optimal energy for the Z of bromine in BrUdR. This research investigates the potential for improved treatment outcomes for brain cancer patients by combining the current standard treatment of radiotherapy and Temozolomide (TMZ) with DNA incorporated BrUdR and irradiation with megavoltage, kilovoltage or synchrotron radiations.Materials and methods Clonogenic assay was the endpoint for the assessment of 9LGS gliosarcoma cells pre-exposed to TMZ or BrUdR singly or co-administered. 9LGS cells were irradiated with x-rays at either clinically available low dose rate megavoltage, or orthovoltage and ultra-high dose rate synchrotron radiations. Results were supported by cell cycle, BrUdR uptake, senescence, and γH2AX double strand break analysis.Results BrUdR incorporation increased when combined with TMZ compared to 9LGS treated with BrUdR alone. For all beams tested, increased cell death was observed for 9LGS treated with BrUdR and BrUdR + TMZ with greatest radiosensitivity for 9LGS pre-exposed to BrUdR + TMZ. This correlated with additional incorporation of BrUdR and more cells in the radiosensitive G2/M phase. Maximum radiosensitivity was observed for 9LGS treated with BrUdR + TMZ and irradiated at an ultra-high dose rate.Conclusion This study demonstrated significant and synergistic, increases in cell death are achievable when BrUdR + TMZ treated cells are irradiated with ultra-high dose rate synchrotron radiation, highlighting the potential of this novel combination to treat brain cancer. Of equal significance is that co-administration of BrUdR and TMZ increased cell death with 6 MV irradiation.
-
----
-
-## 20. Antitumor Activity of Combined Topoisomerase Inhibition and FLASH Radiotherapy in Head and Neck Carcinoma Biomodels.
+## 25. Antitumor Activity of Combined Topoisomerase Inhibition and FLASH Radiotherapy in Head and Neck Carcinoma Biomodels.
 Authors: Sarogni P, Brindani N, Frusca V, Santi M, Cavalieri A, Celentano M, Menicagli M, Marranci A et al.
 Journal: MedComm (2026)
 Identifiers: PMID 42688459; DOI 10.1002/mco2.70937; PMC PMC13535334 (open access)
@@ -225,7 +280,7 @@ Abstract: Locally advanced head and neck carcinoma remains associated with high 
 
 ---
 
-## 21. Mitochondrial remodeling after conventional and ultra-high dose rate irradiation in head and neck carcinoma cells in vitro.
+## 26. Mitochondrial remodeling after conventional and ultra-high dose rate irradiation in head and neck carcinoma cells in vitro.
 Authors: Silva LL, Liu T, Hörberger F, Chamkha I, Li N, Ceberg C, Elmér E, Adrian G et al.
 Journal: Clinical and translational radiation oncology (2026)
 Identifiers: PMID 42662751; DOI 10.1016/j.ctro.2026.101252; PMC PMC13520611 (open access)
@@ -236,7 +291,7 @@ Abstract: BACKGROUND AND PURPOSE: Ultra-high dose rate (UHDR) irradiation is bei
 
 ---
 
-## 22. FLASH Proton Radiation Therapy Preserves Ocular Structure and Function Without Compromising Antitumor Efficacy.
+## 27. FLASH Proton Radiation Therapy Preserves Ocular Structure and Function Without Compromising Antitumor Efficacy.
 Authors: Amit U, Bell BA, Hoyek EE, Velalopoulou A, Assenmacher CA, Kim MM, Verginadis II, Radaelli E et al.
 Journal: International journal of radiation oncology, biology, physics (2026)
 Identifiers: PMID 42648580; DOI 10.1016/j.ijrobp.2026.08.045
@@ -247,7 +302,7 @@ Abstract: PURPOSE: To evaluate the protective effects and therapeutic efficacy o
 
 ---
 
-## 23. Combined ultra-high and conventional dose rate irradiation spares murine normal skin and intestine from radiation induced acute toxicity.
+## 28. Combined ultra-high and conventional dose rate irradiation spares murine normal skin and intestine from radiation induced acute toxicity.
 Authors: Sesink A, Soutter L, Böhlen TT, Geyer R, Moeckli R, Bailat C, Grilj V
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2026)
 Identifiers: PMID 42633859; DOI 10.1016/j.radonc.2026.111747
@@ -258,7 +313,7 @@ Abstract: PURPOSE: Translating FLASH radiotherapy into clinical practice is limi
 
 ---
 
-## 24. Early molecular changes induced by FLASH irradiation in MCF10A and MDA-MB-231 breast cell lines.
+## 29. Early molecular changes induced by FLASH irradiation in MCF10A and MDA-MB-231 breast cell lines.
 Authors: Minafra L, Calvaruso M, Pucci G, Sarnari F, Russo G, Bravatà V, Cammarata FP, Di Martino F et al.
 Journal: Frontiers in oncology (2026)
 Identifiers: PMID 42582154; DOI 10.3389/fonc.2026.1857611; PMC PMC13457129 (open access)
@@ -269,7 +324,7 @@ Abstract: INTRODUCTION: We used the non-tumorigenic MCF10A and triple-negative M
 
 ---
 
-## 25. Investigation of FLASH Proton Radiation-Induced DNA Double-Strand Breaks in Plasmid DNA Using Atomic Force Microscopy.
+## 30. Investigation of FLASH Proton Radiation-Induced DNA Double-Strand Breaks in Plasmid DNA Using Atomic Force Microscopy.
 Authors: Pang D, Kaphle A, Yin L, Bai H, Wells M, Miles D, Sforza D, Li H et al.
 Journal: International journal of radiation oncology, biology, physics (2026)
 Identifiers: PMID 42556588; DOI 10.1016/j.ijrobp.2026.07.043
@@ -280,7 +335,7 @@ Abstract: PURPOSE: This study investigates how free radical scavenger concentrat
 
 ---
 
-## 26. Reduced corneal toxicity following whole brain irradiation in mice.
+## 31. Reduced corneal toxicity following whole brain irradiation in mice.
 Authors: Pillai V, Landi S, Uccheddu F, Di Martino F, Cavalieri A, Paiar F, Capaccioli S, Cicchi R et al.
 Journal: Clinical and translational radiation oncology (2026)
 Identifiers: PMID 42541254; DOI 10.1016/j.ctro.2026.101235; PMC PMC13427398 (open access)
@@ -291,7 +346,7 @@ Abstract: PURPOSE: The emergence of focal techniques such as stereotactic radios
 
 ---
 
-## 27. Changes in Yields of Water Radiolysis Species and Strand Breaks of Pbr322 Plasmid DNA under Ultra-high Dose Rate C Ions: Towards the Elucidation of the Mechanism of FLASH Radiotherapy.
+## 32. Changes in Yields of Water Radiolysis Species and Strand Breaks of pBR322 Plasmid DNA under Ultra-high Dose Rate C Ions: Towards the Elucidation of the Mechanism of FLASH Radiotherapy.
 Authors: Mamiya T, Kasamatsu K, Inaniwa T, Kurita K, Kodaira S, Konishi T, Kusumoto T
 Journal: Radiation research (2026)
 Identifiers: PMID 42457184; DOI 10.1667/RADE-25-00210.1
@@ -302,10 +357,10 @@ Abstract: To clarify the mechanisms of FLASH radiotherapy using C ion beams (373
 
 ---
 
-## 28. Mitochondrial Responses to Conventional and Ultra-High Dose Rate (FLASH) Radiation.
+## 33. Mitochondrial Responses to Conventional and Ultra-High Dose Rate (FLASH) Radiation.
 Authors: Caggiano EG, Elizondo ME, Hernandez AL, Waldrop T, Liu K, Gatica-Gutierrez H, Vargas-Hernández S, Mims N et al.
 Journal: International journal of radiation oncology, biology, physics (2026)
-Identifiers: PMID 42448000; DOI 10.1016/j.ijrobp.2026.07.006
+Identifiers: PMID 42448000; DOI 10.1016/j.ijrobp.2026.07.006; PMC PMC13835466 (open access)
 URL: https://pubmed.ncbi.nlm.nih.gov/42448000/
 Category: Radiobiology | Tags: Radiobiology, Modeling & Mechanisms
 
@@ -313,7 +368,7 @@ Abstract: PURPOSE: Ultra-high dose rate (>40 Gy/s, FLASH) radiation therapy (RT)
 
 ---
 
-## 29. Sustained AMPAR expression in CA3 neurons may mediate neuroprotection following FLASH-RT.
+## 34. Sustained AMPAR expression in CA3 neurons may mediate neuroprotection following FLASH-RT.
 Authors: Kunz LV, Almeida A, Knol M, Petit B, Kramár EA, Wood MA, Limoli CL, Vozenin MC
 Journal: Cell reports (2026)
 Identifiers: PMID 42441406; DOI 10.1016/j.celrep.2026.117670; PMC PMC13584352 (open access)
@@ -324,7 +379,7 @@ Abstract: To elucidate the early mechanisms underlying the long-term neuroprotec
 
 ---
 
-## 30. PROTAC-based nanoassemblies targeting BRD4 for potentiate FLASH radiosensitization therapy.
+## 35. PROTAC-based nanoassemblies targeting BRD4 for potentiate FLASH radiosensitization therapy.
 Authors: Xu R, Han X, Sun Y, Ma C, Liao S, Tang R, Pu Y, Zheng X et al.
 Journal: Materials today. Bio (2026)
 Identifiers: PMID 42436803; DOI 10.1016/j.mtbio.2026.103422; PMC PMC13355409 (open access)
@@ -335,7 +390,7 @@ Abstract: Ultrahigh dose-rate radiotherapy (FLASH-RT) represents a rapidly emerg
 
 ---
 
-## 31. Effects of Partial-body, Continuous/Pulse Irradiation at Dose Rates from Flash to Conventional Rates on the Level of Surviving Blood Lymphocytes: Modeling Approach. III. Lymphocyte Survival Is a Biomarker of Flash Sparing Effects.
+## 36. Effects of Partial-body, Continuous/Pulse Irradiation at Dose Rates from Flash to Conventional Rates on the Level of Surviving Blood Lymphocytes: Modeling Approach. III. Lymphocyte Survival Is a Biomarker of Flash Sparing Effects.
 Authors: Cucinotta FA, Smirnova OA
 Journal: Radiation research (2026)
 Identifiers: PMID 42431635; DOI 10.1667/RADE-25-00134.1
@@ -346,7 +401,7 @@ Abstract: Experimental data on magnitudes of sparing effects of whole-abdominal 
 
 ---
 
-## 32. FLASH radiation therapy mitigates immunogenic and pro-fibrotic transcriptomic responses in healthy lung tissue.
+## 37. FLASH radiation therapy mitigates immunogenic and pro-fibrotic transcriptomic responses in healthy lung tissue.
 Authors: Arrigo A, Brants L, Vanreusel V, Stevens P, Colijn A, Meijnders P, Verellen D, Poortmans P et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2026)
 Identifiers: PMID 42431271; DOI 10.1016/j.radonc.2026.111689
@@ -357,7 +412,7 @@ Abstract: To investigate why FLASH-radiation therapy (RT) minimises lung damage,
 
 ---
 
-## 33. The FLASH Effect in 3D and 2D Models: Preserving Tumor Control while Reducing Apoptosis in Normal Cells.
+## 38. The FLASH Effect in 3D and 2D Models: Preserving Tumor Control while Reducing Apoptosis in Normal Cells.
 Authors: Scarmelotto A, Lambert E, Delprat V, Koumeir C, Michiels C, Lucas S, Heuskin AC
 Journal: Radiation research (2026)
 Identifiers: PMID 42413926; DOI 10.1667/RADE-25-00051
@@ -368,7 +423,7 @@ Abstract: Irradiation at ultra-high dose rates is gaining increased attention du
 
 ---
 
-## 34. Ultra-High Dose-Rate Oxygen Depletion and Skin Response to Irradiation.
+## 39. Ultra-High Dose-Rate Oxygen Depletion and Skin Response to Irradiation.
 Authors: Huang Q, Gerweck L, Huang P, Cascio E, Rothwell B, González TR, Sunnerberg JP, Clark MA et al.
 Journal: Cancers (2026)
 Identifiers: PMID 42352543; DOI 10.3390/cancers18122011; PMC PMC13297236 (open access)
@@ -379,7 +434,7 @@ Abstract: Background/Objectives: This study investigates the hypothesis that tra
 
 ---
 
-## 35. Deciphering Ultra-High Dose Rate Irradiation with Drosophila melanogaster.
+## 40. Deciphering Ultra-High Dose Rate Irradiation with Drosophila melanogaster.
 Authors: Kreuzer M, Vetrugno I, Dal Bello R, Tanadini-Lang S, Brunner E, von Salis D, Manetsch D, Tewary S et al.
 Journal: Antioxidants (Basel, Switzerland) (2026)
 Identifiers: PMID 42352042; DOI 10.3390/antiox15060736; PMC PMC13296059 (open access)
@@ -390,7 +445,7 @@ Abstract: FLASH RT, which employs ultra-high dose rates (UHDR), has shown potent
 
 ---
 
-## 36. GSTM3 alleviates FLASH X-ray-induced testicular injury by modulating the ferroptosis pathway.
+## 41. GSTM3 alleviates FLASH X-ray-induced testicular injury by modulating the ferroptosis pathway.
 Authors: Zhi X, Du L, Huang X, Liu F, Ma N, Guo X, Wang Y, He Q et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2026)
 Identifiers: PMID 42342042; DOI 10.1016/j.radonc.2026.111667
@@ -401,7 +456,7 @@ Abstract: BACKGROUND AND PURPOSE: Although X-ray FLASH radiotherapy (FLASH-RT) h
 
 ---
 
-## 37. FLASH radiotherapy preserves hepatic function and maintains metabolic homeostasis in a murine breast cancer model: an experimental preclinical study.
+## 42. FLASH radiotherapy preserves hepatic function and maintains metabolic homeostasis in a murine breast cancer model: an experimental preclinical study.
 Authors: Lu X, Xie D, Cui L, Shang H, Zhou L
 Journal: Radiation oncology (London, England) (2026)
 Identifiers: PMID 42321761; DOI 10.1186/s13014-026-02878-x; PMC PMC13321411 (open access)
@@ -412,7 +467,7 @@ Abstract: BACKGROUND: Radiotherapy (RT) for treating breast cancer can result in
 
 ---
 
-## 38. Response of MRC-5 human lung fibroblasts to FLASH and conventional radiotherapy: A study on differential DNA damage and transcriptomic response.
+## 43. Response of MRC-5 human lung fibroblasts to FLASH and conventional radiotherapy: A study on differential DNA damage and transcriptomic response.
 Authors: Jiang Y, Wang X, Yang C, Wu J, Chen Y, Li J, Wang Q, Zhu W
 Journal: Computational biology and chemistry (2026)
 Identifiers: PMID 42314223; DOI 10.1016/j.compbiolchem.2026.109198
@@ -423,7 +478,7 @@ Abstract: Ultra-high dose rate FLASH radiotherapy can mitigate normal tissue tox
 
 ---
 
-## 39. Proton FLASH preserves neurocognition across delivery techniques: implications for clinical translation in pediatric brain tumors.
+## 44. Proton FLASH preserves neurocognition across delivery techniques: implications for clinical translation in pediatric brain tumors.
 Authors: Miles D, Sforza D, Tan N, Yang Y, Akter M, Chen X, Hutchison C, Helmbrecht H et al.
 Journal: bioRxiv : the preprint server for biology (2026)
 Identifiers: PMID 42282691; DOI 10.64898/2026.05.29.728901; PMC PMC13252068 (open access)
@@ -434,7 +489,7 @@ Abstract: BACKGROUND: Radiation therapy is integral to the curative treatment of
 
 ---
 
-## 40. FLASH reduces radiation-induced oral mucositis in a mouse model of Fanconi anemia.
+## 45. FLASH reduces radiation-induced oral mucositis in a mouse model of Fanconi anemia.
 Authors: Loo P, Pan M, Zhao M, Melemenidis S, Chen D, Whitmore L, Richter S, Dirbas FM et al.
 Journal: bioRxiv : the preprint server for biology (2026)
 Identifiers: PMID 42244584; DOI 10.64898/2026.05.25.727748; PMC PMC13232302 (open access)
@@ -445,7 +500,7 @@ Abstract: Patients with Fanconi anemia (FA) are particularly susceptible to deve
 
 ---
 
-## 41. Neuroprotection following FLASH-RT may be mediated by sustained glutamate receptor AMPAR activation in CA3 neurons.
+## 46. Neuroprotection following FLASH-RT may be mediated by sustained glutamate receptor AMPAR activation in CA3 neurons.
 Authors: Kunz LV, Almeida A, Knol M, Petit B, Kramár EA, Wood MA, Limoli CL, Vozenin MC
 Journal: bioRxiv : the preprint server for biology (2026)
 Identifiers: PMID 42239092; DOI 10.64898/2026.05.15.725423; PMC PMC13228234 (open access)
@@ -456,7 +511,7 @@ Abstract: To elucidate the early mechanisms underlying the long-term neuroprotec
 
 ---
 
-## 42. Musculoskeletal and Marrow Sparing With Proton FLASH Radiation Therapy in Juvenile Mice.
+## 47. Musculoskeletal and Marrow Sparing With Proton FLASH Radiation Therapy in Juvenile Mice.
 Authors: Hu Z, Titt U, Li Y, Konradsson E, Aguilar EA, Neill DW, Connell L, Wang X et al.
 Journal: International journal of radiation oncology, biology, physics (2026)
 Identifiers: PMID 42235691; DOI 10.1016/j.ijrobp.2026.05.045; PMC PMC13421987 (open access)
@@ -467,7 +522,7 @@ Abstract: PURPOSE: Radiation‑induced musculoskeletal toxicities are one of the
 
 ---
 
-## 43. For ultra-high dose rate carbon-ion irradiation, comparable beam parameters induce the equivalent cell sparing (FLASH) effect.
+## 48. For ultra-high dose rate carbon-ion irradiation, comparable beam parameters induce the equivalent cell sparing (FLASH) effect.
 Authors: Tsubouchi K, Yoshida Y, Yagi M, Minami K, Suda H, Nakao M, Yusa K, Tashiro M et al.
 Journal: Journal of radiation research (2026)
 Identifiers: PMID 42234857; DOI 10.1093/jrr/rrag039; PMC PMC13400559 (open access)
@@ -478,7 +533,7 @@ Abstract: Recently, ultra-high dose rate (uHDR) irradiation has received attenti
 
 ---
 
-## 44. Six-month evaluation of normal mouse brain side effects: Comparing FLASH and conventional proton partial brain irradiation.
+## 49. Six-month evaluation of normal mouse brain side effects: Comparing FLASH and conventional proton partial brain irradiation.
 Authors: Bernabei M, Nexhipi S, Bodenstein E, Horst F, Lühr A, Pawelke J, Schneider M, Schürer M et al.
 Journal: Clinical and translational radiation oncology (2026)
 Identifiers: PMID 42181161; DOI 10.1016/j.ctro.2026.101183; PMC PMC13195757 (open access)
@@ -489,18 +544,7 @@ Abstract: BACKGROUND AND PURPOSE: Preclinical studies demonstrated ultra-high do
 
 ---
 
-## 45. Radiation Dose-Dependent Skin Toxicity and Therapeutic Advantage of FLASH Radiation Therapy Via Immune Modulation.
-Authors: Paillas S, Then CK, Suárez-Bonnet A, Priestnall SL, Kumaran G, Ruan JL, Tullis IDC, Olcina MM et al.
-Journal: International journal of radiation oncology, biology, physics (2026)
-Identifiers: PMID 42176866; DOI 10.1016/j.ijrobp.2026.05.015
-URL: https://pubmed.ncbi.nlm.nih.gov/42176866/
-Category: Radiobiology | Tags: Radiobiology
-
-Abstract: PURPOSE: FLASH radiation therapy shows promise in reducing normal tissue toxicity compared with conventional radiation therapy. Although several studies report skin-sparing effects of FLASH, few have quantitatively assessed this effect or explored underlying immunological mechanisms. METHODS AND MATERIALS: We quantified the skin-sparing effect of FLASH after single and fractionated hemithorax irradiation in mice. Multiplex gene expression analysis and immune profiling were performed to assess the immune status of irradiated skin. We also investigated the impact of CD8+ T-cell depletion for the different irradiation conditions. RESULTS: FLASH irradiation significantly delayed the onset and reduced the severity of skin toxicity compared with conventional irradiation for both single and fractionated irradiation (P < .001), with a dose-modifying factor of ≈1.5 after single dose irradiation and a similar level of dose-modifying factor (∼1.5) for fractionated irradiation. FLASH-irradiated mice showed dampened immune activation and greater preservation of immune cell populations. CD8+ T-cell depletion exacerbated skin toxicity and inflammatory response after conventional but not FLASH irradiation. CONCLUSIONS: Conventional radiation-induced skin toxicity is dose dependent and strongly linked to subsequent immune dysfunction, with stronger toxicity under immunocompromised conditions. FLASH irradiation provides significant reduction in skin toxicity, an effect maintained with hypofractionated regimens and in immunocompromised conditions. These findings underscore the clinical potential of FLASH radiation therapy, where normal tissue toxicity limits treatment and reveal an immune-mediated contribution to its protective effect.
-
----
-
-## 46. Effect of oxygen and nanoparticles on human skin and colon cells exposed to synchrotron-based X-ray FLASH beams.
+## 50. Effect of oxygen and nanoparticles on human skin and colon cells exposed to synchrotron-based X-ray FLASH beams.
 Authors: Geso M, Cameron M, Ffrench T, Forrester H, Lynch R, Nakayama M, Patterson W, Rahman WN et al.
 Journal: Journal of synchrotron radiation (2026)
 Identifiers: PMID 42095785; DOI 10.1107/S160057752600398X; PMC PMC13344633 (open access)
@@ -511,7 +555,7 @@ Abstract: FLASH radiotherapy involves delivering relatively high radiation doses
 
 ---
 
-## 47. FLASH radiotherapy induces unique immunotranscriptomic profiles compared to conventional dose-rate radiotherapy, despite identical immune infiltration and antitumor efficacy in a murine model of triple-negative breast cancer.
+## 51. FLASH radiotherapy induces unique immunotranscriptomic profiles compared to conventional dose-rate radiotherapy, despite identical immune infiltration and antitumor efficacy in a murine model of triple-negative breast cancer.
 Authors: Arrigo A, Brants L, Kramp L, Vanreusel V, Stevens P, Colijn A, Hermans C, Meijnders P et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2026)
 Identifiers: PMID 42061755; DOI 10.1016/j.radonc.2026.111548
@@ -522,7 +566,7 @@ Abstract: BACKGROUND: Triple-negative breast cancer (TNBC) still poses an import
 
 ---
 
-## 48. FLASH Radiotherapy Mitigates Radiation-Induced Lymphopenia and Prevents Immunosuppression via Chk1-STAT3 Axis Modulation in a Preclinical Thoracic Irradiation Model.
+## 52. FLASH Radiotherapy Mitigates Radiation-Induced Lymphopenia and Prevents Immunosuppression via Chk1-STAT3 Axis Modulation in a Preclinical Thoracic Irradiation Model.
 Authors: Tao RH, Liu K, Aguilar E, Wang M, Aggarwal S, Neill D, Velasquez B, Beddar S et al.
 Journal: International journal of radiation oncology, biology, physics (2026)
 Identifiers: PMID 42031222; DOI 10.1016/j.ijrobp.2026.04.018
@@ -533,7 +577,7 @@ Abstract: PURPOSE: Radiation-induced lymphopenia is a frequent side effect of co
 
 ---
 
-## 49. Systematic tissue oxygen variation shows the modulation of murine skin radiation toxicity at ultra-high dose rates.
+## 53. Systematic tissue oxygen variation shows the modulation of murine skin radiation toxicity at ultra-high dose rates.
 Authors: Hunter DI, Sunnerberg JP, Tavakkoli AD, Sloop AM, Petusseau B, Gui J, Cao X, Zhang R et al.
 Journal: Physics in medicine and biology (2026)
 Identifiers: PMID 42030995; DOI 10.1088/1361-6560/ae64a5; PMC PMC13161763 (open access)
@@ -544,7 +588,7 @@ Abstract: Objective.This study evaluated the hypothesis that baseline tissue oxy
 
 ---
 
-## 50. Characterization of the Intestinal Metabolic Profiles Following Photon FLASH Irradiation.
+## 54. Characterization of the Intestinal Metabolic Profiles Following Photon FLASH Irradiation.
 Authors: Zhang S, Peng Q, Zhang J, Wang Z, Cheng X, Zhang Y, Cao Z
 Journal: Dose-response : a publication of International Hormesis Society (2026)
 Identifiers: PMID 42011476; DOI 10.1177/15593258261444836; PMC PMC13091964 (open access)
@@ -555,7 +599,7 @@ Abstract: OBJECTIVE: Ultra-high dose rate radiotherapy, commonly referred to as 
 
 ---
 
-## 51. Unraveling the Redox Mechanisms Underlying FLASH Radiotherapy: Critical Dose Thresholds and NRF2-Driven Sparing of Tissue.
+## 55. Unraveling the Redox Mechanisms Underlying FLASH Radiotherapy: Critical Dose Thresholds and NRF2-Driven Sparing of Tissue.
 Authors: Zhang Y, Huang C, Hu A, Wang Y, Wang W, Zhu Y, Zhou W, Qiu J et al.
 Journal: International journal of radiation oncology, biology, physics (2026)
 Identifiers: PMID 42002152; DOI 10.1016/j.ijrobp.2026.04.016
@@ -566,7 +610,7 @@ Abstract: PURPOSE: FLASH radiation therapy (FLASH-RT) can achieve tumor control 
 
 ---
 
-## 52. Bystander effects in both hypoxic cancer and normal cells under FLASH irradiation using proton microbeams.
+## 56. Bystander effects in both hypoxic cancer and normal cells under FLASH irradiation using proton microbeams.
 Authors: Autsavapromporn N, Mamiya T, Liu C, Duangya A, Tengku Ahmad TA, Oikawa M, Konishi T
 Journal: International journal of radiation biology (2026)
 Identifiers: PMID 41996280; DOI 10.1080/09553002.2026.2654422
@@ -577,7 +621,7 @@ Abstract: PURPOSE: Emerging evidence supports that ultra-high dose rate (UHDR) F
 
 ---
 
-## 53. Long-lived coherences for the observation of oxidation kinetics on different timescales by NMR.
+## 57. Long-lived coherences for the observation of oxidation kinetics on different timescales by NMR.
 Authors: Sadet A, Stavarache C, Fidel I, Voda MA, Ciumeica A, Ionita E, Ciubotaru M, Vasos PR
 Journal: Communications chemistry (2026)
 Identifiers: PMID 41991991; DOI 10.1038/s42004-026-02002-w; PMC PMC13269996 (open access)
@@ -588,7 +632,7 @@ Abstract: For non-invasive imaging of biochemical processes, the ability of NMR 
 
 ---
 
-## 54. Split-Dose FLASH Irradiation to Investigate the Clinical Feasibility of Multifield Treatments: The Effect of Split Dose and Dose Rate on FLASH.
+## 58. Split-Dose FLASH Irradiation to Investigate the Clinical Feasibility of Multifield Treatments: The Effect of Split Dose and Dose Rate on FLASH.
 Authors: Erickson DPJ, Shaver BA, Grassberger C, Morimoto A, Seitz Z, Cui S, Cao N, Saini J et al.
 Journal: International journal of radiation oncology, biology, physics (2026)
 Identifiers: PMID 41962747; DOI 10.1016/j.ijrobp.2026.03.053
@@ -599,7 +643,7 @@ Abstract: PURPOSE: The "FLASH effect," a phenomenon, in which radiation-induced 
 
 ---
 
-## 55. Proton FLASH Exposure Preserves Gut Commensal Microbiomes and Spares Intestinal Stem Cells.
+## 59. Proton FLASH Exposure Preserves Gut Commensal Microbiomes and Spares Intestinal Stem Cells.
 Authors: Chugh RM, Bhanja P, Schueddig E, Setianegara J, Lin Y, Guida K, Rehman S, Krepel S et al.
 Journal: Advanced science (Weinheim, Baden-Wurttemberg, Germany) (2026)
 Identifiers: PMID 41902480; DOI 10.1002/advs.202519249; PMC PMC13587989 (open access)
@@ -610,7 +654,7 @@ Abstract: Emerging evidence shows that Proton FLASH radiotherapy can spare norma
 
 ---
 
-## 56. Initial Evaluation of Feasibility and Cutaneous Toxicity of Electron FLASH Radiotherapy Using a Standard-of-Care Fractionation Scheme in a Porcine Skin Model.
+## 60. Initial Evaluation of Feasibility and Cutaneous Toxicity of Electron FLASH Radiotherapy Using a Standard-of-Care Fractionation Scheme in a Porcine Skin Model.
 Authors: Konradsson E, Liu K, Baig S, Lin SJ, Lopez AH, Velasquez B, Mayor S, Samuel K et al.
 Journal: Cancers (2026)
 Identifiers: PMID 41899610; DOI 10.3390/cancers18061009; PMC PMC13024774 (open access)
@@ -621,7 +665,7 @@ Abstract: Background/Objectives: FLASH radiotherapy (RT) has shown potential to 
 
 ---
 
-## 57. The FLASH Effect in 3D and 2D Models: Preserving Tumor Control while Reducing Apoptosis in Normal Cells.
+## 61. The FLASH Effect in 3D and 2D Models: Preserving Tumor Control while Reducing Apoptosis in Normal Cells.
 Authors: Scarmelotto A, Lambert E, Delprat V, Koumeir C, Michiels C, Lucas S, Heuskin AC
 Journal: Radiation research (2026)
 Identifiers: PMID 41895337; DOI 10.1667/RADE-25-00051.1
@@ -632,7 +676,7 @@ Abstract: Irradiation at ultra-high dose rates is gaining increased attention du
 
 ---
 
-## 58. Early microglial activation in the TME enables FLASH-RT to eradicate medulloblastoma while promoting neuron-astrocyte crosstalk to minimize toxicity in the hippocampus.
+## 62. Early microglial activation in the TME enables FLASH-RT to eradicate medulloblastoma while promoting neuron-astrocyte crosstalk to minimize toxicity in the hippocampus.
 Authors: Knol M, Franco-Pérez J, Almeida A, Kunz LV, Petit B, Job A, Ollivier J, Romero J et al.
 Journal: bioRxiv : the preprint server for biology (2026)
 Identifiers: PMID 41889837; DOI 10.64898/2026.03.16.712103; PMC PMC13015341 (open access)
@@ -643,7 +687,7 @@ Abstract: BACKGROUND: FLASH-RT defines a promising treatment modality against me
 
 ---
 
-## 59. FLASH radiotherapy enables dose escalation resulting in improved survival in an orthotopic muscle-invasive bladder cancer mouse model.
+## 63. FLASH radiotherapy enables dose escalation resulting in improved survival in an orthotopic muscle-invasive bladder cancer mouse model.
 Authors: Ruan JL, Lee C, Sharma O, Lövgren N, Paillas S, Cooper C, Tullis IDC, Giaccia AJ et al.
 Journal: The British journal of radiology (2026)
 Identifiers: PMID 41886336; DOI 10.1093/bjr/tqag071; PMC PMC13273415 (open access)
@@ -654,7 +698,7 @@ Abstract: OBJECTIVES: FLASH radiotherapy is an innovative technique that deliver
 
 ---
 
-## 60. Boosting Radioimmunotherapy by Functionalized Self-Assembled EGCG Nanoparticles Enhances Antitumor Effect for FLASH-RT.
+## 64. Boosting Radioimmunotherapy by Functionalized Self-Assembled EGCG Nanoparticles Enhances Antitumor Effect for FLASH-RT.
 Authors: Xu R, Han X, Sun Y, Ma C, Liao S, Yang L, Tang R, Zou Z et al.
 Journal: International journal of nanomedicine (2026)
 Identifiers: PMID 41884283; DOI 10.2147/IJN.S571116; PMC PMC13012637 (open access)
@@ -665,7 +709,7 @@ Abstract: BACKGROUND: With the ability to achieve ideal efficacy while significa
 
 ---
 
-## 61. Transient Oxygen Depletion and FLASH: Are We Ruling It Out Too Soon?
+## 65. Transient Oxygen Depletion and FLASH: Are We Ruling It Out Too Soon?
 Authors: Jones GDD, Schuemann J, Rothwell B
 Journal: Radiation research (2026)
 Identifiers: PMID 41871825; DOI 10.1667/RADE-25-00254
@@ -676,7 +720,7 @@ Abstract: The contribution of transient oxygen depletion (TOD) to the FLASH effe
 
 ---
 
-## 62. DNA damage and cell death induced by exposure to ultra-high dose rate low-dose pulsed X-rays emitted from a kilojoule plasma focus device.
+## 66. DNA damage and cell death induced by exposure to ultra-high dose rate low-dose pulsed X-rays emitted from a kilojoule plasma focus device.
 Authors: Araya H, Jain J, Andaur R, Moreno J, Davis S, Diaz P, Velásquez E, Orellana J et al.
 Journal: Biological research (2026)
 Identifiers: PMID 41808240; DOI 10.1186/s40659-026-00674-1; PMC PMC13088622 (open access)
@@ -687,7 +731,7 @@ Abstract: BACKGROUND: FLASH radiotherapy, characterized by ultra-high dose rates
 
 ---
 
-## 63. High dose proton FLASH irradiation under hypoxic conditions results in reduced DNA damage in normal pancreatic cells.
+## 67. High dose proton FLASH irradiation under hypoxic conditions results in reduced DNA damage in normal pancreatic cells.
 Authors: Bogaerts E, Macaeva E, Heuskin AC, Lucas S, Sterpin E, Haustermans K
 Journal: The British journal of radiology (2026)
 Identifiers: PMID 41787979; DOI 10.1093/bjr/tqaf295
@@ -698,7 +742,7 @@ Abstract: OBJECTIVES: Ultra-high dose rate (UHDR) irradiation spares normal tiss
 
 ---
 
-## 64. Local FLASH radiation exhibits a double-edged effect on the mouse immune system.
+## 68. Local FLASH radiation exhibits a double-edged effect on the mouse immune system.
 Authors: Qin X, Li Y, You P, Zhu Y, Wang J, Wang G, Tian C, Spring Kong FM et al.
 Journal: Radiation oncology (London, England) (2026)
 Identifiers: PMID 41782029; DOI 10.1186/s13014-026-02810-3; PMC PMC13069716 (open access)
@@ -709,7 +753,7 @@ Abstract: PURPOSE/OBJECTIVE(S): This study aims to investigate the impact of par
 
 ---
 
-## 65. Preliminary mechanistic study of mitochondrial function in intestinal protection mediated by high-energy X-ray FLASH radiotherapy.
+## 69. Preliminary mechanistic study of mitochondrial function in intestinal protection mediated by high-energy X-ray FLASH radiotherapy.
 Authors: Hao X, Du H, Lin B, Wang D, Wu W, Tang M, Zhang H, Zhu Y et al.
 Journal: Radiation oncology (London, England) (2026)
 Identifiers: PMID 41764525; DOI 10.1186/s13014-026-02809-w; PMC PMC13059263 (open access)
@@ -720,7 +764,7 @@ Abstract: PURPOSE: Ultra-high dose rate (UHDR) radiation retains tumor-killing e
 
 ---
 
-## 66. PEERing into the Future: Benchmarking the ANSTO Australian Synchrotron's Very-High-Energy Electron Linac for Ultra-High Dose-Rate, In Vivo FLASH Radiotherapy Research.
+## 70. PEERing into the Future: Benchmarking the ANSTO Australian Synchrotron's Very-High-Energy Electron Linac for Ultra-High Dose-Rate, In Vivo FLASH Radiotherapy Research.
 Authors: Cayley J, Engels E, Charles T, Roughley K, Wegner M, Koschny S, Brunt K, Cameron M et al.
 Journal: Cancers (2026)
 Identifiers: PMID 41749893; DOI 10.3390/cancers18040640; PMC PMC12939895 (open access)
@@ -731,7 +775,7 @@ Abstract: Background/Objectives: The PEER beamline at the ANSTO Australian Synch
 
 ---
 
-## 67. FLASH radiotherapy preserves systemic and tissue homeostasis while maintaining antitumor efficacy.
+## 71. FLASH radiotherapy preserves systemic and tissue homeostasis while maintaining antitumor efficacy.
 Authors: Furini G, Mota da Silva E, Usai A, Scabia G, Kusmic C, Faita F, Cavalieri A, Celentano M et al.
 Journal: BMC medicine (2026)
 Identifiers: PMID 41742130; DOI 10.1186/s12916-026-04724-z; PMC PMC13081300 (open access)
@@ -742,7 +786,7 @@ Abstract: BACKGROUND: Conventional radiotherapy (CONV-RT) is widely used for can
 
 ---
 
-## 68. Interplay between dose, dose rate and endpoint in the tissue sparing effect of FLASH radiotherapy.
+## 72. Interplay between dose, dose rate and endpoint in the tissue sparing effect of FLASH radiotherapy.
 Authors: Poulsen PR, Johansen JG, Sørensen BS
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2026)
 Identifiers: PMID 41724390; DOI 10.1016/j.radonc.2026.111452
@@ -753,7 +797,7 @@ Abstract: FLASH tissue sparing involves an interplay between dose, dose-rate and
 
 ---
 
-## 69. Molecular Mechanisms of FLASH Radiotherapy in Alleviating Lung Normal Tissue Injury: Insights from Single-Cell Sequencing.
+## 73. Molecular Mechanisms of FLASH Radiotherapy in Alleviating Lung Normal Tissue Injury: Insights from Single-Cell Sequencing.
 Authors: Guo Z, Luo Y, Wang J
 Journal: Radiation research (2026)
 Identifiers: PMID 41679749; DOI 10.1667/RADE-25-00125
@@ -764,7 +808,7 @@ Abstract: FLASH radiotherapy (FLASH-RT), with its ultra-high dose rate (≥40 Gy
 
 ---
 
-## 70. The Sparing Effect of Multibeam Ultra-High Dose-Rate Irradiation on Intestinal Tissue in Mice.
+## 74. The Sparing Effect of Multibeam Ultra-High Dose-Rate Irradiation on Intestinal Tissue in Mice.
 Authors: Wang W, Zhou Z, Wang P, Zhang F, Qiu J, Wang J, Hu K, Zha H
 Journal: Cancer science (2026)
 Identifiers: PMID 41668469; DOI 10.1111/cas.70340; PMC PMC13045315 (open access)
@@ -775,7 +819,7 @@ Abstract: The ultra-high dose-rate (UHDR) irradiation reduces normal tissue side
 
 ---
 
-## 71. Long-term Musculoskeletal and Marrow Sparing with Proton FLASH in Juvenile Mice: Implications for Pediatric Osteosarcoma.
+## 75. Long-term Musculoskeletal and Marrow Sparing with Proton FLASH in Juvenile Mice: Implications for Pediatric Osteosarcoma.
 Authors: Hu Z, Titt U, Li Y, Konradsson E, Aguilar EA, Neill DW, Connell L, Wang X et al.
 Journal: bioRxiv : the preprint server for biology (2026)
 Identifiers: PMID 41648193; DOI 10.64898/2026.01.16.699970; PMC PMC12871331 (open access)
@@ -786,7 +830,7 @@ Abstract: PURPOSE: Osteosarcoma is the most common primary bone malignancy in ch
 
 ---
 
-## 72. Time-dependent alterations in brain metabolites and gut microbiota following whole-brain FLASH versus conventional radiotherapy in mice.
+## 76. Time-dependent alterations in brain metabolites and gut microbiota following whole-brain FLASH versus conventional radiotherapy in mice.
 Authors: He R, Liu Y, Li W, Xie S, Liu J, Cheng G, Zhang J
 Journal: Brain research bulletin (2026)
 Identifiers: PMID 41621486; DOI 10.1016/j.brainresbull.2026.111755
@@ -797,7 +841,7 @@ Abstract: PURPOSE: This study compared the time-dependent changes in brain metab
 
 ---
 
-## 73. Localized normal tissue-sparing effects of proton FLASH radiotherapy in a preclinical lung irradiation model.
+## 77. Localized normal tissue-sparing effects of proton FLASH radiotherapy in a preclinical lung irradiation model.
 Authors: Lee SE, Sheen H, Kim Y, Cho S, Ahn SH, Sasai K, Kamiguchi N, Inoue J et al.
 Journal: The British journal of radiology (2026)
 Identifiers: PMID 41564308; DOI 10.1093/bjr/tqag015
@@ -808,7 +852,7 @@ Abstract: OBJECTIVES: FLASH radiotherapy (FLASH-RT), characterized by ultra-high
 
 ---
 
-## 74. Evaluation of inflammation-mediated cancer progression during FLASH and conventional irradiation-induced lung injury.
+## 78. Evaluation of inflammation-mediated cancer progression during FLASH and conventional irradiation-induced lung injury.
 Authors: Luo H, Yang C, Hu D, Laster KV, Mao R, Ma L, Lei H, Ge H
 Journal: Clinical science (London, England : 1979) (2026)
 Identifiers: PMID 41552931; DOI 10.1042/CS20257640
@@ -819,7 +863,7 @@ Abstract: Radiation-induced inflammatory responses are known to contribute to lu
 
 ---
 
-## 75. Photon FLASH spares radiation-induced changes in cardiac function, remodelling and arrythmia in a preclinical model.
+## 79. Photon FLASH spares radiation-induced changes in cardiac function, remodelling and arrythmia in a preclinical model.
 Authors: Ghita-Pettigrew M, Brown KH, Kerr BN, Walls GM, Verginadis II, Adrian G, Petersson K, McMahon SJ et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2026)
 Identifiers: PMID 41500467; DOI 10.1016/j.radonc.2026.111369
@@ -830,7 +874,7 @@ Abstract: INTRODUCTION: Preclinical studies have demonstrated the ability of FLA
 
 ---
 
-## 76. Radiobiology Contributions and Perspectives in Hadron Therapy, With a Focus on Carbon Ions: Report From the Workshop Hadron Therapy for Life, Caen, March 2025.
+## 80. Radiobiology Contributions and Perspectives in Hadron Therapy, With a Focus on Carbon Ions: Report From the Workshop Hadron Therapy for Life, Caen, March 2025.
 Authors: Haghdoost S, Thariat J, Toma-Dasu I, Frey B, Rodriguez-Lafrasse C, Valable S, Laurent C, Stefan D et al.
 Journal: International journal of particle therapy (2026)
 Identifiers: PMID 41488408; DOI 10.1016/j.ijpt.2025.101289; PMC PMC12757554 (open access)
@@ -841,7 +885,7 @@ Abstract: The "Hadrontherapy for Life" symposium in Caen, France, highlighted th
 
 ---
 
-## 77. Biological effects of conventional and ultra high dose rate radiation in human cells.
+## 81. Biological effects of conventional and ultra high dose rate radiation in human cells.
 Authors: Ryan TL, Escalona MB, O'Brien K, Tan Y, Kanagaraj K, Taveras M, Nemzow L, Phillippi M et al.
 Journal: Scientific reports (2026)
 Identifiers: PMID 41484408; DOI 10.1038/s41598-025-33817-7; PMC PMC12852176 (open access)
@@ -852,7 +896,7 @@ Abstract: FLASH radiotherapy (FLASH-RT) that uses an ultra-high dose rate (UHDR)
 
 ---
 
-## 78. The Impacts of FLASH Radiation Therapy and Conventional Radiation Therapy on the Cognitive Abilities of Mice.
+## 82. The Impacts of FLASH Radiation Therapy and Conventional Radiation Therapy on the Cognitive Abilities of Mice.
 Authors: He R, Xie S, Du L, Li W, Wang J, Liu X, Wu D, Yang Y et al.
 Journal: Advances in radiation oncology (2026)
 Identifiers: PMID 41479882; DOI 10.1016/j.adro.2025.101950; PMC PMC12754397 (open access)
@@ -863,7 +907,7 @@ Abstract: PURPOSE: Preclinical studies have demonstrated that FLASH radiation th
 
 ---
 
-## 79. Is Ultrahigh Dose Rate Critical for the Effectiveness of Microbeam Radiation Therapy in a Broad-Beam Combined Treatment?
+## 83. Is Ultrahigh Dose Rate Critical for the Effectiveness of Microbeam Radiation Therapy in a Broad-Beam Combined Treatment?
 Authors: Engels E, Forrester HB, Trappetti V, Mouchemore K, Klein M, Sprung AH, Brunt K, Barnes MJ et al.
 Journal: Advances in radiation oncology (2026)
 Identifiers: PMID 41458175; DOI 10.1016/j.adro.2025.101949; PMC PMC12741283 (open access)
@@ -874,7 +918,7 @@ Abstract: PURPOSE: The superior therapeutic index of preclinical synchrotron mic
 
 ---
 
-## 80. Measurements of Hydrogen Peroxide Yields in Ultra-High-Dose-Rate vs. Conventional Radiation.
+## 84. Measurements of Hydrogen Peroxide Yields in Ultra-High-Dose-Rate vs. Conventional Radiation.
 Authors: Rothwell B, Shin WG, LaVerne JA, Rodriguez Gonzalez T, Joseph K, Chan TY, Huang Q, Cascio E et al.
 Journal: Radiation research (2026)
 Identifiers: PMID 41421382; DOI 10.1667/RADE-25-00190.1; PMC PMC13430615 (open access)
@@ -885,7 +929,7 @@ Abstract: Hydrogen peroxide (H2O2), a key product of water radiolysis formed pre
 
 ---
 
-## 81. Investigating the oxygen dependence of FLASH-RT using electron paramagnetic resonance imaging.
+## 85. Investigating the oxygen dependence of FLASH-RT using electron paramagnetic resonance imaging.
 Authors: Waldrop T, Murley G, Velasquez B, Konradsson E, Neill D, Connell L, Hernandez AL, Delahoussaye A et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2026)
 Identifiers: PMID 41389858; DOI 10.1016/j.radonc.2025.111329; PMC PMC12747515 (open access)
@@ -896,7 +940,7 @@ Abstract: PURPOSE: The FLASH effect occurs when radiation given at ultra-high do
 
 ---
 
-## 82. Impact of increased oxygen concentration on the FLASH sparing effect in mice is tissue dependent.
+## 86. Impact of increased oxygen concentration on the FLASH sparing effect in mice is tissue dependent.
 Authors: Sesink A, Soutter L, Geyer RW, Böhlen TT, Bailat C, Grilj V
 Journal: The British journal of radiology (2026)
 Identifiers: PMID 41339268; DOI 10.1093/bjr/tqaf290
@@ -907,7 +951,7 @@ Abstract: OBJECTIVES: Previous findings reported increased toxicity of FLASH rad
 
 ---
 
-## 83. Effects of Ultra-High Dose-Rate Radiotherapy (FLASH-RT) on the Hematopoietic and Immune Systems: An Animal Study.
+## 87. Effects of Ultra-High Dose-Rate Radiotherapy (FLASH-RT) on the Hematopoietic and Immune Systems: An Animal Study.
 Authors: Yu T, Yoon Y, Choi CW, Kim JY, Moon YM, Son TG, Jeong DH, Lee M et al.
 Journal: Radiation research (2026)
 Identifiers: PMID 41257326; DOI 10.1667/RADE-23-00181.1
@@ -918,7 +962,7 @@ Abstract: Ultra-high dose-rate radiotherapy, also known as FLASH radiotherapy (F
 
 ---
 
-## 84. Impact of oxygen deprivation on the FLASH effect for skin toxicity in a murine model.
+## 88. Impact of oxygen deprivation on the FLASH effect for skin toxicity in a murine model.
 Authors: Hansen AH, Poulsen PR, Kristensen L, Møller VV, Sinha PM, Johansen JG, Sørensen BS
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2026)
 Identifiers: PMID 41232779; DOI 10.1016/j.radonc.2025.111277
@@ -929,7 +973,7 @@ Abstract: BACKGROUND: FLASH radiotherapy has emerged as a promising modality cap
 
 ---
 
-## 85. Decrease in dose per fraction impairs the FLASH sparing effect in murine intestine model.
+## 89. Decrease in dose per fraction impairs the FLASH sparing effect in murine intestine model.
 Authors: Sesink A, Geyer R, Devanand P, Böhlen TT, Soutter L, Moeckli R, Bailat C, Herrera FG et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2026)
 Identifiers: PMID 41192770; DOI 10.1016/j.radonc.2025.111262
@@ -940,7 +984,7 @@ Abstract: PURPOSE: FLASH radiotherapy (FLASH) can ease radiation-induced normal 
 
 ---
 
-## 86. FLASH Radiation Therapy Using High-Energy X-Rays: Validation of the Flash Effect Triggered by a Compact Device.
+## 90. FLASH Radiation Therapy Using High-Energy X-Rays: Validation of the Flash Effect Triggered by a Compact Device.
 Authors: Lin B, Du H, Yang Y, Hao X, Gao F, Liang Y, Tang W, Xu H et al.
 Journal: International journal of radiation oncology, biology, physics (2026)
 Identifiers: PMID 41093135; DOI 10.1016/j.ijrobp.2025.09.069
@@ -951,7 +995,7 @@ Abstract: PURPOSE: This study investigated whether the Flash effect could be tri
 
 ---
 
-## 87. Quantifying the flash effect and its dependence on average dose rate in vivo for 6 MeV electron and 6 MV photon beams.
+## 91. Quantifying the flash effect and its dependence on average dose rate in vivo for 6 MeV electron and 6 MV photon beams.
 Authors: Paillas S, Taylor ERJF, Lövgren N, Tullis IDC, Petersson K
 Journal: Clinical and translational radiation oncology (2026)
 Identifiers: PMID 41080987; DOI 10.1016/j.ctro.2025.101052; PMC PMC12508565 (open access)
@@ -962,7 +1006,7 @@ Abstract: This study shows that an increase in average dose rate delays the onse
 
 ---
 
-## 88. Investigating the FLASH Effect in a Rat Brain Organotypic Model With a Novel High-Energy Electron Beam.
+## 92. Investigating the FLASH Effect in a Rat Brain Organotypic Model With a Novel High-Energy Electron Beam.
 Authors: Kay TV, Price AL, Sprenger M, Radosova VJP, Thompson A, Martin EL, Dunn D, Popov V et al.
 Journal: International journal of radiation oncology, biology, physics (2026)
 Identifiers: PMID 41077309; DOI 10.1016/j.ijrobp.2025.09.057; PMC PMC12713153 (open access)
@@ -973,7 +1017,7 @@ Abstract: PURPOSE: Ultrahigh dose rate (FLASH) radiation therapy is reported to 
 
 ---
 
-## 89. No differences in therapeutic efficacy while sparing healthy tissue for orthotopic glioblastoma patient-derived xenografts in context of proton FLASH.
+## 93. No differences in therapeutic efficacy while sparing healthy tissue for orthotopic glioblastoma patient-derived xenografts in context of proton FLASH.
 Authors: Schanel TL, Kumar M, Nassour-Caswell LC, Cherakara S, Pandit R, Beierle AM, Anderson JC, Hicks PH et al.
 Journal: Clinical and translational radiation oncology (2026)
 Identifiers: PMID 41049393; DOI 10.1016/j.ctro.2025.101050; PMC PMC12489934 (open access)
@@ -984,7 +1028,7 @@ Abstract: Ultra-high dose rate (FLASH-RT) and conventional proton beam radiother
 
 ---
 
-## 90. Timescale of FLASH Sparing Effect Determined by Varying Temporal Split of Dose Delivery in Mice.
+## 94. Timescale of FLASH Sparing Effect Determined by Varying Temporal Split of Dose Delivery in Mice.
 Authors: Sunnerberg JP, Hunter DI, Sloop AM, Tavakkoli AD, Bruza P, Zhang R, Gui J, Jarvis LA et al.
 Journal: International journal of radiation oncology, biology, physics (2026)
 Identifiers: PMID 41046060; DOI 10.1016/j.ijrobp.2025.09.052; PMC PMC13373776 (open access)
@@ -995,7 +1039,7 @@ Abstract: PURPOSE: To determine the timescale for ultra high dose rate (UHDR) ra
 
 ---
 
-## 91. In vitro oxygen concentration alters reactive oxygen species yields with minor plasmid DNA damage change at ultra-high-dose rate.
+## 95. In vitro oxygen concentration alters reactive oxygen species yields with minor plasmid DNA damage change at ultra-high-dose rate.
 Authors: Thomas WS, Kulkarni S, Ilina A, Reed M, Pogue BW
 Journal: The British journal of radiology (2026)
 Identifiers: PMID 41003674; DOI 10.1093/bjr/tqaf245; PMC PMC13187922 (open access)
@@ -1006,7 +1050,7 @@ Abstract: OBJECTIVE: Ultra-high-dose rate (UHDR) radiotherapy has become a large
 
 ---
 
-## 92. Not all tumors are alike: varying efficacy of FLASH across tumor types and oxygenation status in spheroid models.
+## 96. Not all tumors are alike: varying efficacy of FLASH across tumor types and oxygenation status in spheroid models.
 Authors: Dela R, Lemos Da Silva L, Beyer S, Singers Sørensen B, Poulsen P, Konradsson E, Hörberger F, Petersson K et al.
 Journal: The British journal of radiology (2026)
 Identifiers: PMID 40878442; DOI 10.1093/bjr/tqaf219
@@ -1017,7 +1061,7 @@ Abstract: OBJECTIVES: Ultra-high dose rate irradiation (UHDR) has been shown to 
 
 ---
 
-## 93. Correction: Influence factor and mechanism of FLASH effect.
+## 97. Correction: Influence factor and mechanism of FLASH effect.
 Authors: Feng T, He T, Ye W, Xiang L
 Journal: Frontiers in oncology (2025)
 Identifiers: PMID 41473430; DOI 10.3389/fonc.2025.1761396; PMC PMC12746125 (open access)
@@ -1028,7 +1072,7 @@ Abstract: [This corrects the article DOI: 10.3389/fonc.2025.1669228.].
 
 ---
 
-## 94. Electron spin resonance measurements of radiation-induced radicals under conventional and ultra-high dose rate electron irradiation.
+## 98. Electron spin resonance measurements of radiation-induced radicals under conventional and ultra-high dose rate electron irradiation.
 Authors: Pehlivan J, Beyreuther E, Horst F, Nasse MJ, Pawelke J, Leichtle D, Jäkel O, Holzapfel B
 Journal: Physics in medicine and biology (2025)
 Identifiers: PMID 41401511; DOI 10.1088/1361-6560/ae2db6
@@ -1039,7 +1083,7 @@ Abstract: Ultra-high dose rate (UHDR) radiotherapy has been shown in preclinical
 
 ---
 
-## 95. Cytogenetic Effects of Conventional and Ultra High Dose Rates of Radiation in Human Lymphocytes: Comparative Analysis in Metaphase Chromosomes and G2-PCCs.
+## 99. Cytogenetic Effects of Conventional and Ultra High Dose Rates of Radiation in Human Lymphocytes: Comparative Analysis in Metaphase Chromosomes and G2-PCCs.
 Authors: Escalona MB, Ryan TL, Gross SR, Iddins CJ, Turner HC, Balajee AS
 Journal: Disaster medicine and public health preparedness (2025)
 Identifiers: PMID 41383043; DOI 10.1017/dmp.2025.10093; PMC PMC12926731 (open access)
@@ -1050,7 +1094,7 @@ Abstract: OBJECTIVES: Ultra-high dose rate (UHDR) radiation, popularly known as 
 
 ---
 
-## 96. Carbon ion FLASH irradiation reduces acute skin toxicity compared with conventional dose rate irradiation.
+## 100. Carbon ion FLASH irradiation reduces acute skin toxicity compared with conventional dose rate irradiation.
 Authors: Yoshida Y, Suda H, Tashiro M, Yusa K, Nakao M, Ando K, Takahashi A, Ohno T
 Journal: Scientific reports (2025)
 Identifiers: PMID 41372430; DOI 10.1038/s41598-025-32014-w; PMC PMC12816662 (open access)
@@ -1061,7 +1105,7 @@ Abstract: FLASH radiotherapy, defined by ultra-high dose rates exceeding 40 Gy/
 
 ---
 
-## 97. Towards Clinical Translation: Establishing Optimal Dose and Dose-Rate Parameters for the FLASH Skin-Sparing Effect.
+## 101. Towards Clinical Translation: Establishing Optimal Dose and Dose-Rate Parameters for the FLASH Skin-Sparing Effect.
 Authors: Shen Y, Zhou J, Lang J, Li L, Li Y, Yang C, Wang S, Chen X et al.
 Journal: Dose-response : a publication of International Hormesis Society (2025)
 Identifiers: PMID 41328268; DOI 10.1177/15593258251401947; PMC PMC12665010 (open access)
@@ -1072,7 +1116,7 @@ Abstract: PURPOSE: FLASH radiotherapy (FLASH-RT) has been reported to spare skin
 
 ---
 
-## 98. Partial abdominal carbon-ion FLASH irradiation spares lethality compared to conventional irradiation: impact of LET and dose rate.
+## 102. Partial abdominal carbon-ion FLASH irradiation spares lethality compared to conventional irradiation: impact of LET and dose rate.
 Authors: Cao W, Yoshida Y, Suda H, Inagaki S, Urabe N, Nakao M, Yusa K, Meng X et al.
 Journal: Radiation oncology (London, England) (2025)
 Identifiers: PMID 41316325; DOI 10.1186/s13014-025-02765-x; PMC PMC12699875 (open access)
@@ -1083,7 +1127,7 @@ Abstract: BACKGROUND: Ultra-high dose rate (FLASH) therapy has attracted attenti
 
 ---
 
-## 99. Exploring the mechanisms of protective effect of high-energy X-ray FLASH radiotherapy on intestine through multi omics analysis.
+## 103. Exploring the mechanisms of protective effect of high-energy X-ray FLASH radiotherapy on intestine through multi omics analysis.
 Authors: Du H, Lin B, Zhu Y, Hao X, Tang M, Wu W, Wang D, Yang Y et al.
 Journal: Radiation oncology (London, England) (2025)
 Identifiers: PMID 41310797; DOI 10.1186/s13014-025-02763-z; PMC PMC12659162 (open access)
@@ -1094,7 +1138,7 @@ Abstract: BACKGROUND: The aim of this study is to investigate the potential mech
 
 ---
 
-## 100. Intermediate tissue oxygen level is required to observe murine FLASH skin sparing.
+## 104. Intermediate tissue oxygen level is required to observe murine FLASH skin sparing.
 Authors: Hunter DI, Sunnerberg JP, Tavakkoli AD, Sloop AM, Allen B, Gui J, Cao X, Zhang R et al.
 Journal: bioRxiv : the preprint server for biology (2025)
 Identifiers: PMID 41279465; DOI 10.1101/2025.10.06.680759; PMC PMC12632643 (open access)
@@ -1105,7 +1149,7 @@ Abstract: PURPOSE: This study evaluated the hypothesis that baseline tissue oxyg
 
 ---
 
-## 101. Ultra-high dose rate carbon-ion irradiation does not preferentially spare normal tissue in the gastrointestinal tract.
+## 105. Ultra-high dose rate carbon-ion irradiation does not preferentially spare normal tissue in the gastrointestinal tract.
 Authors: Kasamatsu K, Shimokawa T, Masuda T, Tsuruoka C, Morioka T, Imaoka T, Sato S, Suzuki S et al.
 Journal: Medical physics (2025)
 Identifiers: PMID 41261084; DOI 10.1002/mp.70139
@@ -1116,7 +1160,7 @@ Abstract: BACKGROUND: Increasing evidence of the great normal tissue sparing eff
 
 ---
 
-## 102. FLASH effect is diminished by daily fractionation of electron RT in mouse skin.
+## 106. FLASH effect is diminished by daily fractionation of electron RT in mouse skin.
 Authors: Ilina A, Thomas WS, Cao X, Reed MS, Jarvis K, van der Kogel A, van Asselt N, Culberson WS et al.
 Journal: Physics in medicine and biology (2025)
 Identifiers: PMID 41248557; DOI 10.1088/1361-6560/ae205e; PMC PMC12647958 (open access)
@@ -1127,7 +1171,7 @@ Abstract: Objective.While FLASH radiotherapy is known to reduce skin damagein vi
 
 ---
 
-## 103. FLASH Radiotherapy Enhances the Therapeutic Ratio in an Embryonic In Vivo Model of Pancreatic Carcinoma.
+## 107. FLASH Radiotherapy Enhances the Therapeutic Ratio in an Embryonic In Vivo Model of Pancreatic Carcinoma.
 Authors: Giannini N, Gonnelli A, Gadducci G, Puccini P, Cavalieri A, Masturzo L, Pensavalle JH, Celentano M et al.
 Journal: ACS applied materials & interfaces (2025)
 Identifiers: PMID 41202091; DOI 10.1021/acsami.5c19638; PMC PMC12635963 (open access)
@@ -1138,7 +1182,7 @@ Abstract: Radiotherapy (RT) is a commonly employed treatment in oncological sett
 
 ---
 
-## 104. Ultrahigh Dose Rate Irradiation Regulates Mitochondrial DNA-induced Interferon-β Secretion via Cytochrome c Leakage.
+## 108. Ultrahigh Dose Rate Irradiation Regulates Mitochondrial DNA-induced Interferon-β Secretion via Cytochrome c Leakage.
 Authors: Lv J, Sun J, Luo Y, Liu J, Wu D, Fang Y, Mourou G, Huang S et al.
 Journal: MedComm (2025)
 Identifiers: PMID 41179706; DOI 10.1002/mco2.70457; PMC PMC12572942 (open access)
@@ -1149,7 +1193,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 105. Exploring the role of intestinal microbiota in mitigating acute radiation-induced intestinal injury through high-energy X-ray FLASH radiotherapy via metagenomic analysis.
+## 109. Exploring the role of intestinal microbiota in mitigating acute radiation-induced intestinal injury through high-energy X-ray FLASH radiotherapy via metagenomic analysis.
 Authors: Du H, Hao X, Lin B, Zhu Y, Yang Y, Tang M, Wu W, Wang D et al.
 Journal: Frontiers in microbiology (2025)
 Identifiers: PMID 41178971; DOI 10.3389/fmicb.2025.1601244; PMC PMC12575193 (open access)
@@ -1160,7 +1204,7 @@ Abstract: OBJECTIVES: This study preliminarily examines the potential correlatio
 
 ---
 
-## 106. Leveraging the Immune Response from LIFE Biomaterial and Photon-Flash in Pre-Clinical Pancreatic Cancer Treatment.
+## 110. Leveraging the Immune Response from LIFE Biomaterial and Photon-Flash in Pre-Clinical Pancreatic Cancer Treatment.
 Authors: Moreau M, Kelly K, Mao S, China D, Wasihun G, Pandya A, Tajik-Mansoury M, Sforza D et al.
 Journal: Pharmaceutics (2025)
 Identifiers: PMID 41155910; DOI 10.3390/pharmaceutics17101273; PMC PMC12566649 (open access)
@@ -1171,7 +1215,7 @@ Abstract: Pre-clinical animal studies evaluating the 'flash effect' caused by ul
 
 ---
 
-## 107. Determining the effects of hyperthermia on the tumor and acute normal tissue response of FLASH radiation.
+## 111. Determining the effects of hyperthermia on the tumor and acute normal tissue response of FLASH radiation.
 Authors: Sinha PM, Kristensen L, Folefac CA, Præstegaard LH, Hoffmann L, Poulsen PR, Horsman MR, Sørensen BS
 Journal: Acta oncologica (Stockholm, Sweden) (2025)
 Identifiers: PMID 41121545; DOI 10.2340/1651-226X.2025.44043; PMC PMC12556746 (open access)
@@ -1182,7 +1226,7 @@ Abstract: INTRODUCTION: There is limited indication of how hyperthermia would in
 
 ---
 
-## 108. Fractionation increasingly reduces FLASH sparing for acute murine skin damage.
+## 112. Fractionation increasingly reduces FLASH sparing for acute murine skin damage.
 Authors: Kristensen L, Rohrer S, Johansen JG, Hoffmann L, Præstegaard LH, Hansen AH, Poulsen PR, Sørensen BS
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2025)
 Identifiers: PMID 41110805; DOI 10.1016/j.radonc.2025.111209
@@ -1193,7 +1237,7 @@ Abstract: BACKGROUND AND PURPOSE: Preclinical studies report a favourable normal
 
 ---
 
-## 109. Extracellular DNA-mediated Differential Bystander Effects Induced by FLASH or Conventional Proton Radiation.
+## 113. Extracellular DNA-mediated Differential Bystander Effects Induced by FLASH or Conventional Proton Radiation.
 Authors: Xu Y, Guo Z, Ding Y, Wang Q, Sui L, Zhou G, Hu W
 Journal: Radiation research (2025)
 Identifiers: PMID 41087015; DOI 10.1667/RADE-24-00012.1
@@ -1204,7 +1248,7 @@ Abstract: A cutting-edge advancement known as FLASH radiotherapy, administered a
 
 ---
 
-## 110. Phenomenological insights into the FLASH radiotherapy-induced abscopal effect.
+## 114. Phenomenological insights into the FLASH radiotherapy-induced abscopal effect.
 Authors: Castorina P, Ferini G, Romano F
 Journal: Frontiers in oncology (2025)
 Identifiers: PMID 41040527; DOI 10.3389/fonc.2025.1657392; PMC PMC12486310 (open access)
@@ -1215,7 +1259,7 @@ Abstract: BACKGROUND: The abscopal effect suggests that the impact of radiothera
 
 ---
 
-## 111. FLASH irradiation-induced acute lung injury promotes metastatic colonization via neutrophil extracellular trap formation.
+## 115. FLASH irradiation-induced acute lung injury promotes metastatic colonization via neutrophil extracellular trap formation.
 Authors: Luo H, Yang C, Vozenin MC, Mao R, Ma L, Lei H, Ge H
 Journal: Medical physics (2025)
 Identifiers: PMID 41027850; DOI 10.1002/mp.70054
@@ -1226,7 +1270,7 @@ Abstract: BACKGROUND: FLASH irradiation, a technique that delivers prescribed do
 
 ---
 
-## 112. Authors' View-FLASH Radiation: A Game-Changer in Pediatric Brain Tumor Treatment?
+## 116. Authors' View-FLASH Radiation: A Game-Changer in Pediatric Brain Tumor Treatment?
 Authors: Reitman ZJ, Fan Y
 Journal: International journal of radiation oncology, biology, physics (2025)
 Identifiers: PMID 40998483; DOI 10.1016/j.ijrobp.2025.04.036
@@ -1237,7 +1281,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 113. Investigating Rat-Brain Normal Tissue and Tumor FLASH Effects with a Novel Very High Energy Electron Beam.
+## 117. Investigating Rat-Brain Normal Tissue and Tumor FLASH Effects with a Novel Very High Energy Electron Beam.
 Authors: Kay TV, Price AL, Sprenger M, Radosova VJP, Thompson A, Martin EL, Dunn D, Popov V et al.
 Journal: bioRxiv : the preprint server for biology (2025)
 Identifiers: PMID 40964360; DOI 10.1101/2025.09.05.674499; PMC PMC12439996 (open access)
@@ -1248,7 +1292,7 @@ Abstract: PURPOSE: Ultra-high dose rate (FLASH) irradiation is reported to reduc
 
 ---
 
-## 114. Anesthesia is a potent determinant of ultra-high dose rate sparing in the murine total abdominal irradiation model.
+## 118. Anesthesia is a potent determinant of ultra-high dose rate sparing in the murine total abdominal irradiation model.
 Authors: Tavakkoli AD, Daley WW, Hunter DI, Allen BA, Carpenter GC, Gladstone DJ, Pogue BW, Hoopes PJ
 Journal: Frontiers in oncology (2025)
 Identifiers: PMID 40958855; DOI 10.3389/fonc.2025.1666489; PMC PMC12433844 (open access)
@@ -1259,7 +1303,7 @@ Abstract: INTRODUCTION: Radiation therapy is a mainstay of treatment for numerou
 
 ---
 
-## 115. Senescence Under the Lens: X-ray vs. Proton Irradiation at Conventional and Ultra-High Dose Rate.
+## 119. Senescence Under the Lens: X-ray vs. Proton Irradiation at Conventional and Ultra-High Dose Rate.
 Authors: De Meester ME, Paulus H, Michiels C, Heuskin AC, Debacq-Chainiaux F
 Journal: Radiation research (2025)
 Identifiers: PMID 40926707; DOI 10.1667/RADE-25-00071.1
@@ -1270,7 +1314,7 @@ Abstract: Conventional radiotherapy based on X rays is used to treat more than 5
 
 ---
 
-## 116. Sparing effects of FLASH irradiation in patient-derived lung tissue.
+## 120. Sparing effects of FLASH irradiation in patient-derived lung tissue.
 Authors: Dubail M, Lafouasse C, Heinrich S, Favaudon V, Londoño-Vallejo A, Dutreix M, Colin D, Côté JF et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2025)
 Identifiers: PMID 40921334; DOI 10.1016/j.radonc.2025.111126
@@ -1281,7 +1325,7 @@ Abstract: BACKGROUND AND PURPOSE: Radiation toxicities, such as pneumonitis and 
 
 ---
 
-## 117. Dose, dose rate and split dose impacts murine skin responses following photon FLASH irradiation.
+## 121. Dose, dose rate and split dose impacts murine skin responses following photon FLASH irradiation.
 Authors: Brown KH, Ghita-Pettigrew M, McIvor MP, McDowell MP, McLaughlin O, Prise KM, Sforza D, Wong JW et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2025)
 Identifiers: PMID 40921332; DOI 10.1016/j.radonc.2025.111125
@@ -1292,7 +1336,7 @@ Abstract: INTRODUCTION: Preclinical evidence has demonstrated the potential of F
 
 ---
 
-## 118. Comparative metabolomic analysis of human lung slices (hu-PCLS) exposed to either standard or FLASH protons: a pilot study.
+## 122. Comparative metabolomic analysis of human lung slices (hu-PCLS) exposed to either standard or FLASH protons: a pilot study.
 Authors: Velalopoulou A, Mak TD, Deziel A, Kim MM, Koumenis C, Christofidou-Solomidou M, Laiakis EC
 Journal: Radiation oncology (London, England) (2025)
 Identifiers: PMID 40898344; DOI 10.1186/s13014-025-02714-8; PMC PMC12403441 (open access)
@@ -1303,7 +1347,7 @@ Abstract: BACKGROUND: Recent advances in radiation biology and preclinical resea
 
 ---
 
-## 119. Tissue-specific iron levels modulate lipid peroxidation and the FLASH radiotherapy effect.
+## 123. Tissue-specific iron levels modulate lipid peroxidation and the FLASH radiotherapy effect.
 Authors: Vilaplana-Lopera N, Kim J, Nam G, Tullis IDC, Paillas S, Ruan JL, Lee PJ, Jiang Y et al.
 Journal: Cell death & disease (2025)
 Identifiers: PMID 40897687; DOI 10.1038/s41419-025-07988-0; PMC PMC12405469 (open access)
@@ -1314,7 +1358,7 @@ Abstract: Iron is vital to living cells, playing a key role in cellular respirat
 
 ---
 
-## 120. FLASH radiotherapy at a crossroads: a bibliometric perspective on progress and challenges.
+## 124. FLASH radiotherapy at a crossroads: a bibliometric perspective on progress and challenges.
 Authors: Wang P, Gao Y, Chen C, Zhao X, Zhang Y, Liu T, Jiang H, Wang Z et al.
 Journal: Discover oncology (2025)
 Identifiers: PMID 40819335; DOI 10.1007/s12672-025-03400-7; PMC PMC12358346 (open access)
@@ -1325,7 +1369,7 @@ Abstract: BACKGROUND: Flash radiotherapy (FLASH-RT), an emerging modality utiliz
 
 ---
 
-## 121. Investigating the Influence of Conventional vs. Ultra-High Dose Rate Proton Irradiation Under Normoxic or Hypoxic Conditions on Multiple Developmental Endpoints in Zebrafish Embryos.
+## 125. Investigating the Influence of Conventional vs. Ultra-High Dose Rate Proton Irradiation Under Normoxic or Hypoxic Conditions on Multiple Developmental Endpoints in Zebrafish Embryos.
 Authors: Faggian A, Pucci G, Verroi E, Fasolini A, Lorentini S, Citter S, Mione MC, Calvaruso M et al.
 Journal: Cancers (2025)
 Identifiers: PMID 40805259; DOI 10.3390/cancers17152564; PMC PMC12345739 (open access)
@@ -1336,7 +1380,7 @@ Abstract: OBJECTIVES: To investigate how the FLASH effect modulates radiation re
 
 ---
 
-## 122. Fixation method influences FLASH skin sparing in an in vivo leg model.
+## 126. Fixation method influences FLASH skin sparing in an in vivo leg model.
 Authors: Kristensen L, Overgaard C, Johansen J, Hansen A, Bassler N, Poulsen P, Sørensen B
 Journal: Acta oncologica (Stockholm, Sweden) (2025)
 Identifiers: PMID 40762144; DOI 10.2340/1651-226X.2025.43972; PMC PMC12340987 (open access)
@@ -1347,7 +1391,7 @@ Abstract: BACKGROUND AND PURPOSE: The FLASH effect, where ultra-high dose rate e
 
 ---
 
-## 123. First in vitro and in vivo experiments with ultra high-dose rate oxygen ion radiotherapy.
+## 127. First in vitro and in vivo experiments with ultra high-dose rate oxygen ion radiotherapy.
 Authors: Karle C, Filosa DI, Akbarpour M, Schuhmacher N, Brons S, Cee R, Schömers C, Scheloske S et al.
 Journal: Physics and imaging in radiation oncology (2025)
 Identifiers: PMID 40698313; DOI 10.1016/j.phro.2025.100803; PMC PMC12280408 (open access)
@@ -1358,7 +1402,7 @@ Abstract: Within this study, we demonstrated the feasibility of ultra-high dose 
 
 ---
 
-## 124. Mitigating the side effects of conventional radiotherapy: deep examination of the FLASH effect on human healthy bronchial epithelial cell line.
+## 128. Mitigating the side effects of conventional radiotherapy: deep examination of the FLASH effect on human healthy bronchial epithelial cell line.
 Authors: Del Debbio F, Bertilacchi MS, Cavalieri A, Gadducci G, Giannini N, Gonnelli A, Zanacchi FC, Noferi B et al.
 Journal: Cancer treatment and research communications (2025)
 Identifiers: PMID 40651227; DOI 10.1016/j.ctarc.2025.100961
@@ -1369,7 +1413,7 @@ Abstract: Lung cancer is the second leading cause of cancer-related deaths. Trea
 
 ---
 
-## 125. Single-pulse Gy-scale irradiation of biological cells at 1013 Gy s-1average dose-rates from a laser-wakefield accelerator.
+## 129. Single-pulse Gy-scale irradiation of biological cells at 1013 Gy s-1average dose-rates from a laser-wakefield accelerator.
 Authors: McAnespie CA, Chaudhary P, Streeter MJV, Botchway SW, Bourgeois N, Calvin L, Cavanagh N, Fleck K et al.
 Journal: Physics in medicine and biology (2025)
 Identifiers: PMID 40622301; DOI 10.1088/1361-6560/adec36
@@ -1380,7 +1424,7 @@ Abstract: Objective.We report on the first experimental characterisation of a la
 
 ---
 
-## 126. Unraveling the effects of FLASH and conventional irradiation on retinal pigment epithelial cells: in vitro and in vivo studies.
+## 130. Unraveling the effects of FLASH and conventional irradiation on retinal pigment epithelial cells: in vitro and in vivo studies.
 Authors: Di Marco B, Sansevero G, D'Orsi B, De Santis E, Salamone G, Cavalieri A, Masturzo L, Celentano M et al.
 Journal: Scientific reports (2025)
 Identifiers: PMID 40594566; DOI 10.1038/s41598-025-06101-x; PMC PMC12218338 (open access)
@@ -1391,7 +1435,7 @@ Abstract: The retinal pigment epithelium (RPE) is a fundamental monolayer of pig
 
 ---
 
-## 127. A Feasibility Study of Preclinical Ocular X-Ray FLASH Radiation Therapy.
+## 131. A Feasibility Study of Preclinical Ocular X-Ray FLASH Radiation Therapy.
 Authors: Miles D, Sforza D, Cano M, Peterson C, Gabrielson K, Wong JW, Handa J, Rezaee M
 Journal: International journal of radiation oncology, biology, physics (2025)
 Identifiers: PMID 40588067; DOI 10.1016/j.ijrobp.2025.06.3883; PMC PMC12314887 (open access)
@@ -1402,7 +1446,7 @@ Abstract: PURPOSE: Ultrahigh-dose-rate radiation therapy (FLASH RT) has not prev
 
 ---
 
-## 128. A Novel Live-Cell Microscopy Platform for Real-Time Visualization of 53BP1 Foci Dynamics and Accurate Dosimetry in Proton Therapy.
+## 132. A Novel Live-Cell Microscopy Platform for Real-Time Visualization of 53BP1 Foci Dynamics and Accurate Dosimetry in Proton Therapy.
 Authors: Heemskerk T, Rovituso M, van der Wal E, Kremers GJ, Slotman JA, Hoogeman M, Essers J
 Journal: Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB) (2025)
 Identifiers: PMID 40480095; DOI 10.1016/j.ejmp.2025.105020
@@ -1413,7 +1457,7 @@ Abstract: BACKGROUND AND PURPOSE: Proton-induced cell death is primarily driven 
 
 ---
 
-## 129. Tissue-Specific Iron Levels Modulate Lipid Peroxidation and the FLASH Radiotherapy Effect.
+## 133. Tissue-Specific Iron Levels Modulate Lipid Peroxidation and the FLASH Radiotherapy Effect.
 Authors: Vilaplana-Lopera N, Kim J, Nam G, Tullis IDC, Paillas S, Ruan JL, Lee PJ, Jiang Y et al.
 Journal: bioRxiv : the preprint server for biology (2025)
 Identifiers: PMID 40463095; DOI 10.1101/2025.05.14.653978; PMC PMC12132592 (open access)
@@ -1424,7 +1468,7 @@ Abstract: Iron is vital to living cells, playing a key role in cellular respirat
 
 ---
 
-## 130. Development and validation of cost-effective multi-sample hypoxia chambers for proton ultra-high dose rate organoid irradiations.
+## 134. Development and validation of cost-effective multi-sample hypoxia chambers for proton ultra-high dose rate organoid irradiations.
 Authors: de Koster RJC, Gunawan JP, Peters H, Bussink J, Barazzuol L, van Goethem MJ, Gerbershagen A, Coppes RP et al.
 Journal: Clinical and translational radiation oncology (2025)
 Identifiers: PMID 40453567; DOI 10.1016/j.ctro.2025.100970; PMC PMC12123330 (open access)
@@ -1435,7 +1479,7 @@ Abstract: The tissue sparing of ultra-high dose rate irradiation has been partia
 
 ---
 
-## 131. Combinational Radiotherapies Improve Brain Cancer Treatment at High Dose Rates In Vitro.
+## 135. Combinational Radiotherapies Improve Brain Cancer Treatment at High Dose Rates In Vitro.
 Authors: Valceski M, Engels E, Vogel S, Paino J, Potter D, Hollis C, Khochaiche A, Barnes M et al.
 Journal: Cancers (2025)
 Identifiers: PMID 40427210; DOI 10.3390/cancers17101713; PMC PMC12109919 (open access)
@@ -1446,7 +1490,7 @@ Abstract: BACKGROUND/OBJECTIVES: Brain cancer remains difficult to treat, with s
 
 ---
 
-## 132. Optimal fractionation scheme for lymphocyte infiltration in glioblastoma multiforme radiotherapy.
+## 136. Optimal fractionation scheme for lymphocyte infiltration in glioblastoma multiforme radiotherapy.
 Authors: Iturri L, Gilbert C, Espenon J, Bertho A, Potiron S, Juchaux M, Prezado Y
 Journal: Frontiers in oncology (2025)
 Identifiers: PMID 40406256; DOI 10.3389/fonc.2025.1493436; PMC PMC12095198 (open access)
@@ -1457,7 +1501,7 @@ Abstract: PURPOSE: Radioresistant and immunosuppressive tumors, such as glioblas
 
 ---
 
-## 133. Modification of the microstructure of the CERN- CLEAR-VHEE beam at the picosecond scale modifies ZFE morphogenesis but has no impact on hydrogen peroxide production.
+## 137. Modification of the microstructure of the CERN- CLEAR-VHEE beam at the picosecond scale modifies ZFE morphogenesis but has no impact on hydrogen peroxide production.
 Authors: Kacem H, Kunz L, Korysko P, Ollivier J, Tsoutsou P, Martinotti A, Rieker V, Bateman J et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2025)
 Identifiers: PMID 40403880; DOI 10.1016/j.radonc.2025.110942
@@ -1468,7 +1512,7 @@ Abstract: BACKGROUND: FLASH radiotherapy has emerged as a promising advancement 
 
 ---
 
-## 134. Comparative Transcriptomic Analysis Unveils Divergent Effects of FLASH Versus Conventional Irradiation on Skin Cells.
+## 138. Comparative Transcriptomic Analysis Unveils Divergent Effects of FLASH Versus Conventional Irradiation on Skin Cells.
 Authors: Xu M, Peng Q, Zhang J, Xu Z, Cheng X, Cao Z, Zhang Y
 Journal: Dose-response : a publication of International Hormesis Society (2025)
 Identifiers: PMID 40401244; DOI 10.1177/15593258251342837; PMC PMC12092997 (open access)
@@ -1479,7 +1523,7 @@ Abstract: OBJECTIVES: FLASH radiotherapy is garnering attention for its capacity
 
 ---
 
-## 135. Laser driven FLASH radiobiology using a high dose and ultra high dose rate single pulse proton source.
+## 139. Laser driven FLASH radiobiology using a high dose and ultra high dose rate single pulse proton source.
 Authors: Flacco A, Bayart E, Romagnani L, Cavallone M, De Marzi L, Fouillade C, Giaccaglia C, Heinrich S et al.
 Journal: Scientific reports (2025)
 Identifiers: PMID 40360597; DOI 10.1038/s41598-025-01105-z; PMC PMC12075504 (open access)
@@ -1490,7 +1534,7 @@ Abstract: Laser-driven proton sources have long been developed with an eye on th
 
 ---
 
-## 136. Average Dose Rate is the Major Temporal Beam Structure Parameter for Preserving Murine Intestines With Pulsed Electron FLASH Radiation Therapy.
+## 140. Average Dose Rate is the Major Temporal Beam Structure Parameter for Preserving Murine Intestines With Pulsed Electron FLASH Radiation Therapy.
 Authors: Grilj V, Zayas AV, Sesink A, Devanand P, Repáraz D, Paisley R, Sprengers K, Passelli K et al.
 Journal: International journal of radiation oncology, biology, physics (2025)
 Identifiers: PMID 40319927; DOI 10.1016/j.ijrobp.2025.04.021
@@ -1501,7 +1545,7 @@ Abstract: PURPOSE: The relationship between the physical parameters of pulsed be
 
 ---
 
-## 137. Electron-beam FLASH whole brain irradiation induced a unique changes of intestinal flora.
+## 141. Electron-beam FLASH whole brain irradiation induced a unique changes of intestinal flora.
 Authors: Gao F, Cheng W, Ma Y, Yu B, Lang X, Jin X, Wang J, Liu X et al.
 Journal: Molecular medicine (Cambridge, Mass.) (2025)
 Identifiers: PMID 40316930; DOI 10.1186/s10020-024-01053-w; PMC PMC12049017 (open access)
@@ -1512,7 +1556,7 @@ Abstract: BACKGROUND: Whole-brain radiotherapy (WBRT) is an important way to tre
 
 ---
 
-## 138. FLASH radiotherapy spares lymphocytes in tumor-draining lymph nodes and increases infiltration of immune cells in tumors.
+## 142. FLASH radiotherapy spares lymphocytes in tumor-draining lymph nodes and increases infiltration of immune cells in tumors.
 Authors: Saenz FR, Velasquez B, Waldrop T, Aguilar E, Cox KR, Delahoussaye A, Laberiano-Fernandez C, Clemente LC et al.
 Journal: bioRxiv : the preprint server for biology (2025)
 Identifiers: PMID 40291670; DOI 10.1101/2025.04.07.647544; PMC PMC12026895 (open access)
@@ -1523,7 +1567,7 @@ Abstract: Radiotherapy (RT) delivered at conventional dose rates (CONV) can both
 
 ---
 
-## 139. Mitochondrial Responses to Conventional and Ultra-high Dose Rate (FLASH) Radiation.
+## 143. Mitochondrial Responses to Conventional and Ultra-high Dose Rate (FLASH) Radiation.
 Authors: Caggiano EG, Hernandez AL, Waldrop T, Liu K, Gatica-Gutierrez H, Vargas-Hernández S, Mims N, Acevedo-Diaz A et al.
 Journal: bioRxiv : the preprint server for biology (2025)
 Identifiers: PMID 40291669; DOI 10.1101/2025.04.03.647049; PMC PMC12026588 (open access)
@@ -1534,7 +1578,7 @@ Abstract: PURPOSE: Ultra-high dose rate (>40 Gy/s, FLASH) radiation therapy (RT)
 
 ---
 
-## 140. Medical physics dataset article: A database of FLASH murine in vivo studies.
+## 144. Medical physics dataset article: A database of FLASH murine in vivo studies.
 Authors: Toschini M, Colizzi I, Lomax AJ, Psoroulas S
 Journal: Medical physics (2025)
 Identifiers: PMID 40270058; DOI 10.1002/mp.17744; PMC PMC12149719 (open access)
@@ -1545,7 +1589,7 @@ Abstract: PURPOSE: The FLASH effect refers to a lower normal tissue damage for a
 
 ---
 
-## 141. Ex vivo brain MRI to assess conventional and FLASH brain irradiation effects.
+## 145. Ex vivo brain MRI to assess conventional and FLASH brain irradiation effects.
 Authors: Jansen J, Kimbler A, Drayson O, Lanz B, Mosso J, Grilj V, Petit B, Franco-Perez J et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2025)
 Identifiers: PMID 40233872; DOI 10.1016/j.radonc.2025.110894; PMC PMC12919612 (open access)
@@ -1556,7 +1600,7 @@ Abstract: BACKGROUND AND PURPOSE: The FLASH effect expands the therapeutic ratio
 
 ---
 
-## 142. Patient-specific modeling of radiation-induced lymphopenia for head and neck cancer.
+## 146. Patient-specific modeling of radiation-induced lymphopenia for head and neck cancer.
 Authors: Li J, Mali R, Gan GN, Lominska C, Guida K, Juloori A, Chen MW, Li W et al.
 Journal: Medical physics (2025)
 Identifiers: PMID 40229136; DOI 10.1002/mp.17829; PMC PMC12151770 (open access)
@@ -1567,7 +1611,7 @@ Abstract: BACKGROUND: Radiation-induced lymphopenia (RIL) is a frequent complica
 
 ---
 
-## 143. Effectiveness of FLASH vs. Conventional Dose Rate Radiotherapy in a Model of Orthotopic, Murine Breast Cancer.
+## 147. Effectiveness of FLASH vs. Conventional Dose Rate Radiotherapy in a Model of Orthotopic, Murine Breast Cancer.
 Authors: Melemenidis S, Viswanathan V, Dutt S, Kapadia N, Lau B, Soto LA, Ashraf MR, Thakur B et al.
 Journal: Cancers (2025)
 Identifiers: PMID 40227580; DOI 10.3390/cancers17071095; PMC PMC11988084 (open access)
@@ -1578,7 +1622,7 @@ Abstract: Introduction: Radiotherapy is effective for breast cancer treatment bu
 
 ---
 
-## 144. Effects of whole brain proton irradiation at conventional or ultra-high dose rate (FLASH), in adult male Sprague Dawley rats.
+## 148. Effects of whole brain proton irradiation at conventional or ultra-high dose rate (FLASH), in adult male Sprague Dawley rats.
 Authors: Williams MT, Regan SL, Fritz AL, Gollaway BM, Mascia AE, Vatner RE, Perentesis JP, Vorhees CV
 Journal: Scientific reports (2025)
 Identifiers: PMID 40148391; DOI 10.1038/s41598-025-94534-9; PMC PMC11950509 (open access)
@@ -1589,7 +1633,7 @@ Abstract: Radiation is an effective treatment for many brain tumors, but often c
 
 ---
 
-## 145. In situ forming AIEgen-alginate hydrogel for remodeling tumor microenvironment to boost FLASH immunoradiotherapy.
+## 149. In situ forming AIEgen-alginate hydrogel for remodeling tumor microenvironment to boost FLASH immunoradiotherapy.
 Authors: Lyu M, Zhang T, Bao Z, Li P, Chen M, Quan H, Wang C, Xia L et al.
 Journal: Biomaterials (2025)
 Identifiers: PMID 40138965; DOI 10.1016/j.biomaterials.2025.123281
@@ -1600,7 +1644,7 @@ Abstract: FLASH radiotherapy, which involves the delivery of an ultra-high radia
 
 ---
 
-## 146. A comprehensive mechanistic study on the proton FLASH sparing effect in zebrafish embryos: From DNA damage to developmental abnormalities.
+## 150. A comprehensive mechanistic study on the proton FLASH sparing effect in zebrafish embryos: From DNA damage to developmental abnormalities.
 Authors: Bogaerts E, Saade G, Macaeva E, Chiavassa S, Evin M, Haddad F, Isebaert S, Koumeir C et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2025)
 Identifiers: PMID 40086473; DOI 10.1016/j.radonc.2025.110848
@@ -1611,7 +1655,7 @@ Abstract: BACKGROUND AND PURPOSE: Ultra-high dose rate (UHDR) irradiation induce
 
 ---
 
-## 147. Impact of Ultra-High-Dose-Rate Irradiation on DNA: Single-Strand Breaks and Base Damage.
+## 151. Impact of Ultra-High-Dose-Rate Irradiation on DNA: Single-Strand Breaks and Base Damage.
 Authors: Wang Y, Zhang Y, Huang C, Fu Q, Huang T
 Journal: International journal of molecular sciences (2025)
 Identifiers: PMID 40076429; DOI 10.3390/ijms26051800; PMC PMC11899290 (open access)
@@ -1622,7 +1666,7 @@ Abstract: Studying different types of DNA damage induced by ultra-high-dose-rate
 
 ---
 
-## 148. Harnessing FLASH irradiation to improve immunotherapy of medulloblastoma.
+## 152. Harnessing FLASH irradiation to improve immunotherapy of medulloblastoma.
 Authors: Lira MC, Vanpouille-Box C, De Martino M
 Journal: Trends in cancer (2025)
 Identifiers: PMID 40055118; DOI 10.1016/j.trecan.2025.02.005; PMC PMC12078001 (open access)
@@ -1633,7 +1677,7 @@ Abstract: Ultra-high dose delivery of radiation (>40 Gy/s), namely FLASH radiati
 
 ---
 
-## 149. The Appropriate Conditions for the Cell Sparing (FLASH) Effect Exist in Ultra-high Dose Rate Carbon Ion Irradiation.
+## 153. The Appropriate Conditions for the Cell Sparing (FLASH) Effect Exist in Ultra-high Dose Rate Carbon Ion Irradiation.
 Authors: Minami K, Yagi M, Fujita K, Nagata K, Hidani R, Hamatani N, Tsubouchi T, Takashina M et al.
 Journal: Anticancer research (2025)
 Identifiers: PMID 40037869; DOI 10.21873/anticanres.17483
@@ -1644,7 +1688,7 @@ Abstract: BACKGROUND/AIM: Ultra-high dose rate irradiation (uHDR) (>40 Gy/s), co
 
 ---
 
-## 150. Ultra-high dose rate radiotherapy overcomes radioresistance in head and neck squamous cell carcinoma.
+## 154. Ultra-high dose rate radiotherapy overcomes radioresistance in head and neck squamous cell carcinoma.
 Authors: Li HS, Tang R, Shi HS, Qin ZJ, Zhang XY, Sun YF, Wei ZG, Ma CF et al.
 Journal: Signal transduction and targeted therapy (2025)
 Identifiers: PMID 40032871; DOI 10.1038/s41392-025-02184-0; PMC PMC11876629 (open access)
@@ -1655,7 +1699,7 @@ Abstract: Radiotherapy (RT) resistance in head and neck squamous cell carcinoma 
 
 ---
 
-## 151. Streamlined Quantification of p-γ-H2AX Foci for DNA Damage Analysis in Melanoma and Melanocyte Co-cultures Exposed to FLASH Irradiation Using Automated Image Cytometry.
+## 155. Streamlined Quantification of p-γ-H2AX Foci for DNA Damage Analysis in Melanoma and Melanocyte Co-cultures Exposed to FLASH Irradiation Using Automated Image Cytometry.
 Authors: Orobeti S, Dinca I, Bran A, Tiseanu I, Sima F, Petrescu SM, Sima LE
 Journal: Bio-protocol (2025)
 Identifiers: PMID 40028011; DOI 10.21769/BioProtoc.5208; PMC PMC11865835 (open access)
@@ -1666,7 +1710,7 @@ Abstract: In response to DNA-damaging physical or chemical agents, the DNA damag
 
 ---
 
-## 152. Structural plasticity of pyramidal cell neurons measured after FLASH and conventional dose-rate irradiation.
+## 156. Structural plasticity of pyramidal cell neurons measured after FLASH and conventional dose-rate irradiation.
 Authors: Dickstein DL, Zhang R, Ru N, Vozenin MC, Perry BC, Wang J, Baulch JE, Acharya MM et al.
 Journal: Brain structure & function (2025)
 Identifiers: PMID 40024988; DOI 10.1007/s00429-025-02902-y; PMC PMC11872753 (open access)
@@ -1677,7 +1721,7 @@ Abstract: Evidence shows that ultra-high dose-rate FLASH-radiotherapy (FLASH-RT)
 
 ---
 
-## 153. Instantaneous dose rate as a crucial factor in reducing mortality and normal tissue toxicities in murine total-body irradiation: a comparative study of dose rate combinations.
+## 157. Instantaneous dose rate as a crucial factor in reducing mortality and normal tissue toxicities in murine total-body irradiation: a comparative study of dose rate combinations.
 Authors: Zhu H, Liu S, Qiu J, Hu A, Zhou W, Wang J, Gu W, Zhu Y et al.
 Journal: Molecular medicine (Cambridge, Mass.) (2025)
 Identifiers: PMID 40011844; DOI 10.1186/s10020-025-01135-3; PMC PMC11866584 (open access)
@@ -1688,7 +1732,7 @@ Abstract: PURPOSE: The ultra-high dose rate (UHDR) radiation shows promise in er
 
 ---
 
-## 154. Plasmid DNA Strand Breaks Are Dose Rate Independent at Clinically Relevant Proton Doses and Under Biological Conditions.
+## 158. Plasmid DNA Strand Breaks Are Dose Rate Independent at Clinically Relevant Proton Doses and Under Biological Conditions.
 Authors: Kunz LV, Schaefer R, Kacem H, Ollivier J, Togno M, Chappuis F, Weber D, Lomax A et al.
 Journal: Radiation research (2025)
 Identifiers: PMID 40010373; DOI 10.1667/RADE-24-00118.1; PMC PMC12919638 (open access)
@@ -1699,7 +1743,7 @@ Abstract: We investigated the effect of proton FLASH radiation on plasmid DNA. P
 
 ---
 
-## 155. Electron vs proton FLASH radiation on murine skin toxicity.
+## 159. Electron vs proton FLASH radiation on murine skin toxicity.
 Authors: Kristensen L, Rohrer S, Hoffmann L, Præstegaard LH, Ankjærgaard C, Andersen CE, Kanouta E, Johansen JG et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2025)
 Identifiers: PMID 39983873; DOI 10.1016/j.radonc.2025.110796
@@ -1710,7 +1754,7 @@ Abstract: BACKGROUND AND PURPOSE: Dose-response modification of FLASH has previo
 
 ---
 
-## 156. Differentiating unirradiated mice from those exposed to conventional or FLASH radiotherapy using MRI.
+## 160. Differentiating unirradiated mice from those exposed to conventional or FLASH radiotherapy using MRI.
 Authors: Jansen J, Kimbler A, Drayson O, Lanz B, Mosso J, Grilj V, Petit B, Franco-Perez J et al.
 Journal: bioRxiv : the preprint server for biology (2025)
 Identifiers: PMID 39974878; DOI 10.1101/2025.02.01.636061; PMC PMC11838499 (open access)
@@ -1721,7 +1765,7 @@ Abstract: BACKGROUND AND PURPOSE: The FLASH effect expands the therapeutic ratio
 
 ---
 
-## 157. Effect of FLASH proton therapy on primary bronchial epithelial cell organoids.
+## 161. Effect of FLASH proton therapy on primary bronchial epithelial cell organoids.
 Authors: Kuipers ME, van Liefferinge F, van der Wal E, Rovituso M, Slats AM, Hiemstra PS, Van Doorn-Wink KCJ
 Journal: Clinical and translational radiation oncology (2025)
 Identifiers: PMID 39968050; DOI 10.1016/j.ctro.2025.100927; PMC PMC11833640 (open access)
@@ -1732,7 +1776,7 @@ Abstract: PURPOSE: The effects of conventional (CONV) and FLASH proton therapy o
 
 ---
 
-## 158. Retrospective study on the resonance of thermoacoustic emissions and their possible biological implications in cats treated with electron FLASH beams.
+## 162. Retrospective study on the resonance of thermoacoustic emissions and their possible biological implications in cats treated with electron FLASH beams.
 Authors: Lascaud J, Rädler M, Rohrer Bley C, Vozenin MC, Parodi K
 Journal: Physics in medicine and biology (2025)
 Identifiers: PMID 39951891; DOI 10.1088/1361-6560/adb679
@@ -1743,7 +1787,7 @@ Abstract: Objective.Radiotherapy delivered at an ultra-high dose rate (UHDR) is 
 
 ---
 
-## 159. Molecular mechanisms of lung injury from ultra high and conventional dose rate pulsed radiation based on 4D DIA proteomics study.
+## 163. Molecular mechanisms of lung injury from ultra high and conventional dose rate pulsed radiation based on 4D DIA proteomics study.
 Authors: Li M, Zhang L, Gao A, Xu J, Wang X, Liu X, Yan D, Zou D et al.
 Journal: Scientific reports (2025)
 Identifiers: PMID 39948392; DOI 10.1038/s41598-025-87247-6; PMC PMC11825874 (open access)
@@ -1754,7 +1798,7 @@ Abstract: To investigate the mechanism of ultra-high dose rate pulsed radiation 
 
 ---
 
-## 160. FLASH radiation reprograms lipid metabolism and macrophage immunity and sensitizes medulloblastoma to CAR-T cell therapy.
+## 164. FLASH radiation reprograms lipid metabolism and macrophage immunity and sensitizes medulloblastoma to CAR-T cell therapy.
 Authors: Ni H, Reitman ZJ, Zou W, Akhtar MN, Paul R, Huang M, Zhang D, Zheng H et al.
 Journal: Nature cancer (2025)
 Identifiers: PMID 39910249; DOI 10.1038/s43018-025-00905-6; PMC PMC12244404 (open access)
@@ -1765,7 +1809,7 @@ Abstract: FLASH radiotherapy holds promise for treating solid tumors given the p
 
 ---
 
-## 161. Respiratory-gated micro-computed tomography imaging to measure radiation-induced lung injuries in mice following ultra-high dose-rate and conventional dose-rate radiation therapy.
+## 165. Respiratory-gated micro-computed tomography imaging to measure radiation-induced lung injuries in mice following ultra-high dose-rate and conventional dose-rate radiation therapy.
 Authors: Ford NL, Ren X, Egoriti L, Esplen N, Radel S, Humphries B, Koay HW, Planche T et al.
 Journal: Journal of medical imaging (Bellingham, Wash.) (2025)
 Identifiers: PMID 39895854; DOI 10.1117/1.JMI.12.1.014002; PMC PMC11780179 (open access)
@@ -1776,7 +1820,7 @@ Abstract: PURPOSE: Ultra-high dose-rate radiotherapy (FLASH-RT) shows the potent
 
 ---
 
-## 162. FLASH proton reirradiation, with or without hypofractionation, reduces chronic toxicity in the normal murine intestine, skin, and bone.
+## 166. FLASH proton reirradiation, with or without hypofractionation, reduces chronic toxicity in the normal murine intestine, skin, and bone.
 Authors: Verginadis II, Velalopoulou A, Kim MM, Kim K, Paraskevaidis I, Bell B, Oliaei Motlagh SA, Karaj A et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2025)
 Identifiers: PMID 39880309; DOI 10.1016/j.radonc.2025.110744; PMC PMC12662701 (open access)
@@ -1787,7 +1831,7 @@ Abstract: BACKGROUND AND PURPOSE: The normal tissue sparing afforded by FLASH ra
 
 ---
 
-## 163. Discordance in Acute Gastrointestinal Toxicity between Synchrotron-Based Proton and Linac-based Electron Ultra-High Dose Rate Irradiation.
+## 167. Discordance in Acute Gastrointestinal Toxicity between Synchrotron-Based Proton and Linac-based Electron Ultra-High Dose Rate Irradiation.
 Authors: Liu K, Titt U, Esplen N, Connell L, Konradsson E, Yang M, Wang X, Takaoka T et al.
 Journal: International journal of radiation oncology, biology, physics (2025)
 Identifiers: PMID 39862897; DOI 10.1016/j.ijrobp.2025.01.007; PMC PMC13383351 (open access)
@@ -1798,7 +1842,7 @@ Abstract: PURPOSE: Proton FLASH has been investigated using cyclotron and synchr
 
 ---
 
-## 164. Ultrahigh Dose Rate Helium Ion Beams: Minimizing Brain Tissue Damage while Preserving Tumor Control.
+## 168. Ultrahigh Dose Rate Helium Ion Beams: Minimizing Brain Tissue Damage while Preserving Tumor Control.
 Authors: Dokic I, Moustafa M, Tessonnier T, Meister S, Ciamarone F, Akbarpour M, Krunic D, Haberer T et al.
 Journal: Molecular cancer therapeutics (2025)
 Identifiers: PMID 39739545; DOI 10.1158/1535-7163.MCT-24-0536; PMC PMC12046314 (open access)
@@ -1809,7 +1853,7 @@ Abstract: Ultrahigh dose rate radiotherapy (RT) with electrons and protons has s
 
 ---
 
-## 165. Ultra-high dose rate (FLASH) carbon ion irradiation inhibited immune suppressive protein expression on Pan02 cell line.
+## 169. Ultra-high dose rate (FLASH) carbon ion irradiation inhibited immune suppressive protein expression on Pan02 cell line.
 Authors: Katsuki S, Minami K, Oniwa K, Yagi M, Shimizu S, Hamatani N, Takashina M, Kanai T et al.
 Journal: Journal of radiation research (2025)
 Identifiers: PMID 39724928; DOI 10.1093/jrr/rrae091; PMC PMC11753840 (open access)
@@ -1820,7 +1864,7 @@ Abstract: Recently, ultra-high dose rate (> 40 Gy/s, uHDR; FLASH) radiation the
 
 ---
 
-## 166. Manifestation of the FLASH effect in proton irradiation of embryos.
+## 170. Manifestation of the FLASH effect in proton irradiation of embryos.
 Authors: Akulinichev SV, Glukhov SI, Kuznetsova EA, Gavrilov YK, Kokontsev DA, Martynova VV, Merzlikin GV, Yakovlev IA
 Journal: International journal of radiation biology (2025)
 Identifiers: PMID 39625863; DOI 10.1080/09553002.2024.2435338
@@ -1831,7 +1875,7 @@ Abstract: PURPOSE: In order to study the FLASH effect using live models, this wo
 
 ---
 
-## 167. FLASH Bragg-Peak Irradiation With a Therapeutic Carbon Ion Beam: First In Vivo Results.
+## 171. FLASH Bragg-Peak Irradiation With a Therapeutic Carbon Ion Beam: First In Vivo Results.
 Authors: Tinganelli W, Puspitasari-Kokko A, Sokol O, Helm A, Simoniello P, Schuy C, Lerchl S, Eckert D et al.
 Journal: International journal of radiation oncology, biology, physics (2025)
 Identifiers: PMID 39608612; DOI 10.1016/j.ijrobp.2024.11.089
@@ -1842,7 +1886,7 @@ Abstract: PURPOSE: In recent years, ultra-high dose rate (UHDR) irradiation has 
 
 ---
 
-## 168. Proton FLASH Irradiation Using a Synchrotron Accelerator: Differences by Irradiation Positions.
+## 172. Proton FLASH Irradiation Using a Synchrotron Accelerator: Differences by Irradiation Positions.
 Authors: Iwata H, Toshito T, Omachi C, Umezawa M, Yamada M, Tanaka K, Nakajima K, Tsuzuki Y et al.
 Journal: International journal of radiation oncology, biology, physics (2025)
 Identifiers: PMID 39549758; DOI 10.1016/j.ijrobp.2024.11.066
@@ -1853,7 +1897,7 @@ Abstract: PURPOSE: To establish an ultra-high dose-rate (UHDR) radiation system 
 
 ---
 
-## 169. Oxygen Consumption In Vivo by Ultra-High Dose Rate Electron Irradiation Depends Upon Baseline Tissue Oxygenation.
+## 173. Oxygen Consumption In Vivo by Ultra-High Dose Rate Electron Irradiation Depends Upon Baseline Tissue Oxygenation.
 Authors: Sunnerberg JP, Tavakkoli AD, Petusseau AF, Daniel NJ, Sloop AM, Schreiber WA, Gui J, Zhang R et al.
 Journal: International journal of radiation oncology, biology, physics (2025)
 Identifiers: PMID 39461597; DOI 10.1016/j.ijrobp.2024.10.018; PMC PMC11850185 (open access)
@@ -1864,7 +1908,7 @@ Abstract: PURPOSE: This study aimed to assess the impact of tissue oxygen levels
 
 ---
 
-## 170. Redefining FLASH Radiation Therapy: The Impact of Mean Dose Rate and Dose Per Pulse in the Gastrointestinal Tract.
+## 174. Redefining FLASH Radiation Therapy: The Impact of Mean Dose Rate and Dose Per Pulse in the Gastrointestinal Tract.
 Authors: Liu K, Waldrop T, Aguilar E, Mims N, Neill D, Delahoussaye A, Li Z, Swanson D et al.
 Journal: International journal of radiation oncology, biology, physics (2025)
 Identifiers: PMID 39424078; DOI 10.1016/j.ijrobp.2024.10.009
@@ -1875,7 +1919,7 @@ Abstract: PURPOSE: The understanding of how varying radiation beam parameter set
 
 ---
 
-## 171. Whole Abdominal Pencil Beam Scanned Proton FLASH Increases Acute Lethality.
+## 175. Whole Abdominal Pencil Beam Scanned Proton FLASH Increases Acute Lethality.
 Authors: Bell BI, Velten C, Pennock M, Kang M, Tanaka KE, Selvaraj B, Bookbinder A, Koba W et al.
 Journal: International journal of radiation oncology, biology, physics (2025)
 Identifiers: PMID 39299552; DOI 10.1016/j.ijrobp.2024.09.006; PMC PMC12142639 (open access)
@@ -1886,7 +1930,7 @@ Abstract: PURPOSE: Ultrahigh dose-rate FLASH radiation therapy has emerged as a 
 
 ---
 
-## 172. Effects of ultra-high dose rate radiotherapy with different fractions and dose rate on acute and chronic lung injury in mice.
+## 176. Effects of ultra-high dose rate radiotherapy with different fractions and dose rate on acute and chronic lung injury in mice.
 Authors: Gao F, Lin B, Yang Y, Xiao D, Zhou Z, Zhang Y, Feng G, Li J et al.
 Journal: Heliyon (2024)
 Identifiers: PMID 39641017; DOI 10.1016/j.heliyon.2024.e40298; PMC PMC11617221 (open access)
@@ -1897,7 +1941,7 @@ Abstract: Ultra-high dose rate radiotherapy (FLASH radiation) can naturally rend
 
 ---
 
-## 173. Ultra-high dose rate (FLASH) radiotherapy: Revolutionizing tumor targeting and microenvironmental dynamics in cancer treatment.
+## 177. Ultra-high dose rate (FLASH) radiotherapy: Revolutionizing tumor targeting and microenvironmental dynamics in cancer treatment.
 Authors: Wang Z, Zhou G, Zhang Y, Cao Z
 Journal: Chinese medical journal (2024)
 Identifiers: PMID 39609951; DOI 10.1097/CM9.0000000000003369; PMC PMC11706608 (open access)
@@ -1908,7 +1952,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 174. Mesoporous Microneedles Enabled Localized Controllable Delivery of Stimulator of Interferon Gene Agonist Nanoexosomes for FLASH Radioimmunotherapy against Breast Cancer.
+## 178. Mesoporous Microneedles Enabled Localized Controllable Delivery of Stimulator of Interferon Gene Agonist Nanoexosomes for FLASH Radioimmunotherapy against Breast Cancer.
 Authors: Chen Z, Hu F, Xiang J, Zhou X, Wu B, Fan B, Tang H, Liu B et al.
 Journal: ACS applied materials & interfaces (2024)
 Identifiers: PMID 39432387; DOI 10.1021/acsami.4c09833
@@ -1919,7 +1963,7 @@ Abstract: The immunosuppressive nature of the tumor microenvironment (TME) contr
 
 ---
 
-## 175. High-throughput, low-cost FLASH: irradiation of Drosophila melanogaster with low-energy X-rays using time structures spanning conventional and ultrahigh dose rates.
+## 179. High-throughput, low-cost FLASH: irradiation of Drosophila melanogaster with low-energy X-rays using time structures spanning conventional and ultrahigh dose rates.
 Authors: Hart A, Dudzic JP, Clarke JW, Eby J, Perlman SJ, Bazalova-Carter M
 Journal: Journal of radiation research (2024)
 Identifiers: PMID 39422537; DOI 10.1093/jrr/rrae079; PMC PMC11629999 (open access)
@@ -1930,7 +1974,7 @@ Abstract: FLASH radiotherapy is an emerging technique in radiation oncology that
 
 ---
 
-## 176. Sparing Effect on Cell Survival Under Normoxia Using Ultra-high Dose Rate Proton Beams from a Compact Superconducting AVF Cyclotron.
+## 180. Sparing Effect on Cell Survival Under Normoxia Using Ultra-high Dose Rate Proton Beams from a Compact Superconducting AVF Cyclotron.
 Authors: Yagi M, Minami K, Fujita K, Nomura S, Kamiguchi N, Nagata K, Hidani R, Amano D et al.
 Journal: Anticancer research (2024)
 Identifiers: PMID 39348953; DOI 10.21873/anticanres.17255
@@ -1941,7 +1985,7 @@ Abstract: BACKGROUND/AIM: The purpose of this study was to evaluate whether the 
 
 ---
 
-## 177. In vivo measurements of change in tissue oxygen level during irradiation reveal novel dose rate dependence.
+## 181. In vivo measurements of change in tissue oxygen level during irradiation reveal novel dose rate dependence.
 Authors: Grilj V, Leavitt RJ, El Khatib M, Paisley R, Franco-Perez J, Petit B, Ballesteros-Zebadua P, Vozenin MC
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2024)
 Identifiers: PMID 39299575; DOI 10.1016/j.radonc.2024.110539
@@ -1952,7 +1996,7 @@ Abstract: BACKGROUND AND PURPOSE: This study aimed to investigate the radiochemi
 
 ---
 
-## 178. A multi-institutional study to investigate the sparing effect after whole brain electron FLASH in mice: Reproducibility and temporal evolution of functional, electrophysiological, and neurogenic endpoints.
+## 182. A multi-institutional study to investigate the sparing effect after whole brain electron FLASH in mice: Reproducibility and temporal evolution of functional, electrophysiological, and neurogenic endpoints.
 Authors: Drayson OGG, Melemenidis S, Katila N, Viswanathan V, Kramár EA, Zhang R, Kim R, Ru N et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2024)
 Identifiers: PMID 39293721; DOI 10.1016/j.radonc.2024.110534; PMC PMC11588524 (open access)
@@ -1963,7 +2007,7 @@ Abstract: BACKGROUND AND PURPOSE: Ultra-high dose-rate radiotherapy (FLASH) has 
 
 ---
 
-## 179. Discordance in acute gastrointestinal toxicity between synchrotron-based proton and linac-based electron ultra-high dose rate irradiation.
+## 183. Discordance in acute gastrointestinal toxicity between synchrotron-based proton and linac-based electron ultra-high dose rate irradiation.
 Authors: Liu K, Titt U, Esplen N, Connell L, Konradsson E, Yang M, Wang X, Takaoka T et al.
 Journal: bioRxiv : the preprint server for biology (2024)
 Identifiers: PMID 39282305; DOI 10.1101/2024.09.04.611307; PMC PMC11398481 (open access)
@@ -1974,7 +2018,7 @@ Abstract: PURPOSE: Proton FLASH has been investigated using cyclotron and synchr
 
 ---
 
-## 180. Early Inflammation and Interferon Signaling Direct Enhanced Intestinal Crypt Regeneration after Proton FLASH Radiotherapy.
+## 184. Early Inflammation and Interferon Signaling Direct Enhanced Intestinal Crypt Regeneration after Proton FLASH Radiotherapy.
 Authors: Lim TL, Morral C, Verginadis II, Kim K, Luo L, Foley CJ, Kim MM, Li N et al.
 Journal: bioRxiv : the preprint server for biology (2024)
 Identifiers: PMID 39229237; DOI 10.1101/2024.08.16.608284; PMC PMC11370362 (open access)
@@ -1985,7 +2029,7 @@ Abstract: Ultra-high dose rate ("FLASH") radiotherapy (>40-60 Gy/s) is a promisi
 
 ---
 
-## 181. Structural plasticity of pyramidal cell neurons measured after FLASH and conventional dose-rate irradiation.
+## 185. Structural plasticity of pyramidal cell neurons measured after FLASH and conventional dose-rate irradiation.
 Authors: Dickstein DL, Zhang R, Ru N, Vozenin MC, Perry BC, Wang J, Baulch J, Acharya MM et al.
 Journal: Research square (2024)
 Identifiers: PMID 39108471; DOI 10.21203/rs.3.rs-4656938/v1; PMC PMC11302692 (open access)
@@ -1996,7 +2040,7 @@ Abstract: Evidence shows that ultra-high dose-rate FLASH-radiotherapy (FLASH-RT)
 
 ---
 
-## 182. The sparing effect of ultra-high dose rate irradiation on the esophagus.
+## 186. The sparing effect of ultra-high dose rate irradiation on the esophagus.
 Authors: Ren W, Hou L, Zhang K, Chen H, Feng X, Jiang Z, Shao F, Dai J et al.
 Journal: Frontiers in oncology (2024)
 Identifiers: PMID 39070145; DOI 10.3389/fonc.2024.1442627; PMC PMC11272628 (open access)
@@ -2007,7 +2051,7 @@ Abstract: BACKGROUND AND PURPOSE: Current studies have substantiated the sparing
 
 ---
 
-## 183. Spread-out Bragg peak FLASH: quantifying normal tissue toxicity in a murine model.
+## 187. Spread-out Bragg peak FLASH: quantifying normal tissue toxicity in a murine model.
 Authors: Kristensen L, Poulsen PR, Kanouta E, Rohrer S, Ankjærgaard C, Andersen CE, Johansen JG, Simeonov Y et al.
 Journal: Frontiers in oncology (2024)
 Identifiers: PMID 39026976; DOI 10.3389/fonc.2024.1427667; PMC PMC11256197 (open access)
@@ -2018,7 +2062,7 @@ Abstract: OBJECTIVE: A favorable effect of ultra-high dose rate (FLASH) radiatio
 
 ---
 
-## 184. FLASH proton reirradiation, with or without hypofractionation, mitigates chronic toxicity in the normal murine intestine, skin, and bone.
+## 188. FLASH proton reirradiation, with or without hypofractionation, mitigates chronic toxicity in the normal murine intestine, skin, and bone.
 Authors: Verginadis II, Velalopoulou A, Kim MM, Kim K, Paraskevaidis I, Bell B, Oliaei Motlagh SA, Karaj A et al.
 Journal: bioRxiv : the preprint server for biology (2024)
 Identifiers: PMID 39026805; DOI 10.1101/2024.07.08.602528; PMC PMC11257476 (open access)
@@ -2029,7 +2073,7 @@ Abstract: BACKGROUND AND PURPOSE: The normal tissue sparing afforded by FLASH ra
 
 ---
 
-## 185. FLASH: New intersection of physics, chemistry, biology, and cancer medicine.
+## 189. FLASH: New intersection of physics, chemistry, biology, and cancer medicine.
 Authors: Vozenin MC, Loo BW, Tantawi S, Maxim PG, Spitz DR, Bailat C, Limoli CL
 Journal: Reviews of modern physics (2024)
 Identifiers: PMID 41809499; DOI 10.1103/revmodphys.96.035002; PMC PMC12971056 (open access)
@@ -2040,7 +2084,7 @@ Abstract: Ultrahigh dose rate, FLASH radiotherapy has emerged as one of the most
 
 ---
 
-## 186. First in vitro cell co-culture experiments using laser-induced high-energy electron FLASH irradiation for the development of anti-cancer therapeutic strategies.
+## 190. First in vitro cell co-culture experiments using laser-induced high-energy electron FLASH irradiation for the development of anti-cancer therapeutic strategies.
 Authors: Orobeti S, Sima LE, Porosnicu I, Diplasu C, Giubega G, Cojocaru G, Ungureanu R, Dobrea C et al.
 Journal: Scientific reports (2024)
 Identifiers: PMID 38937505; DOI 10.1038/s41598-024-65137-7; PMC PMC11211417 (open access)
@@ -2051,7 +2095,7 @@ Abstract: Radiation delivery at ultrahigh dose rates (UHDRs) has potential for u
 
 ---
 
-## 187. VHEE FLASH sparing effect measured at CLEAR, CERN with DNA damage of pBR322 plasmid as a biological endpoint.
+## 191. VHEE FLASH sparing effect measured at CLEAR, CERN with DNA damage of pBR322 plasmid as a biological endpoint.
 Authors: Wanstall HC, Korysko P, Farabolini W, Corsini R, Bateman JJ, Rieker V, Hemming A, Henthorn NT et al.
 Journal: Scientific reports (2024)
 Identifiers: PMID 38926450; DOI 10.1038/s41598-024-65055-8; PMC PMC11208499 (open access)
@@ -2062,7 +2106,7 @@ Abstract: Ultra-high dose rate (UHDR) irradiation has been shown to have a spari
 
 ---
 
-## 188. FLASH Effect Is Not Always Induced by Ultra-high Dose-rate Proton Irradiation Under Hypoxic Conditions.
+## 192. FLASH Effect Is Not Always Induced by Ultra-high Dose-rate Proton Irradiation Under Hypoxic Conditions.
 Authors: Nomura S, Hasegawa M, Kamiguchi N, Gotou H, Inoue J, Inoue K, Yoshimura H, Isohashi F et al.
 Journal: Anticancer research (2024)
 Identifiers: PMID 38925851; DOI 10.21873/anticanres.17109
@@ -2073,7 +2117,7 @@ Abstract: BACKGROUND/AIM: Pre-clinical studies have shown that irradiation with 
 
 ---
 
-## 189. Ultra-High Dose Rate Helium Ion Beams: Minimizing Brain Tissue Damage while Preserving Tumor Control.
+## 193. Ultra-High Dose Rate Helium Ion Beams: Minimizing Brain Tissue Damage while Preserving Tumor Control.
 Authors: Dokic I, Moustafa M, Tessonnier T, Meister S, Ciamarone F, Akbarpour M, Krunic D, Haberer T et al.
 Journal: bioRxiv : the preprint server for biology (2024)
 Identifiers: PMID 38915610; DOI 10.1101/2024.06.13.598785; PMC PMC11195254 (open access)
@@ -2084,7 +2128,7 @@ Abstract: Ultra-high dose rate radiotherapy with electrons and protons has shown
 
 ---
 
-## 190. Proton FLASH: Impact of Dose Rate and Split Dose on Acute Skin Toxicity in a Murine Model.
+## 194. Proton FLASH: Impact of Dose Rate and Split Dose on Acute Skin Toxicity in a Murine Model.
 Authors: Sørensen BS, Kanouta E, Ankjærgaard C, Kristensen L, Johansen JG, Sitarz MK, Andersen CE, Grau C et al.
 Journal: International journal of radiation oncology, biology, physics (2024)
 Identifiers: PMID 38750904; DOI 10.1016/j.ijrobp.2024.04.071
@@ -2095,7 +2139,7 @@ Abstract: PURPOSE: Preclinical studies have shown a preferential normal tissue s
 
 ---
 
-## 191. First in vitro measurement of VHEE relative biological effectiveness (RBE) in lung and prostate cancer cells using the ARES linac at DESY.
+## 195. First in vitro measurement of VHEE relative biological effectiveness (RBE) in lung and prostate cancer cells using the ARES linac at DESY.
 Authors: Wanstall HC, Burkart F, Dinter H, Kellermeier M, Kuropka W, Mayet F, Vinatier T, Santina E et al.
 Journal: Scientific reports (2024)
 Identifiers: PMID 38740830; DOI 10.1038/s41598-024-60585-7; PMC PMC11091057 (open access)
@@ -2106,7 +2150,7 @@ Abstract: Very high energy electrons (VHEE) are a potential candidate for radiot
 
 ---
 
-## 192. Detection of FLASH-radiotherapy tissue sparing in a 3D-spheroid model using DNA damage response markers.
+## 196. Detection of FLASH-radiotherapy tissue sparing in a 3D-spheroid model using DNA damage response markers.
 Authors: Kyle AH, Karan T, Baker JHE, Püspöky Banáth J, Wang T, Liu A, Mendez C, Peter Petric M et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2024)
 Identifiers: PMID 38735536; DOI 10.1016/j.radonc.2024.110326
@@ -2117,7 +2161,7 @@ Abstract: PURPOSE: The oxygen depletion hypothesis has been proposed as a ration
 
 ---
 
-## 193. Redefining FLASH RT: the impact of mean dose rate and dose per pulse in the gastrointestinal tract.
+## 197. Redefining FLASH RT: the impact of mean dose rate and dose per pulse in the gastrointestinal tract.
 Authors: Liu K, Waldrop T, Aguilar E, Mims N, Neill D, Delahoussaye A, Li Z, Swanson D et al.
 Journal: bioRxiv : the preprint server for biology (2024)
 Identifiers: PMID 38712109; DOI 10.1101/2024.04.19.590158; PMC PMC11071383 (open access)
@@ -2128,7 +2172,7 @@ Abstract: BACKGROUND: The understanding of how varying radiation beam parameter 
 
 ---
 
-## 194. Anesthetic Oxygen Use and Sex Are Critical Factors in the FLASH Sparing Effect.
+## 198. Anesthetic Oxygen Use and Sex Are Critical Factors in the FLASH Sparing Effect.
 Authors: Tavakkoli AD, Clark MA, Kheirollah A, Sloop AM, Soderholm HE, Daniel NJ, Petusseau AF, Huang YH et al.
 Journal: Advances in radiation oncology (2024)
 Identifiers: PMID 38711960; DOI 10.1016/j.adro.2024.101492; PMC PMC11070800 (open access)
@@ -2139,7 +2183,7 @@ Abstract: PURPOSE: Ultra High Dose-Rate (UHDR) radiation has been reported to sp
 
 ---
 
-## 195. Intracellular Oxygen Transient Quantification in Vivo During Ultra-High Dose Rate FLASH Radiation Therapy.
+## 199. Intracellular Oxygen Transient Quantification in Vivo During Ultra-High Dose Rate FLASH Radiation Therapy.
 Authors: Petusseau AF, Clark M, Bruza P, Gladstone D, Pogue BW
 Journal: International journal of radiation oncology, biology, physics (2024)
 Identifiers: PMID 38703954; DOI 10.1016/j.ijrobp.2024.04.068; PMC PMC12012821 (open access)
@@ -2150,7 +2194,7 @@ Abstract: PURPOSE: Large, rapid extracellular oxygen transients (ΔpO2) have bee
 
 ---
 
-## 196. Proton FLASH Radiotherapy Ameliorates Radiation-induced Salivary Gland Dysfunction and Oral Mucositis and Increases Survival in a Mouse Model of Head and Neck Cancer.
+## 200. Proton FLASH Radiotherapy Ameliorates Radiation-induced Salivary Gland Dysfunction and Oral Mucositis and Increases Survival in a Mouse Model of Head and Neck Cancer.
 Authors: Chowdhury P, Velalopoulou A, Verginadis II, Morcos G, Loo PE, Kim MM, Motlagh SAO, Shoniyozov K et al.
 Journal: Molecular cancer therapeutics (2024)
 Identifiers: PMID 38593239; DOI 10.1158/1535-7163.MCT-23-0663; PMC PMC11148539 (open access)
@@ -2161,7 +2205,7 @@ Abstract: Head and neck cancer radiotherapy often damages salivary glands and or
 
 ---
 
-## 197. Infrared microspectroscopy to elucidate the underlying biomolecular mechanisms of FLASH radiotherapy.
+## 201. Infrared microspectroscopy to elucidate the underlying biomolecular mechanisms of FLASH radiotherapy.
 Authors: Martínez-Rovira I, Montay-Gruel P, Petit B, Leavitt RJ, González-Vegas R, Froidevaux P, Juchaux M, Prezado Y et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2024)
 Identifiers: PMID 38527626; DOI 10.1016/j.radonc.2024.110238
@@ -2172,7 +2216,7 @@ Abstract: BACKGROUND: FLASH-radiotherapy (FLASH-RT) is an emerging modality that
 
 ---
 
-## 198. The AsiDNA™ decoy mimicking DSBs protects the normal tissue from radiation toxicity through a DNA-PK/p53/p21-dependent G1/S arrest.
+## 202. The AsiDNA™ decoy mimicking DSBs protects the normal tissue from radiation toxicity through a DNA-PK/p53/p21-dependent G1/S arrest.
 Authors: Sesink A, Becerra M, Ruan JL, Leboucher S, Dubail M, Heinrich S, Jdey W, Petersson K et al.
 Journal: NAR cancer (2024)
 Identifiers: PMID 38476631; DOI 10.1093/narcan/zcae011; PMC PMC10928987 (open access)
@@ -2183,7 +2227,7 @@ Abstract: AsiDNA™, a cholesterol-coupled oligonucleotide mimicking double-stra
 
 ---
 
-## 199. Oxygen Enhancement Ratio-Weighted Dose Quantitatively Describes Acute Skin Toxicity Variations in Mice After Pencil Beam Scanning Proton FLASH Irradiation With Changing Doses and Time Structures.
+## 203. Oxygen Enhancement Ratio-Weighted Dose Quantitatively Describes Acute Skin Toxicity Variations in Mice After Pencil Beam Scanning Proton FLASH Irradiation With Changing Doses and Time Structures.
 Authors: Poulsen PR, Johansen JG, Sitarz MK, Kanouta E, Kristensen L, Grau C, Sørensen BS
 Journal: International journal of radiation oncology, biology, physics (2024)
 Identifiers: PMID 38462015; DOI 10.1016/j.ijrobp.2024.02.050
@@ -2194,7 +2238,7 @@ Abstract: PURPOSE: The aim of this work was to investigate the ability of a biol
 
 ---
 
-## 200. Dose and dose rate dependence of the tissue sparing effect at ultra-high dose rate studied for proton and electron beams using the zebrafish embryo model.
+## 204. Dose and dose rate dependence of the tissue sparing effect at ultra-high dose rate studied for proton and electron beams using the zebrafish embryo model.
 Authors: Horst F, Bodenstein E, Brand M, Hans S, Karsch L, Lessmann E, Löck S, Schürer M et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2024)
 Identifiers: PMID 38447870; DOI 10.1016/j.radonc.2024.110197
@@ -2205,7 +2249,7 @@ Abstract: PURPOSE: A better characterization of the dependence of the tissue spa
 
 ---
 
-## 201. Acute Hypoxia Does Not Alter Tumor Sensitivity to FLASH Radiation Therapy.
+## 205. Acute Hypoxia Does Not Alter Tumor Sensitivity to FLASH Radiation Therapy.
 Authors: Leavitt RJ, Almeida A, Grilj V, Montay-Gruel P, Godfroid C, Petit B, Bailat C, Limoli CL et al.
 Journal: International journal of radiation oncology, biology, physics (2024)
 Identifiers: PMID 38387809; DOI 10.1016/j.ijrobp.2024.02.015
@@ -2216,7 +2260,7 @@ Abstract: PURPOSE: Tumor hypoxia is a major cause of treatment resistance, espec
 
 ---
 
-## 202. Preclinical Ultra-High Dose Rate (FLASH) Proton Radiation Therapy System for Small Animal Studies.
+## 206. Preclinical Ultra-High Dose Rate (FLASH) Proton Radiation Therapy System for Small Animal Studies.
 Authors: Cao N, Erickson DPJ, Ford EC, Emery RC, Kranz M, Goff P, Schwarz M, Meyer J et al.
 Journal: Advances in radiation oncology (2024)
 Identifiers: PMID 38379895; DOI 10.1016/j.adro.2023.101425; PMC PMC10877683 (open access)
@@ -2227,7 +2271,7 @@ Abstract: PURPOSE: Animal studies with ultrahigh dose-rate radiation therapy (FL
 
 ---
 
-## 203. FLASH Proton Radiation Therapy Mitigates Inflammatory and Fibrotic Pathways and Preserves Cardiac Function in a Preclinical Mouse Model of Radiation-Induced Heart Disease.
+## 207. FLASH Proton Radiation Therapy Mitigates Inflammatory and Fibrotic Pathways and Preserves Cardiac Function in a Preclinical Mouse Model of Radiation-Induced Heart Disease.
 Authors: Kim K, Kim MM, Skoufos G, Diffenderfer ES, Motlagh SAO, Kokkorakis M, Koliaki I, Morcos G et al.
 Journal: International journal of radiation oncology, biology, physics (2024)
 Identifiers: PMID 38364948; DOI 10.1016/j.ijrobp.2024.01.224; PMC PMC11209795 (open access)
@@ -2238,7 +2282,7 @@ Abstract: PURPOSE: Studies during the past 9 years suggest that delivering radia
 
 ---
 
-## 204. Immune Response following FLASH and Conventional Radiation in Diffuse Midline Glioma.
+## 208. Immune Response following FLASH and Conventional Radiation in Diffuse Midline Glioma.
 Authors: Padilla O, Minns HE, Wei HJ, Fan W, Webster-Carrion A, Tazhibi M, McQuillan NM, Zhang X et al.
 Journal: International journal of radiation oncology, biology, physics (2024)
 Identifiers: PMID 38364947; DOI 10.1016/j.ijrobp.2024.01.219; PMC PMC11209798 (open access)
@@ -2249,7 +2293,7 @@ Abstract: PURPOSE: Diffuse midline glioma (DMG) is a fatal tumor traditionally t
 
 ---
 
-## 205. Differential Remodeling of the Oxylipin Pool After FLASH Versus Conventional Dose-Rate Irradiation In Vitro and In Vivo.
+## 209. Differential Remodeling of the Oxylipin Pool After FLASH Versus Conventional Dose-Rate Irradiation In Vitro and In Vivo.
 Authors: Portier L, Daira P, Fourmaux B, Heinrich S, Becerra M, Fouillade C, Berthault N, Dutreix M et al.
 Journal: International journal of radiation oncology, biology, physics (2024)
 Identifiers: PMID 38340776; DOI 10.1016/j.ijrobp.2024.01.210
@@ -2260,7 +2304,7 @@ Abstract: PURPOSE: The products of lipid peroxidation have been implicated in hu
 
 ---
 
-## 206. Proton-FLASH: effects of ultra-high dose rate irradiation on an in-vivo mouse ear model.
+## 210. Proton-FLASH: effects of ultra-high dose rate irradiation on an in-vivo mouse ear model.
 Authors: Rudigkeit S, Schmid TE, Dombrowsky AC, Stolz J, Bartzsch S, Chen CB, Matejka N, Sammer M et al.
 Journal: Scientific reports (2024)
 Identifiers: PMID 38228747; DOI 10.1038/s41598-024-51951-6; PMC PMC10791610 (open access)
@@ -2271,7 +2315,7 @@ Abstract: FLASH-radiotherapy may provide significant sparing of healthy tissue t
 
 ---
 
-## 207. C. elegans: A potent model for high-throughput screening experiments investigating the FLASH effect.
+## 211. C. elegans: A potent model for high-throughput screening experiments investigating the FLASH effect.
 Authors: Schoenauen L, Stubbe FX, Van Gestel D, Penninckx S, Heuskin AC
 Journal: Clinical and translational radiation oncology (2024)
 Identifiers: PMID 38125649; DOI 10.1016/j.ctro.2023.100712; PMC PMC10731598 (open access)
@@ -2282,7 +2326,7 @@ Abstract: This study explores the effects of UHDR irradiation on Caenorhabditis 
 
 ---
 
-## 208. FLASH radiotherapy sparing effect on the circulating lymphocytes in pencil beam scanning proton therapy: impact of hypofractionation and dose rate.
+## 212. FLASH radiotherapy sparing effect on the circulating lymphocytes in pencil beam scanning proton therapy: impact of hypofractionation and dose rate.
 Authors: Galts A, Hammi A
 Journal: Physics in medicine and biology (2024)
 Identifiers: PMID 38081067; DOI 10.1088/1361-6560/ad144e
@@ -2293,7 +2337,7 @@ Abstract: Purpose. The sparing effect of ultra-high dose rate (FLASH) radiothera
 
 ---
 
-## 209. Response of Cancer Stem Cells and Human Skin Fibroblasts to Picosecond-Scale Electron Irradiation at 1010 to 1011 Gy/s.
+## 213. Response of Cancer Stem Cells and Human Skin Fibroblasts to Picosecond-Scale Electron Irradiation at 1010 to 1011 Gy/s.
 Authors: McAnespie CA, Chaudhary P, Calvin L, Streeter MJV, Nersysian G, McMahon SJ, Prise KM, Sarri G
 Journal: International journal of radiation oncology, biology, physics (2024)
 Identifiers: PMID 37956734; DOI 10.1016/j.ijrobp.2023.10.024
@@ -2304,7 +2348,7 @@ Abstract: PURPOSE: This study aimed to demonstrate for the first time the possib
 
 ---
 
-## 210. Antitumor Effect by Either FLASH or Conventional Dose Rate Irradiation Involves Equivalent Immune Responses.
+## 214. Antitumor Effect by Either FLASH or Conventional Dose Rate Irradiation Involves Equivalent Immune Responses.
 Authors: Almeida A, Godfroid C, Leavitt RJ, Montay-Gruel P, Petit B, Romero J, Ollivier J, Meziani L et al.
 Journal: International journal of radiation oncology, biology, physics (2024)
 Identifiers: PMID 37951550; DOI 10.1016/j.ijrobp.2023.10.031; PMC PMC11093276 (open access)
@@ -2315,7 +2359,7 @@ Abstract: PURPOSE: The capability of ultrahigh dose rate FLASH radiation therapy
 
 ---
 
-## 211. Dosimetric and biologic intercomparison between electron and proton FLASH beams.
+## 215. Dosimetric and biologic intercomparison between electron and proton FLASH beams.
 Authors: Almeida A, Togno M, Ballesteros-Zebadua P, Franco-Perez J, Geyer R, Schaefer R, Petit B, Grilj V et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2024)
 Identifiers: PMID 37839557; DOI 10.1016/j.radonc.2023.109953
@@ -2326,7 +2370,7 @@ Abstract: BACKGROUND AND PURPOSE: The FLASH effect has been validated in differe
 
 ---
 
-## 212. Direct Measurements of FLASH-Induced Changes in Intracellular Oxygenation.
+## 216. Direct Measurements of FLASH-Induced Changes in Intracellular Oxygenation.
 Authors: El Khatib M, Motlagh AO, Beyer JN, Troxler T, Allu SR, Sun Q, Burslem GM, Vinogradov SA
 Journal: International journal of radiation oncology, biology, physics (2024)
 Identifiers: PMID 37729972; DOI 10.1016/j.ijrobp.2023.09.019; PMC PMC11474819 (open access)
@@ -2337,7 +2381,7 @@ Abstract: PURPOSE: The goal of our study was to characterize the dynamics of int
 
 ---
 
-## 213. Impact of Multiple Beams on the FLASH Effect in Soft Tissue and Skin in Mice.
+## 217. Impact of Multiple Beams on the FLASH Effect in Soft Tissue and Skin in Mice.
 Authors: Mascia A, McCauley S, Speth J, Nunez SA, Boivin G, Vilalta M, Sharma RA, Perentesis JP et al.
 Journal: International journal of radiation oncology, biology, physics (2024)
 Identifiers: PMID 37541394; DOI 10.1016/j.ijrobp.2023.07.024
@@ -2348,7 +2392,7 @@ Abstract: PURPOSE: FLASH proton pencil beam scanning (p-PBS) showed a reduction 
 
 ---
 
-## 214. Comparable survival in rats with intracranial glioblastoma irradiated with single-fraction conventional radiotherapy or FLASH radiotherapy.
+## 218. Comparable survival in rats with intracranial glioblastoma irradiated with single-fraction conventional radiotherapy or FLASH radiotherapy.
 Authors: Liljedahl E, Konradsson E, Linderfalk K, Gustafsson E, Petersson K, Ceberg C, Redebrandt HN
 Journal: Frontiers in oncology (2023)
 Identifiers: PMID 38322292; DOI 10.3389/fonc.2023.1309174; PMC PMC10845047 (open access)
@@ -2359,7 +2403,7 @@ Abstract: BACKGROUND: Radiotherapy increases survival in patients with glioblast
 
 ---
 
-## 215. Transformative Technology for FLASH Radiation Therapy.
+## 219. Transformative Technology for FLASH Radiation Therapy.
 Authors: Schulte R, Johnstone C, Boucher S, Esarey E, Geddes CGR, Kravchenko M, Kutsaev S, Loo BW et al.
 Journal: Applied sciences (Basel, Switzerland) (2023)
 Identifiers: PMID 38240007; DOI 10.3390/app13085021; PMC PMC10795821 (open access)
@@ -2370,7 +2414,7 @@ Abstract: The general concept of radiation therapy used in conventional cancer t
 
 ---
 
-## 216. Oxygen supplementation in anesthesia can block FLASH effect and anti-tumor immunity in conventional proton therapy.
+## 220. Oxygen supplementation in anesthesia can block FLASH effect and anti-tumor immunity in conventional proton therapy.
 Authors: Iturri L, Bertho A, Lamirault C, Brisebard E, Juchaux M, Gilbert C, Espenon J, Sébrié C et al.
 Journal: Communications medicine (2023)
 Identifiers: PMID 38102219; DOI 10.1038/s43856-023-00411-9; PMC PMC10724215 (open access)
@@ -2381,7 +2425,7 @@ Abstract: BACKGROUND: Radiation-induced neurocognitive dysfunction is a major ad
 
 ---
 
-## 217. The DRESDEN PLATFORM is a research hub for ultra-high dose rate radiobiology.
+## 221. The DRESDEN PLATFORM is a research hub for ultra-high dose rate radiobiology.
 Authors: Metzkes-Ng J, Brack FE, Kroll F, Bernert C, Bock S, Bodenstein E, Brand M, Cowan TE et al.
 Journal: Scientific reports (2023)
 Identifiers: PMID 37996453; DOI 10.1038/s41598-023-46873-8; PMC PMC10667545 (open access)
@@ -2392,7 +2436,7 @@ Abstract: The recently observed FLASH effect describes the observation of normal
 
 ---
 
-## 218. Anesthetic oxygen use and sex are critical factors in the FLASH sparing effect.
+## 222. Anesthetic oxygen use and sex are critical factors in the FLASH sparing effect.
 Authors: Tavakkoli AD, Clark MA, Kheirollah A, Sloop AM, Soderholm HE, Daniel NJ, Petusseau AF, Huang YH et al.
 Journal: bioRxiv : the preprint server for biology (2023)
 Identifiers: PMID 37961549; DOI 10.1101/2023.11.04.565626; PMC PMC10635148 (open access)
@@ -2403,7 +2447,7 @@ Abstract: INTRODUCTION: Ultra-high dose-rate (UHDR) radiation has been reported 
 
 ---
 
-## 219. Toward a Transportable Cell Culture Platform for Evaluating Radiotherapy Dose Modifying Factors.
+## 223. Toward a Transportable Cell Culture Platform for Evaluating Radiotherapy Dose Modifying Factors.
 Authors: Carlson N, House CD, Tambasco M
 Journal: International journal of molecular sciences (2023)
 Identifiers: PMID 37958936; DOI 10.3390/ijms242115953; PMC PMC10648285 (open access)
@@ -2414,7 +2458,7 @@ Abstract: The current tools for validating dose delivery and optimizing new radi
 
 ---
 
-## 220. A rigorous behavioral testing platform for the assessment of radiation-induced neurological outcomes.
+## 224. A rigorous behavioral testing platform for the assessment of radiation-induced neurological outcomes.
 Authors: Drayson OGG, Vozenin MC, Limoli CL
 Journal: Methods in cell biology (2023)
 Identifiers: PMID 37890929; DOI 10.1016/bs.mcb.2023.02.015; PMC PMC11093273 (open access)
@@ -2425,7 +2469,7 @@ Abstract: Behavioral testing is a popular and reliable method of neurocognitive 
 
 ---
 
-## 221. Lung Organotypic Slices Enable Rapid Quantification of Acute Radiotherapy Induced Toxicity.
+## 225. Lung Organotypic Slices Enable Rapid Quantification of Acute Radiotherapy Induced Toxicity.
 Authors: Dubail M, Heinrich S, Portier L, Bastian J, Giuliano L, Aggar L, Berthault N, Londoño-Vallejo JA et al.
 Journal: Cells (2023)
 Identifiers: PMID 37887279; DOI 10.3390/cells12202435; PMC PMC10605600 (open access)
@@ -2436,7 +2480,7 @@ Abstract: To rapidly assess healthy tissue toxicities induced by new anti-cancer
 
 ---
 
-## 222. Human enteroids as a tool to study conventional and ultra-high dose rate radiation.
+## 226. Human enteroids as a tool to study conventional and ultra-high dose rate radiation.
 Authors: Klett KC, Martin-Villa BC, Villarreal VS, Melemenidis S, Viswanathan V, Manjappa R, Ashraf MR, Soto L et al.
 Journal: Integrative biology : quantitative biosciences from nano to macro (2023)
 Identifiers: PMID 37874173; DOI 10.1093/intbio/zyad013; PMC PMC10594601 (open access)
@@ -2447,7 +2491,7 @@ Abstract: Radiation therapy, one of the most effective therapies to treat cancer
 
 ---
 
-## 223. Implications of "flash" radiotherapy for biodosimetry.
+## 227. Implications of "flash" radiotherapy for biodosimetry.
 Authors: Swarts SG, Flood AB, Swartz HM
 Journal: Radiation protection dosimetry (2023)
 Identifiers: PMID 37721059; DOI 10.1093/rpd/ncad062
@@ -2458,7 +2502,7 @@ Abstract: Extremely high dose rate radiation delivery (FLASH) for cancer treatme
 
 ---
 
-## 224. FLASH-RT does not affect chromosome translocations and junction structures beyond that of CONV-RT dose-rates.
+## 228. FLASH-RT does not affect chromosome translocations and junction structures beyond that of CONV-RT dose-rates.
 Authors: Barghouth PG, Melemenidis S, Montay-Gruel P, Ollivier J, Viswanathan V, Jorge PG, Soto LA, Lau BC et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2023)
 Identifiers: PMID 37690668; DOI 10.1016/j.radonc.2023.109906; PMC PMC10591966 (open access)
@@ -2469,7 +2513,7 @@ Abstract: BACKGROUND AND PURPOSE: The impact of radiotherapy (RT) at ultra high 
 
 ---
 
-## 225. Comparison of Tumor Control and Skin Damage in a Mouse Model after Ultra-High Dose Rate Irradiation and Conventional Irradiation.
+## 229. Comparison of Tumor Control and Skin Damage in a Mouse Model after Ultra-High Dose Rate Irradiation and Conventional Irradiation.
 Authors: Duval KEA, Aulwes E, Zhang R, Rahman M, Ashraf MR, Sloop A, Sunnerberg J, Williams BB et al.
 Journal: Radiation research (2023)
 Identifiers: PMID 37590482; DOI 10.1667/RADE-23-00057; PMC PMC10551764 (open access)
@@ -2480,7 +2524,7 @@ Abstract: Recent studies suggest ultra-high dose rate radiation treatment (UHDR-
 
 ---
 
-## 226. Effects of UHDR and Conventional Irradiation on Behavioral and Cognitive Performance and the Percentage of Ly6G+ CD45+ Cells in the Hippocampus.
+## 230. Effects of UHDR and Conventional Irradiation on Behavioral and Cognitive Performance and the Percentage of Ly6G+ CD45+ Cells in the Hippocampus.
 Authors: Chaklai A, Canaday P, O'Niel A, Cucinotta FA, Sloop A, Gladstone D, Pogue B, Zhang R et al.
 Journal: International journal of molecular sciences (2023)
 Identifiers: PMID 37569869; DOI 10.3390/ijms241512497; PMC PMC10419899 (open access)
@@ -2491,7 +2535,7 @@ Abstract: We assessed the effects of conventional and ultra-high dose rate (UHDR
 
 ---
 
-## 227. First evidence of in vivo effect of FLASH radiotherapy with helium ions in zebrafish embryos.
+## 231. First evidence of in vivo effect of FLASH radiotherapy with helium ions in zebrafish embryos.
 Authors: Ghannam Y, Chiavassa S, Saade G, Koumeir C, Blain G, Delpon G, Evin M, Haddad F et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2023)
 Identifiers: PMID 37516363; DOI 10.1016/j.radonc.2023.109820
@@ -2502,7 +2546,7 @@ Abstract: The ability to reduce toxicity of ultra-high dose rate (UHDR) helium i
 
 ---
 
-## 228. The sparing effect of FLASH-RT on synaptic plasticity is maintained in mice with standard fractionation.
+## 232. The sparing effect of FLASH-RT on synaptic plasticity is maintained in mice with standard fractionation.
 Authors: Limoli CL, Kramár EA, Almeida A, Petit B, Grilj V, Baulch JE, Ballesteros-Zebadua P, Loo BW et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2023)
 Identifiers: PMID 37385377; DOI 10.1016/j.radonc.2023.109767; PMC PMC11045040 (open access)
@@ -2513,7 +2557,7 @@ Abstract: Long-term potentiation (LTP) was used to gauge the impact of conventio
 
 ---
 
-## 229. Uncovering the Protective Neurologic Mechanisms of Hypofractionated FLASH Radiotherapy.
+## 233. Uncovering the Protective Neurologic Mechanisms of Hypofractionated FLASH Radiotherapy.
 Authors: Alaghband Y, Allen BD, Kramár EA, Zhang R, Drayson OGG, Ru N, Petit B, Almeida A et al.
 Journal: Cancer research communications (2023)
 Identifiers: PMID 37377749; DOI 10.1158/2767-9764.CRC-23-0117; PMC PMC10135433 (open access)
@@ -2524,7 +2568,7 @@ Abstract: UNLABELLED: Implementation of ultra-high dose-rate FLASH radiotherapy 
 
 ---
 
-## 230. FLASH Effects Induced by Orthovoltage X-Rays.
+## 234. FLASH Effects Induced by Orthovoltage X-Rays.
 Authors: Miles D, Sforza D, Wong JW, Gabrielson K, Aziz K, Mahesh M, Coulter JB, Siddiqui I et al.
 Journal: International journal of radiation oncology, biology, physics (2023)
 Identifiers: PMID 37364800; DOI 10.1016/j.ijrobp.2023.06.006; PMC PMC11189000 (open access)
@@ -2535,7 +2579,7 @@ Abstract: PURPOSE: This work describes the first implementation and in vivo stud
 
 ---
 
-## 231. Ultra-high dose-rate proton FLASH improves tumor control.
+## 235. Ultra-high dose-rate proton FLASH improves tumor control.
 Authors: Shukla S, Saha T, Rama N, Acharya A, Le T, Bian F, Donovan J, Tan LA et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2023)
 Identifiers: PMID 37315577; DOI 10.1016/j.radonc.2023.109741; PMC PMC10527231 (open access)
@@ -2546,7 +2590,7 @@ Abstract: BACKGROUND AND PURPOSE: Proton radiotherapy (PRT) offers potential ben
 
 ---
 
-## 232. Preferential Tumor Vascular Damage Is the Common Antitumor Mechanism of High-Dose Hypofractionated Radiation Therapy: SABR, Spatially Fractionated Radiation Therapy, and FLASH Radiation Therapy.
+## 236. Preferential Tumor Vascular Damage Is the Common Antitumor Mechanism of High-Dose Hypofractionated Radiation Therapy: SABR, Spatially Fractionated Radiation Therapy, and FLASH Radiation Therapy.
 Authors: Song CW, Terezakis S, Park WY, Paek SH, Kim MS, Cho LC, Griffin RJ
 Journal: International journal of radiation oncology, biology, physics (2023)
 Identifiers: PMID 37196835; DOI 10.1016/j.ijrobp.2023.05.015
@@ -2557,7 +2601,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 233. Absence of Tissue-Sparing Effects in Partial Proton FLASH Irradiation in Murine Intestine.
+## 237. Absence of Tissue-Sparing Effects in Partial Proton FLASH Irradiation in Murine Intestine.
 Authors: Zhang Q, Gerweck LE, Cascio E, Gu L, Yang Q, Dong X, Huang P, Bertolet A et al.
 Journal: Cancers (2023)
 Identifiers: PMID 37190197; DOI 10.3390/cancers15082269; PMC PMC10137009 (open access)
@@ -2568,7 +2612,7 @@ Abstract: Ultra-high dose rate irradiation has been reported to protect normal t
 
 ---
 
-## 234. Dosimetric and biologic intercomparison between electron and proton FLASH beams.
+## 238. Dosimetric and biologic intercomparison between electron and proton FLASH beams.
 Authors: Almeida A, Togno M, Ballesteros-Zebadua P, Franco-Perez J, Geyer R, Schaefer R, Petit B, Grilj V et al.
 Journal: bioRxiv : the preprint server for biology (2023)
 Identifiers: PMID 37131769; DOI 10.1101/2023.04.20.537497; PMC PMC10153243 (open access)
@@ -2579,7 +2623,7 @@ Abstract: BACKGROUND AND PURPOSE: The FLASH effect has been validated in differe
 
 ---
 
-## 235. Comet Assay Profiling of FLASH-Induced Damage: Mechanistic Insights into the Effects of FLASH Irradiation.
+## 239. Comet Assay Profiling of FLASH-Induced Damage: Mechanistic Insights into the Effects of FLASH Irradiation.
 Authors: Cooper CR, Jones DJL, Jones GDD, Petersson K
 Journal: International journal of molecular sciences (2023)
 Identifiers: PMID 37108360; DOI 10.3390/ijms24087195; PMC PMC10138874 (open access)
@@ -2590,7 +2634,7 @@ Abstract: Numerous studies have demonstrated the normal tissue-sparing effects o
 
 ---
 
-## 236. Independent Reproduction of the FLASH Effect on the Gastrointestinal Tract: A Multi-Institutional Comparative Study.
+## 240. Independent Reproduction of the FLASH Effect on the Gastrointestinal Tract: A Multi-Institutional Comparative Study.
 Authors: Valdés Zayas A, Kumari N, Liu K, Neill D, Delahoussaye A, Gonçalves Jorge P, Geyer R, Lin SH et al.
 Journal: Cancers (2023)
 Identifiers: PMID 37046782; DOI 10.3390/cancers15072121; PMC PMC10093322 (open access)
@@ -2601,7 +2645,7 @@ Abstract: FLASH radiation therapy (RT) is a promising new paradigm in radiation 
 
 ---
 
-## 237. FLASH-RT does not affect chromosome translocations and junction structures beyond that of CONV-RT dose-rates.
+## 241. FLASH-RT does not affect chromosome translocations and junction structures beyond that of CONV-RT dose-rates.
 Authors: Barghouth PG, Melemenidis S, Montay-Gruel P, Ollivier J, Viswanathan V, Jorge PG, Soto LA, Lau BC et al.
 Journal: bioRxiv : the preprint server for biology (2023)
 Identifiers: PMID 37034651; DOI 10.1101/2023.03.27.534408; PMC PMC10081175 (open access)
@@ -2612,7 +2656,7 @@ Abstract: The molecular and cellular mechanisms driving the enhanced therapeutic
 
 ---
 
-## 238. Comparison of Gonadal Toxicity of Single-Fraction Ultra-High Dose Rate and Conventional Radiation in Mice.
+## 242. Comparison of Gonadal Toxicity of Single-Fraction Ultra-High Dose Rate and Conventional Radiation in Mice.
 Authors: Cuitiño MC, Fleming JL, Jain S, Cetnar A, Ayan AS, Woollard J, Manring H, Meng W et al.
 Journal: Advances in radiation oncology (2023)
 Identifiers: PMID 37008254; DOI 10.1016/j.adro.2023.101201; PMC PMC10050676 (open access)
@@ -2623,7 +2667,7 @@ Abstract: PURPOSE: Increasing evidence suggests that ultra-high-dose-rate (UHDR)
 
 ---
 
-## 239. Reinventing Radiobiology in the Light of FLASH Radiotherapy.
+## 243. Reinventing Radiobiology in the Light of FLASH Radiotherapy.
 Authors: Limoli CL, Vozenin MC
 Journal: Annual review of cancer biology (2023)
 Identifiers: PMID 39421564; DOI 10.1146/annurev-cancerbio-061421-022217; PMC PMC11486513 (open access)
@@ -2634,7 +2678,7 @@ Abstract: Ultrahigh-dose rate FLASH radiotherapy (FLASH-RT) is a potentially par
 
 ---
 
-## 240. Radiation-induced immune response in novel radiotherapy approaches FLASH and spatially fractionated radiotherapies.
+## 244. Radiation-induced immune response in novel radiotherapy approaches FLASH and spatially fractionated radiotherapies.
 Authors: Bertho A, Iturri L, Prezado Y
 Journal: International review of cell and molecular biology (2023)
 Identifiers: PMID 36997269; DOI 10.1016/bs.ircmb.2022.11.005
@@ -2645,7 +2689,7 @@ Abstract: The last several years have revealed increasing evidence of the immuno
 
 ---
 
-## 241. Is singlet oxygen involved in FLASH-RT?
+## 245. Is singlet oxygen involved in FLASH-RT?
 Authors: Alanazi A, Jay-Gerin JP, Blázquez-Castro A
 Journal: Journal of applied clinical medical physics (2023)
 Identifiers: PMID 36964949; DOI 10.1002/acm2.13974; PMC PMC10338775 (open access)
@@ -2656,7 +2700,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 242. Fractionated FLASH radiation in xenografted lung tumors induced FLASH effect at a split dose of 2 Gy.
+## 246. Fractionated FLASH radiation in xenografted lung tumors induced FLASH effect at a split dose of 2 Gy.
 Authors: Dai Y, Liang R, Wang J, Zhang J, Wu D, Zhao R, Liu Z, Chen F
 Journal: International journal of radiation biology (2023)
 Identifiers: PMID 36952604; DOI 10.1080/09553002.2023.2194403
@@ -2667,7 +2711,7 @@ Abstract: PURPOSE: To explore the minimum split dose of FLASH radiotherapy (FLAS
 
 ---
 
-## 243. Flash radiotherapy-gateway to promised land or another mirage.
+## 247. Flash radiotherapy-gateway to promised land or another mirage.
 Authors: Mali SB, Dahivelkar S
 Journal: Oral oncology (2023)
 Identifiers: PMID 36821983; DOI 10.1016/j.oraloncology.2023.106342
@@ -2678,7 +2722,7 @@ Abstract: Radiation therapy damages cancer cells with ionizing radiation, leadin
 
 ---
 
-## 244. Induction of DNA strand breaks and oxidative base damages in plasmid DNA by ultra-high dose rate proton irradiation.
+## 248. Induction of DNA strand breaks and oxidative base damages in plasmid DNA by ultra-high dose rate proton irradiation.
 Authors: Konishi T, Kusumoto T, Hiroyama Y, Kobayashi A, Mamiya T, Kodaira S
 Journal: International journal of radiation biology (2023)
 Identifiers: PMID 36731459; DOI 10.1080/09553002.2023.2176562
@@ -2689,7 +2733,7 @@ Abstract: PURPOSE: Radiation cancer therapy with ultra-high dose rate (UHDR) exp
 
 ---
 
-## 245. Proton FLASH effects on mouse skin at different oxygen tensions.
+## 249. Proton FLASH effects on mouse skin at different oxygen tensions.
 Authors: Zhang Q, Gerweck LE, Cascio E, Yang Q, Huang P, Niemierko A, Bertolet A, Nesteruk KP et al.
 Journal: Physics in medicine and biology (2023)
 Identifiers: PMID 36731139; DOI 10.1088/1361-6560/acb888; PMC PMC11164666 (open access)
@@ -2700,7 +2744,7 @@ Abstract: Objective. Irradiation at FLASH dose rates (>40 Gy s-1) has received g
 
 ---
 
-## 246. Cellular irradiations with laser-driven carbon ions at ultra-high dose rates.
+## 250. Cellular irradiations with laser-driven carbon ions at ultra-high dose rates.
 Authors: Chaudhary P, Milluzzo G, McIlvenny A, Ahmed H, McMurray A, Maiorino C, Polin K, Romagnani L et al.
 Journal: Physics in medicine and biology (2023)
 Identifiers: PMID 36625355; DOI 10.1088/1361-6560/aca387
@@ -2711,7 +2755,7 @@ Abstract: Objective.Carbon is an ion species of significant radiobiological inte
 
 ---
 
-## 247. Ultrahigh-Dose-Rate Proton Irradiation Elicits Reduced Toxicity in Zebrafish Embryos.
+## 251. Ultrahigh-Dose-Rate Proton Irradiation Elicits Reduced Toxicity in Zebrafish Embryos.
 Authors: Saade G, Bogaerts E, Chiavassa S, Blain G, Delpon G, Evin M, Ghannam Y, Haddad F et al.
 Journal: Advances in radiation oncology (2023)
 Identifiers: PMID 36578276; DOI 10.1016/j.adro.2022.101124; PMC PMC9791798 (open access)
@@ -2722,7 +2766,7 @@ Abstract: PURPOSE: Recently, ultrahigh-dose-rate radiation therapy (UHDR-RT) has
 
 ---
 
-## 248. Proton FLASH Radiation Therapy and Immune Infiltration: Evaluation in an Orthotopic Glioma Rat Model.
+## 252. Proton FLASH Radiation Therapy and Immune Infiltration: Evaluation in an Orthotopic Glioma Rat Model.
 Authors: Iturri L, Bertho A, Lamirault C, Juchaux M, Gilbert C, Espenon J, Sebrie C, Jourdain L et al.
 Journal: International journal of radiation oncology, biology, physics (2023)
 Identifiers: PMID 36563907; DOI 10.1016/j.ijrobp.2022.12.018
@@ -2733,7 +2777,7 @@ Abstract: PURPOSE: FLASH radiation therapy (FLASH-RT) is a promising radiation t
 
 ---
 
-## 249. Comparison of intratumor and local immune response between MV X-ray FLASH and conventional radiotherapies.
+## 253. Comparison of intratumor and local immune response between MV X-ray FLASH and conventional radiotherapies.
 Authors: Zhu H, Xie D, Wang Y, Huang R, Chen X, Yang Y, Wang B, Peng Y et al.
 Journal: Clinical and translational radiation oncology (2023)
 Identifiers: PMID 36425537; DOI 10.1016/j.ctro.2022.11.005; PMC PMC9679438 (open access)
@@ -2744,7 +2788,7 @@ Abstract: BACKGROUND/PURPOSE: Investigating the antitumor effect and intratumor 
 
 ---
 
-## 250. Elucidating the neurological mechanism of the FLASH effect in juvenile mice exposed to hypofractionated radiotherapy.
+## 254. Elucidating the neurological mechanism of the FLASH effect in juvenile mice exposed to hypofractionated radiotherapy.
 Authors: Allen BD, Alaghband Y, Kramár EA, Ru N, Petit B, Grilj V, Petronek MS, Pulliam CF et al.
 Journal: Neuro-oncology (2023)
 Identifiers: PMID 36334265; DOI 10.1093/neuonc/noac248; PMC PMC10158064 (open access)
@@ -2755,40 +2799,18 @@ Abstract: BACKGROUND: Ultrahigh dose-rate radiotherapy (FLASH-RT) affords improv
 
 ---
 
-## 251. Corrigendum: Practice-oriented solutions integrating intraoperative electron irradiation and personalized proton therapy for recurrent or unresectable cancers: Proof of concept and potential for dual FLASH effect.
-Authors: Calvo FA, Ayestaran A, Serrano J, Cambeiro M, Palma J, Meiriño R, Morcillo MA, Lapuente F et al.
-Journal: Frontiers in oncology (2022)
-Identifiers: PMID 36741712; DOI 10.3389/fonc.2022.1116433; PMC PMC9890241 (open access)
-URL: https://pubmed.ncbi.nlm.nih.gov/36741712/
-Category: Radiobiology | Tags: Radiobiology
+## 255. Validation of a High-Throughput Dicentric Chromosome Assay Using Complex Radiation Exposures.
+Authors: Royba E, Repin M, Balajee AS, Shuryak I, Pampou S, Karan C, Wang YF, Lemus OD et al.
+Journal: Radiation research (2023)
+Identifiers: PMID 35994701; DOI 10.1667/RADE-22-00007.1; PMC PMC9947868 (open access)
+URL: https://pubmed.ncbi.nlm.nih.gov/35994701/
+Category: Radiobiology | Tags: Physics & Dosimetry
 
-Abstract: [This corrects the article DOI: 10.3389/fonc.2022.1037262.].
-
----
-
-## 252. Ferroptosis, a key to unravel the enigma of the FLASH effect?
-Authors: Vilaplana-Lopera N, Abu-Halawa A, Walker E, Kim J, Moon EJ
-Journal: The British journal of radiology (2022)
-Identifiers: PMID 36314903; DOI 10.1259/bjr.20220825; PMC PMC9733624 (open access)
-URL: https://pubmed.ncbi.nlm.nih.gov/36314903/
-Category: Radiobiology | Tags: Radiobiology, Modeling & Mechanisms
-
-Abstract: Ferroptosis is a non-apoptotic form of cell death dependent on iron and lipid peroxides. It has been recently described to have a role on cell death after radiation (RT) through a DNA damage independent mechanism. While the modification of ferroptosis pathways is suggested to enhance radiosensitisation, normal tissue toxicity may limit the combined treatment of RT and ferroptosis inducers. FLASH RT is given at ultra-high dose rates to reduce normal tissue toxicities, which contributes to the RT effect on the tumour. Although several hypotheses including oxygen depletion, reduced ROS, and immune responses are suggested to explain the FLASH effect, the underlying mechanisms of normal tissue sparing effects are still not well understood. Previous studies highlighting the inverse effect of RT dose rates and lipid peroxidation, along with the hypothesis by Spitz et al, suggest that oxygen depletion from the chain reaction of lipid peroxidation and differences in labile pool between normal and tumour tissues may be related to the normal tissue sparing effect of FLASH. Therefore, the role of ferroptosis in ultra-high dose rate FLASH RT needs to be investigated further as it might be the key to increase the therapeutic window of FLASH RT.
+Abstract: Validation of biodosimetry assays is routinely performed using primarily orthovoltage irradiators at a conventional dose rate of approximately 1 Gy/min. However, incidental/ accidental exposures caused by nuclear weapons can be more complex. The aim of this work was to simulate the DNA damage effects mimicking those caused by the detonation of a several kilotons improvised nuclear device (IND). For this, we modeled complex exposures to: 1. a mixed (photons + IND-neutrons) field and 2. different dose rates that may come from the blast, nuclear fallout, or ground deposition of radionuclides (ground shine). Additionally, we assessed whether myeloid cytokines affect the precision of radiation dose estimation by modulating the frequency of dicentric chromosomes. To mimic different exposure scenarios, several irradiation systems were used. In a mixed field study, human blood samples were exposed to a photon field enriched with neutrons (ranging from 10% to 37%) from a source that mimics Hiroshima's A-bomb's energy spectrum (0.2-9 MeV). Using statistical analysis, we assessed whether photons and neutrons act in an additive or synergistic way to form dicentrics. For the dose rates study, human blood was exposed to photons or electrons at dose rates ranging from low (where the dose was spread over 32 h) to extremely high (where the dose was delivered in a fraction of a microsecond). Potential effects of cytokine treatment on biodosimetry dose predictions were analyzed in irradiated blood subjected to Neupogen or Neulasta for 24 or 48 h at the concentration recommended to forestall manifestation of an acute radiation syndrome in bomb survivors. All measurements were performed using a robotic station, the Rapid Automated Biodosimetry Tool II, programmed to culture lymphocytes and score dicentrics in multiwell plates (the RABiT-II DCA). In agreement with classical concepts of radiation biology, the RABiT-II DCA calibration curves suggested that the frequency of dicentrics depends on the type of radiation and is modulated by changes in the dose rate. The resulting dose-response curves suggested an intermediate dicentric yields and additive effects of photons and IND-neutrons in the mixed field. At ultra-high dose rate (600 Gy/s), affected lymphocytes exhibited significantly fewer dicentrics (P < 0.004, t test). In contrast, we did not find the dose-response modification effects of radiomitigators on the yields of dicentrics (Bonferroni corrected P > 0.006, ANOVA test). This result suggests no bias in the dose predictions should be expected after emergency cytokine treatment initiated up to 48 h prior to blood collection for dicentric analysis.
 
 ---
 
-## 253. Longitudinally Heterogeneous Tumor Dose Optimizes Proton Broadbeam, Interlaced Minibeam, and FLASH Therapy.
-Authors: Sammer M, Rousseti A, Girst S, Reindl J, Dollinger G
-Journal: Cancers (2022)
-Identifiers: PMID 36291946; DOI 10.3390/cancers14205162; PMC PMC9601234 (open access)
-URL: https://pubmed.ncbi.nlm.nih.gov/36291946/
-Category: Radiobiology | Tags: Radiobiology
-
-Abstract: The prerequisite of any radiation therapy modality (X-ray, electron, proton, and heavy ion) is meant to meet at least a minimum prescribed dose at any location in the tumor for the best tumor control. In addition, there is also an upper dose limit within the tumor according to the International Commission on Radiation Units (ICRU) recommendations in order to spare healthy tissue as well as possible. However, healthy tissue may profit from the lower side effects when waving this upper dose limit and allowing a larger heterogeneous dose deposition in the tumor, but maintaining the prescribed minimum dose level, particularly in proton minibeam therapy. Methods: Three different longitudinally heterogeneous proton irradiation modes and a standard spread-out Bragg peak (SOBP) irradiation mode are simulated for their depth-dose curves under the constraint of maintaining a minimum prescribed dose anywhere in the tumor region. Symmetric dose distributions of two opposing directions are overlaid in a 25 cm-thick water phantom containing a 5 cm-thick tumor region. Interlaced planar minibeam dose distributions are compared to those of a broadbeam using the same longitudinal dose profiles. Results and Conclusion: All longitudinally heterogeneous proton irradiation modes show a dose reduction in the healthy tissue compared to the common SOBP mode in the case of broad proton beams. The proton minibeam cases show eventually a much larger mean cell survival and thus a further reduced equivalent uniform dose (EUD) in the healthy tissue than any broadbeam case. In fact, the irradiation mode using only one proton energy from each side shows better sparing capabilities in the healthy tissue than the common spread-out Bragg peak irradiation mode with the option of a better dose fall-off at the tumor edges and an easier technical realization, particularly in view of proton minibeam irradiation at ultra-high dose rates larger than ~10 Gy/s (so-called FLASH irradiation modes).
-
----
-
-## 254. FLASH X-ray spares intestinal crypts from pyroptosis initiated by cGAS-STING activation upon radioimmunotherapy.
+## 256. FLASH X-ray spares intestinal crypts from pyroptosis initiated by cGAS-STING activation upon radioimmunotherapy.
 Authors: Shi X, Yang Y, Zhang W, Wang J, Xiao D, Ren H, Wang T, Gao F et al.
 Journal: Proceedings of the National Academy of Sciences of the United States of America (2022)
 Identifiers: PMID 36256824; DOI 10.1073/pnas.2208506119; PMC PMC9618056 (open access)
@@ -2799,7 +2821,7 @@ Abstract: DNA-damaging treatments such as radiotherapy (RT) have become promisin
 
 ---
 
-## 255. Cognitive and behavioral effects of whole brain conventional or high dose rate (FLASH) proton irradiation in a neonatal Sprague Dawley rat model.
+## 257. Cognitive and behavioral effects of whole brain conventional or high dose rate (FLASH) proton irradiation in a neonatal Sprague Dawley rat model.
 Authors: Williams MT, Sugimoto C, Regan SL, Pitzer EM, Fritz AL, Sertorio M, Mascia AE, Vatner RE et al.
 Journal: PloS one (2022)
 Identifiers: PMID 36112695; DOI 10.1371/journal.pone.0274007; PMC PMC9481014 (open access)
@@ -2810,18 +2832,18 @@ Abstract: Recent studies suggest that ultra-high dose rates of proton radiation 
 
 ---
 
-## 256. Development of Ultra-High Dose-Rate (FLASH) Particle Therapy.
-Authors: Kim MM, Darafsheh A, Schuemann J, Dokic I, Lundh O, Zhao T, Ramos-Méndez J, Dong L et al.
-Journal: IEEE transactions on radiation and plasma medical sciences (2022)
-Identifiers: PMID 36092270; DOI 10.1109/trpms.2021.3091406; PMC PMC9457346 (open access)
-URL: https://pubmed.ncbi.nlm.nih.gov/36092270/
-Category: Radiobiology | Tags: Radiobiology, Physics & Dosimetry, Treatment Planning & Optimization, Modeling & Mechanisms
+## 258. Comparable Long-Term Tumor Control for Hypofractionated FLASH Versus Conventional Radiation Therapy in an Immunocompetent Rat Glioma Model.
+Authors: Konradsson E, Liljedahl E, Gustafsson E, Adrian G, Beyer S, Ilaahi SE, Petersson K, Ceberg C et al.
+Journal: Advances in radiation oncology (2022)
+Identifiers: PMID 36092986; DOI 10.1016/j.adro.2022.101011; PMC PMC9449779 (open access)
+URL: https://pubmed.ncbi.nlm.nih.gov/36092986/
+Category: Radiobiology | Tags: Clinical & Translational
 
-Abstract: Research efforts in FLASH radiotherapy have increased at an accelerated pace recently. FLASH radiotherapy involves ultra-high dose rates and has shown to reduce toxicity to normal tissue while maintaining tumor response in pre-clinical studies when compared to conventional dose rate radiotherapy. The goal of this review is to summarize the studies performed to-date with proton, electron, and heavy ion FLASH radiotherapy, with particular emphasis on the physical aspects of each study and the advantages and disadvantages of each modality. Beam delivery parameters, experimental set-up, and the dosimetry tools used are described for each FLASH modality. In addition, modeling efforts and treatment planning for FLASH radiotherapy is discussed along with potential drawbacks when translated into the clinical setting. The final section concludes with further questions that have yet to be answered before safe clinical implementation of FLASH radiotherapy.
+Abstract: PURPOSE: To ensure a clinical translation of FLASH radiation therapy (FLASH-RT) for a specific tumor type, studies on tumor control and toxicity within the same biological system are needed. In this study, our objective was to evaluate tumor control and toxicity for hypofractionated FLASH-RT and conventional radiation therapy (CONV-RT) in an immunocompetent rat glioma model. METHODS AND MATERIALS: Fisher 344 rats (N = 68) were inoculated subcutaneously with NS1 glioma cells and randomized into groups (n = 9-10 per group). CONV-RT (∼8 Gy/min) or FLASH-RT (70-90 Gy/s) was administered in 3 fractions of either 8 Gy, 12.5 Gy, or 15 Gy using a 10-MeV electron beam. The maximum tumor diameter was measured weekly, and overall survival was determined until day 100. Long-term tumor control was defined as no evident tumor on day 100. Animals were evaluated for acute dermal side effects at 2 to 5 weeks after completed RT and for late dermal side effects at 3 months after initiation of treatment. RESULTS: Survival was significantly increased in all irradiated groups compared with control animals (P < .001). In general, irradiated tumors started to shrink at 1 week post-completed RT. In 40% (23 of 58) of the irradiated animals, long-term tumor control was achieved. Radiation-induced skin toxic effects were mild and consisted of hair loss, erythema, and dry desquamation. No severe toxic effect was observed. There was no significant difference between FLASH-RT and CONV-RT in overall survival, acute side effects, or late side effects for any of the dose levels. CONCLUSIONS: This study shows that hypofractionated FLASH-RT results in long-term tumor control rates similar to those of CONV-RT for the treatment of large subcutaneous glioblastomas in immunocompetent rats. Neither treatment technique induced severe skin toxic effects. Consequently, no significant difference in toxicity could be resolved, suggesting that higher doses may be required to detect a FLASH sparing of skin.
 
 ---
 
-## 257. Commentary on the article: Sørensen BS et al., Pencil beam scanning proton FLASH maintains tumor control while normal tissue damage is reduced in a mouse model.
+## 259. Commentary on the article: Sørensen BS et al., Pencil beam scanning proton FLASH maintains tumor control while normal tissue damage is reduced in a mouse model.
 Authors: Dubois LJ
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2022)
 Identifiers: PMID 35988775; DOI 10.1016/j.radonc.2022.08.012
@@ -2832,18 +2854,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 258. Trade-off in healthy tissue sparing of FLASH and fractionation in stereotactic proton therapy of lung lesions with transmission beams.
-Authors: Habraken S, Breedveld S, Groen J, Nuyttens J, Hoogeman M
-Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2022)
-Identifiers: PMID 35988773; DOI 10.1016/j.radonc.2022.08.015
-URL: https://pubmed.ncbi.nlm.nih.gov/35988773/
-Category: Radiobiology | Tags: Radiobiology, Treatment Planning & Optimization
-
-Abstract: PURPOSE AND OBJECTIVE: Besides a dose-rate threshold of 40-100 Gy/s, the FLASH effect may require a dose > 3.5-7 Gy. Even in hypofractioned treatments, with all beams delivered in each fraction (ABEF), most healthy tissue is irradiated to a lower fraction dose. This can be circumvented by single-beam-per-fraction (SBPF) delivery, with a loss of healthy tissue sparing by fractionation. We investigated the trade-off between FLASH and loss of fractionation in SBPF stereotactic proton therapy of lung cancer and determined break-even FLASH-enhancement ratios (FERs). MATERIALS AND METHODS: Treatment plans for 12 patients were generated. GTV delineations were available and a 5 mm GTV-PTV margin was applied. Equiangular arrangements of 3, 5, 7, and 9 244 MeV proton transmission beams were used. To facilitate SBPF, the number of fractions was equal to the number of beams. Iso-effective fractionation schedules with a single field uniform dose prescription were used: D95%,PTV = 100%Dpres per beam. All plans were evaluated in terms of dose to lung and conformity of dose to target of FLASH-enhanced biologically equivalent dose (EQD2). RESULTS: Compared to ABEF, SBPF resulted in a median increase of EQD2mean to healthy lung of 56%, 58%, 55% and 54% in plans with 3, 5, 7 and 9 fractions respectively and of 236%, 78%, 50% and 41% in V100% EQD2, quantifying conformity. This can be compensated for by FERs of at least 1.28, 1.32, 1.30 and 1.23 respectively for EQD2mean and 1.29, 1.18, 1.28 and 1.15 for V100%,EQD2. CONCLUSION: A FLASH effect outweighing the loss of fractionation in SBPF may be achieved in stereotactic lung treatments. The trade-off with fractionation depends on the conditions under which the FLASH effect occurs. Better understanding of the underlying biology and the impact of delivery conditions is needed.
-
----
-
-## 259. Electron ultra-high dose rate FLASH irradiation study using a clinical linac: Linac modification, dosimetry, and radiobiological outcome.
+## 260. Electron ultra-high dose rate FLASH irradiation study using a clinical linac: Linac modification, dosimetry, and radiobiological outcome.
 Authors: Xie DH, Li YC, Ma S, Yang X, Lan RM, Chen AQ, Zhu HY, Mei Y et al.
 Journal: Medical physics (2022)
 Identifiers: PMID 35959736; DOI 10.1002/mp.15920
@@ -2854,7 +2865,7 @@ Abstract: PURPOSE: Ultra-high dose rate FLASH irradiation (FLASH-IR) has been sh
 
 ---
 
-## 260. The minimal FLASH sparing effect needed to compensate the increase of radiobiological damage due to hypofractionation for late-reacting tissues.
+## 261. The minimal FLASH sparing effect needed to compensate the increase of radiobiological damage due to hypofractionation for late-reacting tissues.
 Authors: Böhlen TT, Germond JF, Bourhis J, Bailat C, Bochud F, Moeckli R
 Journal: Medical physics (2022)
 Identifiers: PMID 35933554; DOI 10.1002/mp.15911; PMC PMC10087769 (open access)
@@ -2865,7 +2876,18 @@ Abstract: PURPOSE: Normal tissue (NT) sparing by ultra-high dose rate (UHDR) irr
 
 ---
 
-## 261. Long-term anti-tumor effects following both conventional radiotherapy and FLASH in fully immunocompetent animals with glioblastoma.
+## 262. Comparing radiolytic production of H2O2 and development of Zebrafish embryos after ultra high dose rate exposure with electron and transmission proton beams.
+Authors: Kacem H, Psoroulas S, Boivin G, Folkerts M, Grilj V, Lomax T, Martinotti A, Meer D et al.
+Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2022)
+Identifiers: PMID 35868604; DOI 10.1016/j.radonc.2022.07.011
+URL: https://pubmed.ncbi.nlm.nih.gov/35868604/
+Category: Radiobiology | Tags: Modeling & Mechanisms, Radiobiology
+
+Abstract: The physico-chemical and biological response to conventional and UHDR electron and proton beams was investigated, along with conventional photons. The temporal structure and nature of the beam affected both, with electron beam at ≥1400 Gy/s and proton beam at 0.1 and 1260 Gy/s found to be isoefficient at sparing zebrafish embryos.
+
+---
+
+## 263. Long-term anti-tumor effects following both conventional radiotherapy and FLASH in fully immunocompetent animals with glioblastoma.
 Authors: Liljedahl E, Konradsson E, Gustafsson E, Jonsson KF, Olofsson JK, Ceberg C, Redebrandt HN
 Journal: Scientific reports (2022)
 Identifiers: PMID 35853933; DOI 10.1038/s41598-022-16612-6; PMC PMC9296533 (open access)
@@ -2876,7 +2898,7 @@ Abstract: Radiotherapy can induce an immunological response. One limiting factor
 
 ---
 
-## 262. Normal Tissue Sparing by FLASH as a Function of Single-Fraction Dose: A Quantitative Analysis.
+## 264. Normal Tissue Sparing by FLASH as a Function of Single-Fraction Dose: A Quantitative Analysis.
 Authors: Böhlen TT, Germond JF, Bourhis J, Vozenin MC, Ozsahin EM, Bochud F, Bailat C, Moeckli R
 Journal: International journal of radiation oncology, biology, physics (2022)
 Identifiers: PMID 35810988; DOI 10.1016/j.ijrobp.2022.05.038
@@ -2887,7 +2909,7 @@ Abstract: PURPOSE: The FLASH effect designates normal tissue sparing by ultra-hi
 
 ---
 
-## 263. Beam pulse structure and dose rate as determinants for the flash effect observed in zebrafish embryo.
+## 265. Beam pulse structure and dose rate as determinants for the flash effect observed in zebrafish embryo.
 Authors: Karsch L, Pawelke J, Brand M, Hans S, Hideghéty K, Jansen J, Lessmann E, Löck S et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2022)
 Identifiers: PMID 35661675; DOI 10.1016/j.radonc.2022.05.025
@@ -2898,7 +2920,7 @@ Abstract: BACKGROUND AND PURPOSE: Continuing recent experiments at the research 
 
 ---
 
-## 264. Oxygen Monitoring in Model Solutions and In Vivo in Mice During Proton Irradiation at Conventional and FLASH Dose Rates.
+## 266. Oxygen Monitoring in Model Solutions and In Vivo in Mice During Proton Irradiation at Conventional and FLASH Dose Rates.
 Authors: Van Slyke AL, El Khatib M, Velalopoulou A, Diffenderfer E, Shoniyozov K, Kim MM, Karagounis IV, Busch TM et al.
 Journal: Radiation research (2022)
 Identifiers: PMID 35640166; DOI 10.1667/RADE-21-00232.1; PMC PMC10176203 (open access)
@@ -2909,7 +2931,7 @@ Abstract: FLASH is a high-dose-rate form of radiation therapy that has the repor
 
 ---
 
-## 265. Pencil beam scanning proton FLASH maintains tumor control while normal tissue damage is reduced in a mouse model.
+## 267. Pencil beam scanning proton FLASH maintains tumor control while normal tissue damage is reduced in a mouse model.
 Authors: Sørensen BS, Sitarz MK, Ankjærgaard C, Johansen JG, Andersen CE, Kanouta E, Grau C, Poulsen P
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2022)
 Identifiers: PMID 35595175; DOI 10.1016/j.radonc.2022.05.014
@@ -2917,28 +2939,6 @@ URL: https://pubmed.ncbi.nlm.nih.gov/35595175/
 Category: Radiobiology | Tags: Radiobiology, Beam Delivery & Technology
 
 Abstract: PURPOSE: Preclinical studies indicate a normal tissue sparing effect when ultra-high dose rate (FLASH) radiation is used, while tumor response is maintained. This differential response has promising perspectives for improved clinical outcome. This study investigates tumor control and normal tissue toxicity of pencil beam scanning (PBS) proton FLASH in a mouse model. METHODS AND MATERIALS: Tumor bearing hind limbs of non-anaesthetized CDF1 mice were irradiated in a single fraction with a PBS proton beam using either conventional (CONV) dose rate (0.33-0.63 Gy/s field dose rate, 244 MeV) or FLASH (71-89 Gy/s field dose rate, 250 MeV). 162 mice with a C3H mouse mammary carcinoma subcutaneously implanted in the foot were irradiated with physical doses of 40-60 Gy (8-14 mice per dose point). The endpoints were tumor control (TC) assessed as no recurrent tumor at 90 days after treatment, the level of acute moist desquamation (MD) to the skin of the foot within 25 days post irradiation, and radiation induced fibrosis (RIF) within 24 weeks post irradiation. RESULTS: TCD50 (dose for 50% tumor control) was similar for CONV and FLASH with values (and 95% confidence intervals) of 49.1 (47.0-51.4) Gy for CONV and 51.3 (48.6-54.2) Gy for FLASH. RIF analysis was restricted to mice with tumor control. Both endpoints showed distinct normal tissue sparing effect of proton FLASH with MDD50 (dose for 50% of mice displaying moist desquamation) of <40.1 Gy for CONV and 52.3 (50.0-54.6) Gy for FLASH, (dose modifying factor at least 1.3) and FD50 (dose for 50% of mice displaying fibrosis) of 48.6 (43.2-50.8) Gy for CONV and 55.6 (52.5-60.1) Gy for FLASH (dose modifying factor of 1.14). CONCLUSIONS: FLASH had the same tumor control as CONV, but reduced normal tissue damage assessed as acute skin damage and radiation induced fibrosis.
-
----
-
-## 266. Using oxygen dose histograms to quantify voxelised ultra-high dose rate (FLASH) effects in multiple radiation modalities.
-Authors: Van den Heuvel F, Vella A, Fiorini F, Brooke M, Hill M, Ryan A, Maughan T, Giaccia A
-Journal: Physics in medicine and biology (2022)
-Identifiers: PMID 35594854; DOI 10.1088/1361-6560/ac71ef; PMC PMC9174700 (open access)
-URL: https://pubmed.ncbi.nlm.nih.gov/35594854/
-Category: Radiobiology | Tags: Radiobiology, Modeling & Mechanisms, Treatment Planning & Optimization
-
-Abstract: Purpose.To introduce a methodology to predict tissue sparing effects in pulsed ultra-high dose rate radiation exposures which could be included in a dose-effect prediction system or treatment planning system and to illustrate it by using three published experiments.Methods and materials.The proposed system formalises the variability of oxygen levels as an oxygen dose histogram (ODH), which provides an instantaneous oxygen level at a delivered dose. The histogram concept alleviates the need for a mechanistic approach. At each given oxygen level the oxygen fixation concept is used to calculate the change in DNA-damage induction compared to the fully hypoxic case. Using the ODH concept it is possible to estimate the effect even in the case of multiple pulses, partial oxygen depletion, and spatial oxygen depletion. The system is illustrated by applying it to the seminal results by Town (Nat. 1967) on cell cultures and the pre-clinical experiment on cognitive effects by Montay-Gruelet al(2017Radiother. Oncol.124365-9).Results.The proposed system predicts that a possible FLASH-effect depends on the initial oxygenation level in tissue, the total dose delivered, pulse length and pulse repetition rate. The magnitude of the FLASH-effect is the result of a redundant system, in that it will have the same specific value for a different combination of these dependencies. The cell culture data are well represented, while a correlation between the pre-clinical experiments and the calculated values is highly significant (p < 0.01).Conclusions. A system based only on oxygen related effects is able to quantify most of the effects currently observed in FLASH-radiation.
-
----
-
-## 267. Modeling the impact of spatial oxygen heterogeneity on radiolytic oxygen depletion during FLASH radiotherapy.
-Authors: Taylor E, Hill RP, Létourneau D
-Journal: Physics in medicine and biology (2022)
-Identifiers: PMID 35576920; DOI 10.1088/1361-6560/ac702c
-URL: https://pubmed.ncbi.nlm.nih.gov/35576920/
-Category: Radiobiology | Tags: Radiobiology, Modeling & Mechanisms
-
-Abstract: Purpose.It has been postulated that the delivery of radiotherapy at ultra-high dose rates ('FLASH') reduces normal tissue toxicities by depleting them of oxygen. The fraction of normal tissue and cancer cells surviving radiotherapy depends on dose and oxygen levels in an exponential manner and even a very small fraction of tissue at low oxygen levels can determine radiotherapy response. To quantify the differential impact of FLASH radiotherapy on normal and tumour tissues, the spatial heterogeneity of oxygenation in tissue should thus be accounted for.Methods.The effect of FLASH on radiation-induced normal and tumour tissue cell killing was studied by simulating oxygen diffusion, metabolism, and radiolytic oxygen depletion (ROD) over domains with simulated capillary architectures. To study the impact of heterogeneity, two architectural models were used: (1) randomly distributed capillaries and (2) capillaries forming a regular square lattice array. The resulting oxygen partial pressure distribution histograms were used to simulate normal and tumour tissue cell survival using the linear quadratic model of cell survival, modified to incorporate oxygen-enhancement ratio effects. The ratio ('dose modifying factors') of conventional low-dose-rate dose and FLASH dose at iso-cell survival was computed and compared with empirical iso-toxicity dose ratios.Results.Tumour cell survival was found to be increased by FLASH as compared to conventional radiotherapy, with a 0-1 order of magnitude increase for expected levels of tumour hypoxia, depending on the relative magnitudes of ROD and tissue oxygen metabolism. Interestingly, for the random capillary model, the impact of FLASH on well-oxygenated (normal) tissues was found to be much greater, with an estimated increase in cell survival by up to 10 orders of magnitude, even though reductions in mean tissue partial pressure were modest, less than ∼7 mmHg for the parameter values studied. The dose modifying factor for normal tissues was found to lie in the range 1.2-1.7 for a representative value of normal tissue oxygen metabolic rate, consistent with preclinical iso-toxicity results.Conclusions.The presence of very small nearly hypoxic regions in otherwise well-perfused normal tissues with high mean oxygen levels resulted in a greater proportional sparing of normal tissue than tumour cells during FLASH irradiation, possibly explaining empirical normal tissue sparing and iso-tumour control results.
 
 ---
 
@@ -2997,40 +2997,7 @@ Abstract: BACKGROUND: There is currently significant interest in assessing the r
 
 ---
 
-## 273. Dose- and Volume-Limiting Late Toxicity of FLASH Radiotherapy in Cats with Squamous Cell Carcinoma of the Nasal Planum and in Mini Pigs.
-Authors: Rohrer Bley C, Wolf F, Gonçalves Jorge P, Grilj V, Petridis I, Petit B, Böhlen TT, Moeckli R et al.
-Journal: Clinical cancer research : an official journal of the American Association for Cancer Research (2022)
-Identifiers: PMID 35421221; DOI 10.1158/1078-0432.CCR-22-0262; PMC PMC9433962 (open access)
-URL: https://pubmed.ncbi.nlm.nih.gov/35421221/
-Category: Radiobiology | Tags: Radiobiology, Clinical & Translational
-
-Abstract: PURPOSE: The FLASH effect is characterized by normal tissue sparing without compromising tumor control. Although demonstrated in various preclinical models, safe translation of FLASH-radiotherapy stands to benefit from larger vertebrate animal models. Based on prior results, we designed a randomized phase III trial to investigate the FLASH effect in cat patients with spontaneous tumors. In parallel, the sparing capacity of FLASH-radiotherapy was studied on mini pigs by using large field irradiation. EXPERIMENTAL DESIGN: Cats with T1-T2, N0 carcinomas of the nasal planum were randomly assigned to two arms of electron irradiation: arm 1 was the standard of care (SoC) and used 10 × 4.8 Gy (90% isodose); arm 2 used 1 × 30 Gy (90% isodose) FLASH. Mini pigs were irradiated using applicators of increasing size and a single surface dose of 31 Gy FLASH. RESULTS: In cats, acute side effects were mild and similar in both arms. The trial was prematurely interrupted due to maxillary bone necrosis, which occurred 9 to 15 months after radiotherapy in 3 of 7 cats treated with FLASH-radiotherapy (43%), as compared with 0 of 9 cats treated with SoC. All cats were tumor-free at 1 year in both arms, with one cat progressing later in each arm. In pigs, no acute toxicity was recorded, but severe late skin necrosis occurred in a volume-dependent manner (7-9 months), which later resolved. CONCLUSIONS: The reported outcomes point to the caveats of translating single-high-dose FLASH-radiotherapy and emphasizes the need for caution and further investigations. See related commentary by Maity and Koumenis, p. 3636.
-
----
-
-## 274. Image guidance for FLASH radiotherapy.
-Authors: El Naqa I, Pogue BW, Zhang R, Oraiqat I, Parodi K
-Journal: Medical physics (2022)
-Identifiers: PMID 35396707; DOI 10.1002/mp.15662; PMC PMC9844128 (open access)
-URL: https://pubmed.ncbi.nlm.nih.gov/35396707/
-Category: Radiobiology | Tags: Radiobiology, Beam Delivery & Technology, Physics & Dosimetry
-
-Abstract: FLASH radiotherapy (FLASH-RT) is an emerging ultra-high dose (>40 Gy/s) delivery that promises to improve the therapeutic potential by limiting toxicities compared to conventional RT while maintaining similar tumor eradication efficacy. Image guidance is an essential component of modern RT that should be harnessed to meet the special emerging needs of FLASH-RT and its associated high risks in planning and delivering of such ultra-high doses in short period of times. Hence, this contribution will elaborate on the imaging requirements and possible solutions in the entire chain of FLASH-RT treatment, from the planning, through the setup and delivery with online in vivo imaging and dosimetry, up to the assessment of biological mechanisms and treatment response. In patient setup and delivery, higher temporal sampling than in conventional RT should ensure that the short treatment is delivered precisely to the targeted region. Additionally, conventional imaging tools such as cone-beam computed tomography will continue to play an important role in improving patient setup prior to delivery, while techniques based on magnetic resonance imaging or positron emission tomography may be extremely valuable for either linear accelerator (Linac) or particle FLASH therapy, to monitor and track anatomical changes during delivery. In either planning or assessing outcomes, quantitative functional imaging could supplement conventional imaging for more accurate utilization of the biological window of the FLASH effect, selecting for or verifying things such as tissue oxygen and existing or transient hypoxia on the relevant timescales of FLASH-RT delivery. Perhaps most importantly at this time, these tools might help improve the understanding of the biological mechanisms of FLASH-RT response in tumor and normal tissues. The high dose deposition of FLASH provides an opportunity to utilize pulse-to-pulse imaging tools such as Cherenkov or radiation acoustic emission imaging. These could provide individual pulse mapping or assessing the 3D dose delivery superficially or at tissue depth, respectively. In summary, the most promising components of modern RT should be used for safer application of FLASH-RT, and new promising developments could be advanced to cope with its novel demands but also exploit new opportunities in connection with the unique nature of pulsed delivery at unprecedented dose rates, opening a new era of biological image guidance and ultrafast, pulse-based in vivo dosimetry.
-
----
-
-## 275. The Impact of Sub-Millisecond Damage Fixation Kinetics on the In Vitro Sparing Effect at Ultra-High Dose Rate in UNIVERSE.
-Authors: Liew H, Mein S, Tessonnier T, Abdollahi A, Debus J, Dokic I, Mairani A
-Journal: International journal of molecular sciences (2022)
-Identifiers: PMID 35328377; DOI 10.3390/ijms23062954; PMC PMC8954991 (open access)
-URL: https://pubmed.ncbi.nlm.nih.gov/35328377/
-Category: Radiobiology | Tags: Radiobiology, Modeling & Mechanisms, Beam Delivery & Technology, Physics & Dosimetry
-
-Abstract: The impact of the exact temporal pulse structure on the potential cell and tissue sparing of ultra-high dose-rate irradiation applied in FLASH studies has gained increasing attention. A previous version of our biophysical mechanistic model (UNIVERSE: UNIfied and VERSatile bio response Engine), based on the oxygen depletion hypothesis, has been extended in this work by considering oxygen-dependent damage fixation dynamics on the sub-milliseconds scale and introducing an explicit implementation of the temporal pulse structure. The model successfully reproduces in vitro experimental data on the fast kinetics of the oxygen effect in irradiated mammalian cells. The implemented changes result in a reduction in the assumed amount of oxygen depletion. Furthermore, its increase towards conventional dose-rates is parameterized based on experimental data from the literature. A recalculation of previous benchmarks shows that the model retains its predictive power, while the assumed amount of depleted oxygen approaches measured values. The updated UNIVERSE could be used to investigate the impact of different combinations of pulse structure parameters (e.g., dose per pulse, pulse frequency, number of pulses, etc.), thereby aiding the optimization of potential clinical application and the development of suitable accelerators.
-
----
-
-## 276. Ultrafast Tracking of Oxygen Dynamics During Proton FLASH.
+## 273. Ultrafast Tracking of Oxygen Dynamics During Proton FLASH.
 Authors: El Khatib M, Van Slyke AL, Velalopoulou A, Kim MM, Shoniyozov K, Allu SR, Diffenderfer EE, Busch TM et al.
 Journal: International journal of radiation oncology, biology, physics (2022)
 Identifiers: PMID 35314293; DOI 10.1016/j.ijrobp.2022.03.016; PMC PMC9250619 (open access)
@@ -3041,7 +3008,7 @@ Abstract: PURPOSE: Radiation therapy delivered at ultrafast dose rates, known as
 
 ---
 
-## 277. Mitochondrial Damage Response and Fate of Normal Cells Exposed to FLASH Irradiation with Protons.
+## 274. Mitochondrial Damage Response and Fate of Normal Cells Exposed to FLASH Irradiation with Protons.
 Authors: Guo Z, Buonanno M, Harken A, Zhou G, Hei TK
 Journal: Radiation research (2022)
 Identifiers: PMID 35290449; DOI 10.1667/RADE-21-00181.1; PMC PMC9241019 (open access)
@@ -3052,18 +3019,7 @@ Abstract: Radiation therapy (RT) plays an important role in cancer treatment. Th
 
 ---
 
-## 278. Treatment planning for Flash radiotherapy: General aspects and applications to proton beams.
-Authors: Schwarz M, Traneus E, Safai S, Kolano A, van de Water S
-Journal: Medical physics (2022)
-Identifiers: PMID 35213040; DOI 10.1002/mp.15579
-URL: https://pubmed.ncbi.nlm.nih.gov/35213040/
-Category: Radiobiology | Tags: Radiobiology, Treatment Planning & Optimization
-
-Abstract: The increased radioresistence of healthy tissues when irradiated at very high dose rates (known as the Flash effect) is a radiobiological mechanism that is currently investigated to increase the therapeutic ratio of radiotherapy treatments. To maximize the benefits of the clinical application of Flash, a patient-specific balance between different properties of the dose distribution should be found, that is, Flash needs to be one of the variables considered in treatment planning. We investigated the Flash potential of three proton therapy planning and beam delivery techniques, each on a different anatomical region. Based on a set of beam delivery parameters, on hypotheses on the dose and dose rate thresholds needed for the Flash effect to occur, and on two definitions of Flash dose rate, we generated exemplary illustrations of the capabilities of current proton therapy equipment to generate Flash dose distributions. All techniques investigated could both produce dose distributions comparable with a conventional proton plan and reach the Flash regime, to an extent that was strongly dependent on the dose per fraction and the Flash dose threshold. The beam current, Flash dose rate threshold, and dose rate definition typically had a more moderate effect on the amount of Flash dose in normal tissue. A systematic estimation of the impact of Flash on different patient anatomies and treatment protocols is possible only if Flash-specific treatment planning features become readily available. Planning evaluation tools such as a voxel-based dose delivery time structure, and the inclusion in the optimization cost function of parameters directly associated with Flash (e.g., beam current, spot delivery sequence, and scanning speed), are needed to generate treatment plans that are taking full advantage of the potential benefits of the Flash effect.
-
----
-
-## 279. Neuroprotective Effects of Ultra-High Dose Rate FLASH Bragg Peak Proton Irradiation.
+## 275. Neuroprotective Effects of Ultra-High Dose Rate FLASH Bragg Peak Proton Irradiation.
 Authors: Dokic I, Meister S, Bojcevski J, Tessonnier T, Walsh D, Knoll M, Mein S, Tang Z et al.
 Journal: International journal of radiation oncology, biology, physics (2022)
 Identifiers: PMID 35196536; DOI 10.1016/j.ijrobp.2022.02.020; PMC PMC11034835 (open access)
@@ -3074,7 +3030,7 @@ Abstract: PURPOSE: To investigate brain tissue response to ultra-high dose rate 
 
 ---
 
-## 280. FLASH irradiation induces lower levels of DNA damage ex vivo, an effect modulated by oxygen tension, dose, and dose rate.
+## 276. FLASH irradiation induces lower levels of DNA damage ex vivo, an effect modulated by oxygen tension, dose, and dose rate.
 Authors: Cooper CR, Jones D, Jones GD, Petersson K
 Journal: The British journal of radiology (2022)
 Identifiers: PMID 35171701; DOI 10.1259/bjr.20211150; PMC PMC10993968 (open access)
@@ -3085,7 +3041,18 @@ Abstract: OBJECTIVE: FLASH irradiation reportedly produces less normal tissue to
 
 ---
 
-## 281. A new platform for ultra-high dose rate radiobiological research using the BELLA PW laser proton beamline.
+## 277. Quantifying the DNA-damaging Effects of FLASH Irradiation With Plasmid DNA.
+Authors: Perstin A, Poirier Y, Sawant A, Tambasco M
+Journal: International journal of radiation oncology, biology, physics (2022)
+Identifiers: PMID 35124135; DOI 10.1016/j.ijrobp.2022.01.049
+URL: https://pubmed.ncbi.nlm.nih.gov/35124135/
+Category: Radiobiology | Tags: Beam Delivery & Technology, Radiobiology
+
+Abstract: PURPOSE: To investigate a plasmid DNA nicking assay approach for isolating and quantifying the DNA-damaging effects of ultrahigh-dose-rate (ie, FLASH) irradiation relative to conventional dose-rate irradiation. METHODS AND MATERIALS: We constructed and irradiated phantoms containing plasmid DNA to nominal doses of 20 Gy and 30 Gy using 16 MeV electrons at conventional (0.167 Gy/s) and FLASH (46.6 Gy/s and 93.2 Gy/s) dose rates. We delivered conventional dose rates using a standard clinical Varian iX linear accelerator and FLASH dose rates (FDRs) using a modified Varian 21EX C-series linear accelerator. We ran the irradiated DNA and controls (0 Gy) through an agarose gel electrophoresis procedure that sorted and localized the DNA into bands associated with single strand breaks (SSBs), double strand breaks (DSBs), and undamaged DNA. We quantitatively analyzed the gel images to compute the relative yields of SSBs and DSBs and applied a mathematical model of plasmid DNA damage as a function of dose to compute the relative biological effectiveness (RBE) of SSB and DSB (RBESSB and RBEDSB) damage for a given endpoint and FDR. RESULTS: Both RBESSB and RBEDSB were less than unity with the FDR irradiations, indicating FLASH sparing. With regard to the more deleterious DNA DSB damage, the DSB RBEs of FLASH beams at dose rates of 46.6 Gy/s and 93.2 Gy/s relative to the conventional 16 MeV beam dose rate were 0.54 ± 0.15 and 0.55 ± 0.17, respectively. CONCLUSIONS: This study demonstrated the feasibility of using a DNA-based phantom to isolate and assess the FLASH sparing effect on DNA. We also found that FLASH irradiation causes less damage to DNA compared with a conventional dose rate. This result supports the notion that the protective effect of FLASH irradiation occurs at least partially via fundamental biochemical processes.
+
+---
+
+## 278. A new platform for ultra-high dose rate radiobiological research using the BELLA PW laser proton beamline.
 Authors: Bin J, Obst-Huebl L, Mao JH, Nakamura K, Geulig LD, Chang H, Ji Q, He L et al.
 Journal: Scientific reports (2022)
 Identifiers: PMID 35087083; DOI 10.1038/s41598-022-05181-3; PMC PMC8795353 (open access)
@@ -3096,29 +3063,7 @@ Abstract: Radiotherapy is the current standard of care for more than 50% of all 
 
 ---
 
-## 282. A quantitative FLASH effectiveness model to reveal potentials and pitfalls of high dose rate proton therapy.
-Authors: Krieger M, van de Water S, Folkerts MM, Mazal A, Fabiano S, Bizzocchi N, Weber DC, Safai S et al.
-Journal: Medical physics (2022)
-Identifiers: PMID 35032035; DOI 10.1002/mp.15459; PMC PMC9305944 (open access)
-URL: https://pubmed.ncbi.nlm.nih.gov/35032035/
-Category: Radiobiology | Tags: Radiobiology, Treatment Planning & Optimization
-
-Abstract: PURPOSE: In ultrahigh dose rate radiotherapy, the FLASH effect can lead to substantially reduced healthy tissue damage without affecting tumor control. Although many studies show promising results, the underlying biological mechanisms and the relevant delivery parameters are still largely unknown. It is unclear, particularly for scanned proton therapy, how treatment plans could be optimized to maximally exploit this protective FLASH effect. MATERIALS AND METHODS: To investigate the potential of pencil beam scanned proton therapy for FLASH treatments, we present a phenomenological model, which is purely based on experimentally observed phenomena such as potential dose rate and dose thresholds, and which estimates the biologically effective dose during FLASH radiotherapy based on several parameters. We applied this model to a wide variety of patient geometries and proton treatment planning scenarios, including transmission and Bragg peak plans as well as single- and multifield plans. Moreover, we performed a sensitivity analysis to estimate the importance of each model parameter. RESULTS: Our results showed an increased plan-specific FLASH effect for transmission compared with Bragg peak plans (19.7% vs. 4.0%) and for single-field compared with multifield plans (14.7% vs. 3.7%), typically at the cost of increased integral dose compared to the clinical reference plan. Similar FLASH magnitudes were found across the different treatment sites, whereas the clinical benefits with respect to the clinical reference plan varied strongly. The sensitivity analysis revealed that the threshold dose as well as the dose per fraction strongly impacted the FLASH effect, whereas the persistence time only marginally affected FLASH. An intermediate dependence of the FLASH effect on the dose rate threshold was found. CONCLUSIONS: Our model provided a quantitative measure of the FLASH effect for various delivery and patient scenarios, supporting previous assumptions about potentially promising planning approaches for FLASH proton therapy. Positive clinical benefits compared to clinical plans were achieved using hypofractionated, single-field transmission plans. The dose threshold was found to be an important factor, which may require more investigation.
-
----
-
-## 283. Comparison of ultra-high versus conventional dose rate radiotherapy in a patient with cutaneous lymphoma.
-Authors: Gaide O, Herrera F, Jeanneret Sozzi W, Gonçalves Jorge P, Kinj R, Bailat C, Duclos F, Bochud F et al.
-Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2022)
-Identifiers: PMID 34998899; DOI 10.1016/j.radonc.2021.12.045
-URL: https://pubmed.ncbi.nlm.nih.gov/34998899/
-Category: Radiobiology | Tags: Radiobiology
-
-Abstract: A patient with a cutaneous lymphoma was treated on the same day for 2 distinct tumors using a 15 Gy single electron dose given in a dose rate of 0.08 Gy/second versus 166 Gy/second. Comparing the two treatments, there was no difference for acute reactions, late effects at 2 years and tumor control.
-
----
-
-## 284. In vivo validation and tissue sparing factor for acute damage of pencil beam scanning proton FLASH.
+## 279. In vivo validation and tissue sparing factor for acute damage of pencil beam scanning proton FLASH.
 Authors: Singers Sørensen B, Krzysztof Sitarz M, Ankjærgaard C, Johansen J, Andersen CE, Kanouta E, Overgaard C, Grau C et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2022)
 Identifiers: PMID 34953933; DOI 10.1016/j.radonc.2021.12.022
@@ -3129,7 +3074,7 @@ Abstract: BACKGROUND AND PURPOSE: Preclinical studies indicate a normal tissue s
 
 ---
 
-## 285. DNA strand break induction of aqueous plasmid DNA exposed to 30 MeV protons at ultra-high dose rate.
+## 280. DNA strand break induction of aqueous plasmid DNA exposed to 30 MeV protons at ultra-high dose rate.
 Authors: Ohsawa D, Hiroyama Y, Kobayashi A, Kusumoto T, Kitamura H, Hojo S, Kodaira S, Konishi T
 Journal: Journal of radiation research (2022)
 Identifiers: PMID 34952540; DOI 10.1093/jrr/rrab114; PMC PMC8944314 (open access)
@@ -3140,7 +3085,7 @@ Abstract: Radiation cancer therapy with ultra-high dose rate exposure, so called
 
 ---
 
-## 286. Abdominopelvic FLASH Irradiation Improves PD-1 Immune Checkpoint Inhibition in Preclinical Models of Ovarian Cancer.
+## 281. Abdominopelvic FLASH Irradiation Improves PD-1 Immune Checkpoint Inhibition in Preclinical Models of Ovarian Cancer.
 Authors: Eggold JT, Chow S, Melemenidis S, Wang J, Natarajan S, Loo PE, Manjappa R, Viswanathan V et al.
 Journal: Molecular cancer therapeutics (2022)
 Identifiers: PMID 34866044; DOI 10.1158/1535-7163.MCT-21-0358; PMC PMC9229218 (open access)
@@ -3151,7 +3096,7 @@ Abstract: Treatment of advanced ovarian cancer using PD-1/PD-L1 immune checkpoin
 
 ---
 
-## 287. Ultra-High Dose Rate (FLASH) Carbon Ion Irradiation: Dosimetry and First Cell Experiments.
+## 282. Ultra-High Dose Rate (FLASH) Carbon Ion Irradiation: Dosimetry and First Cell Experiments.
 Authors: Tinganelli W, Sokol O, Quartieri M, Puspitasari A, Dokic I, Abdollahi A, Durante M, Haberer T et al.
 Journal: International journal of radiation oncology, biology, physics (2022)
 Identifiers: PMID 34813912; DOI 10.1016/j.ijrobp.2021.11.020
@@ -3162,7 +3107,7 @@ Abstract: PURPOSE: To establish a beam monitoring and dosimetry system to enable
 
 ---
 
-## 288. Design and validation of a synchrotron proton beam line for FLASH radiotherapy preclinical research experiments.
+## 283. Design and validation of a synchrotron proton beam line for FLASH radiotherapy preclinical research experiments.
 Authors: Titt U, Yang M, Wang X, Iga K, Fredette N, Schueler E, Lin SH, Zhu XR et al.
 Journal: Medical physics (2022)
 Identifiers: PMID 34800037; DOI 10.1002/mp.15370; PMC PMC11931509 (open access)
@@ -3173,7 +3118,7 @@ Abstract: PURPOSE: The main purpose of this work was to generate and validate th
 
 ---
 
-## 289. First demonstration of the FLASH effect with ultrahigh dose rate high-energy X-rays.
+## 284. First demonstration of the FLASH effect with ultrahigh dose rate high-energy X-rays.
 Authors: Gao F, Yang Y, Zhu H, Wang J, Xiao D, Zhou Z, Dai T, Zhang Y et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2022)
 Identifiers: PMID 34774651; DOI 10.1016/j.radonc.2021.11.004
@@ -3184,7 +3129,7 @@ Abstract: PURPOSE: This study aimed to evaluate whether high-energy X-rays (HEXs
 
 ---
 
-## 290. Radiobiology of the FLASH effect.
+## 285. Radiobiology of the FLASH effect.
 Authors: Friedl AA, Prise KM, Butterworth KT, Montay-Gruel P, Favaudon V
 Journal: Medical physics (2022)
 Identifiers: PMID 34426981; DOI 10.1002/mp.15184
@@ -3195,7 +3140,7 @@ Abstract: Radiation exposures at ultrahigh dose rates (UHDRs) at several orders 
 
 ---
 
-## 291. Model studies of the role of oxygen in the FLASH effect.
+## 286. Model studies of the role of oxygen in the FLASH effect.
 Authors: Favaudon V, Labarbe R, Limoli CL
 Journal: Medical physics (2022)
 Identifiers: PMID 34407219; DOI 10.1002/mp.15129; PMC PMC8854455 (open access)
@@ -3206,7 +3151,7 @@ Abstract: Current radiotherapy facilities are standardized to deliver dose rates
 
 ---
 
-## 292. FLASH radiotherapy with carbon ion beams.
+## 287. FLASH radiotherapy with carbon ion beams.
 Authors: Weber UA, Scifoni E, Durante M
 Journal: Medical physics (2022)
 Identifiers: PMID 34318508; DOI 10.1002/mp.15135
@@ -3217,7 +3162,7 @@ Abstract: FLASH radiotherapy is considered a new potential breakthrough in cance
 
 ---
 
-## 293. Non-conventional Ultra-High Dose Rate (FLASH) Microbeam Radiotherapy Provides Superior Normal Tissue Sparing in Rat Lung Compared to Non-conventional Ultra-High Dose Rate (FLASH) Radiotherapy.
+## 288. Non-conventional Ultra-High Dose Rate (FLASH) Microbeam Radiotherapy Provides Superior Normal Tissue Sparing in Rat Lung Compared to Non-conventional Ultra-High Dose Rate (FLASH) Radiotherapy.
 Authors: Wright MD, Romanelli P, Bravin A, Le Duc G, Brauer-Krisch E, Requardt H, Bartzsch S, Hlushchuk R et al.
 Journal: Cureus (2021)
 Identifiers: PMID 35223216; DOI 10.7759/cureus.19317; PMC PMC8864723 (open access)
@@ -3228,7 +3173,7 @@ Abstract: Conventional radiotherapy is a widely used non-invasive form of treatm
 
 ---
 
-## 294. A new emittance selection system to maximize beam transmission for low-energy beams in cyclotron-based proton therapy facilities with gantry.
+## 289. A new emittance selection system to maximize beam transmission for low-energy beams in cyclotron-based proton therapy facilities with gantry.
 Authors: Maradia V, Meer D, Weber DC, Lomax AJ, Schippers JM, Psoroulas S
 Journal: Medical physics (2021)
 Identifiers: PMID 34655083; DOI 10.1002/mp.15278; PMC PMC9298197 (open access)
@@ -3239,7 +3184,7 @@ Abstract: PURPOSE: In proton therapy, the potential of using high-dose rates in 
 
 ---
 
-## 295. Repurposing Proton Beam Therapy through Novel Insights into Tumour Radioresistance.
+## 290. Repurposing Proton Beam Therapy through Novel Insights into Tumour Radioresistance.
 Authors: Chua KLM, Chu PL, Tng DJH, Soo KC, Chua MLK
 Journal: Clinical oncology (Royal College of Radiologists (Great Britain)) (2021)
 Identifiers: PMID 34509347; DOI 10.1016/j.clon.2021.08.013
@@ -3250,7 +3195,7 @@ Abstract: Despite improvements in radiotherapy, radioresistance remains an impor
 
 ---
 
-## 296. Comparison of FLASH Proton Entrance and the Spread-Out Bragg Peak Dose Regions in the Sparing of Mouse Intestinal Crypts and in a Pancreatic Tumor Model.
+## 291. Comparison of FLASH Proton Entrance and the Spread-Out Bragg Peak Dose Regions in the Sparing of Mouse Intestinal Crypts and in a Pancreatic Tumor Model.
 Authors: Kim MM, Verginadis II, Goia D, Haertter A, Shoniyozov K, Zou W, Maity A, Busch TM et al.
 Journal: Cancers (2021)
 Identifiers: PMID 34439398; DOI 10.3390/cancers13164244; PMC PMC8392865 (open access)
@@ -3261,7 +3206,7 @@ Abstract: Ultra-high dose rate FLASH proton radiotherapy (F-PRT) has been shown 
 
 ---
 
-## 297. Megavolt bremsstrahlung measurements from linear induction accelerators demonstrate possible use as a FLASH radiotherapy source to reduce acute toxicity.
+## 292. Megavolt bremsstrahlung measurements from linear induction accelerators demonstrate possible use as a FLASH radiotherapy source to reduce acute toxicity.
 Authors: Sampayan SE, Sampayan KC, Caporaso GJ, Chen YJ, Falabella S, Hawkins SA, Hearn J, Watson JA et al.
 Journal: Scientific reports (2021)
 Identifiers: PMID 34429440; DOI 10.1038/s41598-021-95807-9; PMC PMC8385032 (open access)
@@ -3272,7 +3217,7 @@ Abstract: Recent studies indicate better efficacy and healthy tissue sparing wit
 
 ---
 
-## 298. Irradiation at Ultra-High (FLASH) Dose Rates Reduces Acute Normal Tissue Toxicity in the Mouse Gastrointestinal System.
+## 293. Irradiation at Ultra-High (FLASH) Dose Rates Reduces Acute Normal Tissue Toxicity in the Mouse Gastrointestinal System.
 Authors: Ruan JL, Lee C, Wouters S, Tullis IDC, Verslegers M, Mysara M, Then CK, Smart SC et al.
 Journal: International journal of radiation oncology, biology, physics (2021)
 Identifiers: PMID 34400268; DOI 10.1016/j.ijrobp.2021.08.004; PMC PMC7612009 (open access)
@@ -3283,7 +3228,7 @@ Abstract: PURPOSE: Preclinical studies using ultra-high dose rate (FLASH) irradi
 
 ---
 
-## 299. Cancer Cells Can Exhibit a Sparing FLASH Effect at Low Doses Under Normoxic In Vitro-Conditions.
+## 294. Cancer Cells Can Exhibit a Sparing FLASH Effect at Low Doses Under Normoxic In Vitro-Conditions.
 Authors: Adrian G, Konradsson E, Beyer S, Wittrup A, Butterworth KT, McMahon SJ, Ghita M, Petersson K et al.
 Journal: Frontiers in oncology (2021)
 Identifiers: PMID 34395253; DOI 10.3389/fonc.2021.686142; PMC PMC8358772 (open access)
@@ -3294,7 +3239,7 @@ Abstract: BACKGROUND: Irradiation with ultra-high dose rate (FLASH) has been sho
 
 ---
 
-## 300. FLASH Dose Rate Helium Ion Beams: First In Vitro Investigations.
+## 295. FLASH Dose Rate Helium Ion Beams: First In Vitro Investigations.
 Authors: Tessonnier T, Mein S, Walsh DWM, Schuhmacher N, Liew H, Cee R, Galonska M, Scheloske S et al.
 Journal: International journal of radiation oncology, biology, physics (2021)
 Identifiers: PMID 34343608; DOI 10.1016/j.ijrobp.2021.07.1703
@@ -3305,7 +3250,7 @@ Abstract: PURPOSE: To establish and investigate the effects of dose, linear ener
 
 ---
 
-## 301. FLASH Proton Radiotherapy Spares Normal Epithelial and Mesenchymal Tissues While Preserving Sarcoma Response.
+## 296. FLASH Proton Radiotherapy Spares Normal Epithelial and Mesenchymal Tissues While Preserving Sarcoma Response.
 Authors: Velalopoulou A, Karagounis IV, Cramer GM, Kim MM, Skoufos G, Goia D, Hagan S, Verginadis II et al.
 Journal: Cancer research (2021)
 Identifiers: PMID 34321243; DOI 10.1158/0008-5472.CAN-21-1500; PMC PMC8715480 (open access)
@@ -3316,7 +3261,7 @@ Abstract: In studies of electron and proton radiotherapy, ultrahigh dose rates o
 
 ---
 
-## 302. The Proton-Boron Reaction Increases the Radiobiological Effectiveness of Clinical Low- and High-Energy Proton Beams: Novel Experimental Evidence and Perspectives.
+## 297. The Proton-Boron Reaction Increases the Radiobiological Effectiveness of Clinical Low- and High-Energy Proton Beams: Novel Experimental Evidence and Perspectives.
 Authors: Bláha P, Feoli C, Agosteo S, Calvaruso M, Cammarata FP, Catalano R, Ciocca M, Cirrone GAP et al.
 Journal: Frontiers in oncology (2021)
 Identifiers: PMID 34262867; DOI 10.3389/fonc.2021.682647; PMC PMC8274279 (open access)
@@ -3327,7 +3272,7 @@ Abstract: Protontherapy is a rapidly expanding radiotherapy modality where accel
 
 ---
 
-## 303. Quantification of Differential Response of Tumour and Normal Cells to Microbeam Radiation in the Absence of FLASH Effects.
+## 298. Quantification of Differential Response of Tumour and Normal Cells to Microbeam Radiation in the Absence of FLASH Effects.
 Authors: Steel H, Brüningk SC, Box C, Oelfke U, Bartzsch SH
 Journal: Cancers (2021)
 Identifiers: PMID 34209502; DOI 10.3390/cancers13133238; PMC PMC8268803 (open access)
@@ -3338,7 +3283,7 @@ Abstract: Microbeam radiotherapy (MRT) is a preclinical method of delivering spa
 
 ---
 
-## 304. [How to improve radiotherapy ? Technological developments and radiotherapy of tomorrow].
+## 299. [How to improve radiotherapy ? Technological developments and radiotherapy of tomorrow].
 Authors: Colin G, Coucke PA
 Journal: Revue medicale de Liege (2021)
 Identifiers: PMID 34080364
@@ -3349,7 +3294,7 @@ Abstract: Radiotherapy established itself in the 20th century as an essential mo
 
 ---
 
-## 305. Ultra-High Dose Rate FLASH Irradiation Induced Radio-Resistance of Normal Fibroblast Cells Can Be Enhanced by Hypoxia and Mitochondrial Dysfunction Resulting From Loss of Cytochrome C.
+## 300. Ultra-High Dose Rate FLASH Irradiation Induced Radio-Resistance of Normal Fibroblast Cells Can Be Enhanced by Hypoxia and Mitochondrial Dysfunction Resulting From Loss of Cytochrome C.
 Authors: Han J, Mei Z, Lu C, Qian J, Liang Y, Sun X, Pan Z, Kong D et al.
 Journal: Frontiers in cell and developmental biology (2021)
 Identifiers: PMID 33996831; DOI 10.3389/fcell.2021.672929; PMC PMC8121317 (open access)
@@ -3360,7 +3305,7 @@ Abstract: Ultra-high dose rate FLASH irradiation (FLASH-IR) has got extensive at
 
 ---
 
-## 306. Association of Cancer Stem Cell Radio-Resistance Under Ultra-High Dose Rate FLASH Irradiation With Lysosome-Mediated Autophagy.
+## 301. Association of Cancer Stem Cell Radio-Resistance Under Ultra-High Dose Rate FLASH Irradiation With Lysosome-Mediated Autophagy.
 Authors: Yang G, Lu C, Mei Z, Sun X, Han J, Qian J, Liang Y, Pan Z et al.
 Journal: Frontiers in cell and developmental biology (2021)
 Identifiers: PMID 33996830; DOI 10.3389/fcell.2021.672693; PMC PMC8116574 (open access)
@@ -3371,7 +3316,7 @@ Abstract: Cancer stem cell (CSC) is thought to be the major cause of radio-resis
 
 ---
 
-## 307. Quantification of Oxygen Depletion During FLASH Irradiation In Vitro and In Vivo.
+## 302. Quantification of Oxygen Depletion During FLASH Irradiation In Vitro and In Vivo.
 Authors: Cao X, Zhang R, Esipova TV, Allu SR, Ashraf R, Rahman M, Gunn JR, Bruza P et al.
 Journal: International journal of radiation oncology, biology, physics (2021)
 Identifiers: PMID 33845146; DOI 10.1016/j.ijrobp.2021.03.056; PMC PMC8338745 (open access)
@@ -3382,7 +3327,7 @@ Abstract: PURPOSE: Delivery of radiation at ultrahigh dose rates (UHDRs), known 
 
 ---
 
-## 308. FLASH Proton Pencil Beam Scanning Irradiation Minimizes Radiation-Induced Leg Contracture and Skin Toxicity in Mice.
+## 303. FLASH Proton Pencil Beam Scanning Irradiation Minimizes Radiation-Induced Leg Contracture and Skin Toxicity in Mice.
 Authors: Cunningham S, McCauley S, Vairamani K, Speth J, Girdhani S, Abel E, Sharma RA, Perentesis JP et al.
 Journal: Cancers (2021)
 Identifiers: PMID 33804336; DOI 10.3390/cancers13051012; PMC PMC7957631 (open access)
@@ -3393,7 +3338,7 @@ Abstract: Ultra-high dose rate radiation has been reported to produce a more fav
 
 ---
 
-## 309. Electron dose rate and oxygen depletion protect zebrafish embryos from radiation damage.
+## 304. Electron dose rate and oxygen depletion protect zebrafish embryos from radiation damage.
 Authors: Pawelke J, Brand M, Hans S, Hideghéty K, Karsch L, Lessmann E, Löck S, Schürer M et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2021)
 Identifiers: PMID 33587970; DOI 10.1016/j.radonc.2021.02.003
@@ -3404,7 +3349,7 @@ Abstract: BACKGROUND AND PURPOSE: In consequence of a previous study, where no p
 
 ---
 
-## 310. Considerations for shoot-through FLASH proton therapy.
+## 305. Considerations for shoot-through FLASH proton therapy.
 Authors: Verhaegen F, Wanders RG, Wolfs C, Eekers D
 Journal: Physics in medicine and biology (2021)
 Identifiers: PMID 33571981; DOI 10.1088/1361-6560/abe55a
@@ -3415,7 +3360,7 @@ Abstract: PURPOSE: To discuss several pertinent issues related to shoot-through 
 
 ---
 
-## 311. Deciphering Time-Dependent DNA Damage Complexity, Repair, and Oxygen Tension: A Mechanistic Model for FLASH-Dose-Rate Radiation Therapy.
+## 306. Deciphering Time-Dependent DNA Damage Complexity, Repair, and Oxygen Tension: A Mechanistic Model for FLASH-Dose-Rate Radiation Therapy.
 Authors: Liew H, Mein S, Dokic I, Haberer T, Debus J, Abdollahi A, Mairani A
 Journal: International journal of radiation oncology, biology, physics (2021)
 Identifiers: PMID 33412259; DOI 10.1016/j.ijrobp.2020.12.048
@@ -3426,7 +3371,7 @@ Abstract: PURPOSE: Irradiation with ultrahigh dose rates (FLASH) has reemerged a
 
 ---
 
-## 312. News FLASH-RT: To Treat GBM and Spare Cognition, Fraction Size and Total Dose Matter.
+## 307. News FLASH-RT: To Treat GBM and Spare Cognition, Fraction Size and Total Dose Matter.
 Authors: Huang CC, Mendonca MS
 Journal: Clinical cancer research : an official journal of the American Association for Cancer Research (2021)
 Identifiers: PMID 33268551; DOI 10.1158/1078-0432.CCR-20-4067
@@ -3437,7 +3382,7 @@ Abstract: Data indicate that ultrahigh dose rate (>106 Gy/second) FLASH radiothe
 
 ---
 
-## 313. ROAD: ROtational direct Aperture optimization with a Decoupled ring-collimator for FLASH radiotherapy.
+## 308. ROAD: ROtational direct Aperture optimization with a Decoupled ring-collimator for FLASH radiotherapy.
 Authors: Lyu Q, Neph R, O'Connor D, Ruan D, Boucher S, Sheng K
 Journal: Physics in medicine and biology (2021)
 Identifiers: PMID 33207321; DOI 10.1088/1361-6560/abcbd0; PMC PMC8683603 (open access)
@@ -3448,7 +3393,7 @@ Abstract: Ultra-high dose rate in radiotherapy (FLASH) has been shown to increas
 
 ---
 
-## 314. Current delivery limitations of proton PBS for FLASH.
+## 309. Current delivery limitations of proton PBS for FLASH.
 Authors: Zou W, Diffenderfer ES, Cengel KA, Kim MM, Avery S, Konzer J, Cai Y, Boisseu P et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2021)
 Identifiers: PMID 33186682; DOI 10.1016/j.radonc.2020.11.002
@@ -3459,7 +3404,7 @@ Abstract: PURPOSE: Proton Pencil Beam Scanning (PBS) is an attractive solution t
 
 ---
 
-## 315. Effects of Ultra-high doserate FLASH Irradiation on the Tumor Microenvironment in Lewis Lung Carcinoma: Role of Myosin Light Chain.
+## 310. Effects of Ultra-high doserate FLASH Irradiation on the Tumor Microenvironment in Lewis Lung Carcinoma: Role of Myosin Light Chain.
 Authors: Kim YE, Gwak SH, Hong BJ, Oh JM, Choi HS, Kim MS, Oh D, Lartey FM et al.
 Journal: International journal of radiation oncology, biology, physics (2021)
 Identifiers: PMID 33186615; DOI 10.1016/j.ijrobp.2020.11.012
@@ -3470,7 +3415,7 @@ Abstract: PURPOSE: To investigate whether the vascular collapse in tumors by con
 
 ---
 
-## 316. Ultra-high-dose-rate FLASH and Conventional-Dose-Rate Irradiation Differentially Affect Human Acute Lymphoblastic Leukemia and Normal Hematopoiesis.
+## 311. Ultra-high-dose-rate FLASH and Conventional-Dose-Rate Irradiation Differentially Affect Human Acute Lymphoblastic Leukemia and Normal Hematopoiesis.
 Authors: Chabi S, To THV, Leavitt R, Poglio S, Jorge PG, Jaccard M, Petersson K, Petit B et al.
 Journal: International journal of radiation oncology, biology, physics (2021)
 Identifiers: PMID 33075474; DOI 10.1016/j.ijrobp.2020.10.012
@@ -3481,7 +3426,7 @@ Abstract: PURPOSE: Ultra-high-dose-rate FLASH radiation therapy has been shown t
 
 ---
 
-## 317. Hypofractionated FLASH-RT as an Effective Treatment against Glioblastoma that Reduces Neurocognitive Side Effects in Mice.
+## 312. Hypofractionated FLASH-RT as an Effective Treatment against Glioblastoma that Reduces Neurocognitive Side Effects in Mice.
 Authors: Montay-Gruel P, Acharya MM, Gonçalves Jorge P, Petit B, Petridis IG, Fuchs P, Leavitt R, Petersson K et al.
 Journal: Clinical cancer research : an official journal of the American Association for Cancer Research (2021)
 Identifiers: PMID 33060122; DOI 10.1158/1078-0432.CCR-20-0894; PMC PMC7854480 (open access)
@@ -3492,7 +3437,7 @@ Abstract: PURPOSE: Recent data have shown that single-fraction irradiation deliv
 
 ---
 
-## 318. Maintenance of Tight Junction Integrity in the Absence of Vascular Dilation in the Brain of Mice Exposed to Ultra-High-Dose-Rate FLASH Irradiation.
+## 313. Maintenance of Tight Junction Integrity in the Absence of Vascular Dilation in the Brain of Mice Exposed to Ultra-High-Dose-Rate FLASH Irradiation.
 Authors: Allen BD, Acharya MM, Montay-Gruel P, Jorge PG, Bailat C, Petit B, Vozenin MC, Limoli C
 Journal: Radiation research (2020)
 Identifiers: PMID 33348373; DOI 10.1667/RADE-20-00060.1; PMC PMC7773228 (open access)
@@ -3503,7 +3448,7 @@ Abstract: Persistent vasculature abnormalities contribute to an altered CNS micr
 
 ---
 
-## 319. [A New Generation of Radiotherapy Technology-Flash Radiotherapy].
+## 314. [A New Generation of Radiotherapy Technology-Flash Radiotherapy].
 Authors: Wu C, Song J, Yin B, Zhang G, Lin H, Fang C, Yang T, Qu B et al.
 Journal: Zhongguo yi liao qi xie za zhi = Chinese journal of medical instrumentation (2020)
 Identifiers: PMID 33314859; DOI 10.3969/j.issn.1671-7104.2020.06.009
@@ -3514,7 +3459,7 @@ Abstract: Flash radiotherapy is a kind of radiotherapy method using ultra-high d
 
 ---
 
-## 320. Abdominal FLASH irradiation reduces radiation-induced gastrointestinal toxicity for the treatment of ovarian cancer in mice.
+## 315. Abdominal FLASH irradiation reduces radiation-induced gastrointestinal toxicity for the treatment of ovarian cancer in mice.
 Authors: Levy K, Natarajan S, Wang J, Chow S, Eggold JT, Loo PE, Manjappa R, Melemenidis S et al.
 Journal: Scientific reports (2020)
 Identifiers: PMID 33303827; DOI 10.1038/s41598-020-78017-7; PMC PMC7728763 (open access)
@@ -3525,7 +3470,7 @@ Abstract: Radiation therapy is the most effective cytotoxic therapy for localize
 
 ---
 
-## 321. Correction for Montay-Gruel et al., Long-term neurocognitive benefits of FLASH radiotherapy driven by reduced reactive oxygen species.
+## 316. Correction for Montay-Gruel et al., Long-term neurocognitive benefits of FLASH radiotherapy driven by reduced reactive oxygen species.
 Authors: 
 Journal: Proceedings of the National Academy of Sciences of the United States of America (2020)
 Identifiers: PMID 33020294; DOI 10.1073/pnas.2019057117; PMC PMC7568249 (open access)
@@ -3536,7 +3481,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 322. FLASH Investigations Using Protons: Design of Delivery System, Preclinical Setup and Confirmation of FLASH Effect with Protons in Animal Systems.
+## 317. FLASH Investigations Using Protons: Design of Delivery System, Preclinical Setup and Confirmation of FLASH Effect with Protons in Animal Systems.
 Authors: Zhang Q, Cascio E, Li C, Yang Q, Gerweck LE, Huang P, Gottschalk B, Flanz J et al.
 Journal: Radiation research (2020)
 Identifiers: PMID 32991708; DOI 10.1667/RADE-20-00068.1
@@ -3547,7 +3492,7 @@ Abstract: Extremely high-dose-rate irradiation, referred to as FLASH, has been s
 
 ---
 
-## 323. Proton Irradiation Platforms for Preclinical Studies of High-Dose-Rate (FLASH) Effects at RARAF.
+## 318. Proton Irradiation Platforms for Preclinical Studies of High-Dose-Rate (FLASH) Effects at RARAF.
 Authors: Grilj V, Buonanno M, Welch D, Brenner DJ
 Journal: Radiation research (2020)
 Identifiers: PMID 32926735; DOI 10.1667/RADE-20-00062.1
@@ -3558,7 +3503,7 @@ Abstract: Limited availability of proton irradiators optimized for high-dose-rat
 
 ---
 
-## 324. Ultra-High-Dose-Rate FLASH Irradiation Limits Reactive Gliosis in the Brain.
+## 319. Ultra-High-Dose-Rate FLASH Irradiation Limits Reactive Gliosis in the Brain.
 Authors: Montay-Gruel P, Markarian M, Allen BD, Baddour JD, Giedzinski E, Jorge PG, Petit B, Bailat C et al.
 Journal: Radiation research (2020)
 Identifiers: PMID 32853387; DOI 10.1667/RADE-20-00067.1; PMC PMC7856066 (open access)
@@ -3569,7 +3514,7 @@ Abstract: Encephalic radiation therapy delivered at a conventional dose rate (CO
 
 ---
 
-## 325. FLASH Irradiation Results in Reduced Severe Skin Toxicity Compared to Conventional-Dose-Rate Irradiation.
+## 320. FLASH Irradiation Results in Reduced Severe Skin Toxicity Compared to Conventional-Dose-Rate Irradiation.
 Authors: Soto LA, Casey KM, Wang J, Blaney A, Manjappa R, Breitkreutz D, Skinner L, Dutt S et al.
 Journal: Radiation research (2020)
 Identifiers: PMID 32853385; DOI 10.1667/RADE-20-00090; PMC PMC7855987 (open access)
@@ -3580,7 +3525,7 @@ Abstract: Radiation therapy, along with surgery and chemotherapy, is one of the 
 
 ---
 
-## 326. All Irradiations that are Ultra-High Dose Rate may not be FLASH: The Critical Importance of Beam Parameter Characterization and In Vivo Validation of the FLASH Effect.
+## 321. All Irradiations that are Ultra-High Dose Rate may not be FLASH: The Critical Importance of Beam Parameter Characterization and In Vivo Validation of the FLASH Effect.
 Authors: Vozenin MC, Montay-Gruel P, Limoli C, Germond JF
 Journal: Radiation research (2020)
 Identifiers: PMID 32853355; DOI 10.1667/RADE-20-00141.1
@@ -3591,7 +3536,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 327. Author Correction: Ultra high dose rate (35 Gy/sec) radiation does not spare the normal tissue in cardiac and splenic models of lymphopenia and gastrointestinal syndrome.
+## 322. Author Correction: Ultra high dose rate (35 Gy/sec) radiation does not spare the normal tissue in cardiac and splenic models of lymphopenia and gastrointestinal syndrome.
 Authors: Venkatesulu BP, Sharma A, Pollard-Larkin JM, Sadagopan R, Symons J, Neri S, Singh PK, Tailor R et al.
 Journal: Scientific reports (2020)
 Identifiers: PMID 32601350; DOI 10.1038/s41598-020-67913-7; PMC PMC7324618 (open access)
@@ -3602,7 +3547,7 @@ Abstract: An amendment to this paper has been published and can be accessed via 
 
 ---
 
-## 328. Neuroprotection of Radiosensitive Juvenile Mice by Ultra-High Dose Rate FLASH Irradiation.
+## 323. Neuroprotection of Radiosensitive Juvenile Mice by Ultra-High Dose Rate FLASH Irradiation.
 Authors: Alaghband Y, Cheeks SN, Allen BD, Montay-Gruel P, Doan NL, Petit B, Jorge PG, Giedzinski E et al.
 Journal: Cancers (2020)
 Identifiers: PMID 32599789; DOI 10.3390/cancers12061671; PMC PMC7352849 (open access)
@@ -3613,7 +3558,7 @@ Abstract: Major advances in high precision treatment delivery and imaging have g
 
 ---
 
-## 329. Ultra-high dose rate effect on circulating immune cells: A potential mechanism for FLASH effect?
+## 324. Ultra-high dose rate effect on circulating immune cells: A potential mechanism for FLASH effect?
 Authors: Jin JY, Gu A, Wang W, Oleinick NL, Machtay M, Spring Kong FM
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2020)
 Identifiers: PMID 32387486; DOI 10.1016/j.radonc.2020.04.054; PMC PMC7442672 (open access)
@@ -3624,7 +3569,7 @@ Abstract: PURPOSE: "FLASH" radiotherapy (RT) is a potential paradigm-changing RT
 
 ---
 
-## 330. Minimum dose rate estimation for pulsed FLASH radiotherapy: A dimensional analysis.
+## 325. Minimum dose rate estimation for pulsed FLASH radiotherapy: A dimensional analysis.
 Authors: Zhou S, Zheng D, Fan Q, Yan Y, Wang S, Lei Y, Besemer A, Zhou C et al.
 Journal: Medical physics (2020)
 Identifiers: PMID 32279337; DOI 10.1002/mp.14181
@@ -3635,7 +3580,7 @@ Abstract: PURPOSE/OBJECTIVES: To provide an order of magnitude estimate of the m
 
 ---
 
-## 331. Response to Ling et al. regarding "An integrated physico-chemical approach for explaining the differential impact of FLASH versus conventional dose rate irradiation on cancer and normal tissue responses".
+## 326. Response to Ling et al. regarding "An integrated physico-chemical approach for explaining the differential impact of FLASH versus conventional dose rate irradiation on cancer and normal tissue responses".
 Authors: Buettner GR, Spitz DR, Limoli CL
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2020)
 Identifiers: PMID 32222332; DOI 10.1016/j.radonc.2020.03.001; PMC PMC8757288 (open access)
@@ -3646,7 +3591,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 332. A Quantitative Analysis of the Role of Oxygen Tension in FLASH Radiation Therapy.
+## 327. A Quantitative Analysis of the Role of Oxygen Tension in FLASH Radiation Therapy.
 Authors: Petersson K, Adrian G, Butterworth K, McMahon SJ
 Journal: International journal of radiation oncology, biology, physics (2020)
 Identifiers: PMID 32145319; DOI 10.1016/j.ijrobp.2020.02.634
@@ -3657,7 +3602,7 @@ Abstract: PURPOSE: Recent demonstrations of normal tissue sparing by high-dose, 
 
 ---
 
-## 333. FLASH radiotherapy: What, how and why?
+## 328. FLASH radiotherapy: What, how and why?
 Authors: Petersson K
 Journal: Research outreach : the outreach quarterly connecting science with society (2020)
 Identifiers: PMID 34993417; DOI 10.32907/RO-117-6669; PMC PMC7612183 (open access)
@@ -3668,7 +3613,7 @@ Abstract: Ultra-high dose rate (FLASH) radiotherapy is a new way of treating tum
 
 ---
 
-## 334. The FLASH effect depends on oxygen concentration.
+## 329. The FLASH effect depends on oxygen concentration.
 Authors: Adrian G, Konradsson E, Lempart M, Bäck S, Ceberg C, Petersson K
 Journal: The British journal of radiology (2020)
 Identifiers: PMID 31825653; DOI 10.1259/bjr.20190702; PMC PMC7055454 (open access)
@@ -3679,7 +3624,7 @@ Abstract: OBJECTIVE: Recent in vivo results have shown prominent tissue sparing 
 
 ---
 
-## 335. FLASH Irradiation Spares Lung Progenitor Cells and Limits the Incidence of Radio-induced Senescence.
+## 330. FLASH Irradiation Spares Lung Progenitor Cells and Limits the Incidence of Radio-induced Senescence.
 Authors: Fouillade C, Curras-Alonso S, Giuranno L, Quelennec E, Heinrich S, Bonnet-Boissinot S, Beddok A, Leboucher S et al.
 Journal: Clinical cancer research : an official journal of the American Association for Cancer Research (2020)
 Identifiers: PMID 31796518; DOI 10.1158/1078-0432.CCR-19-1440
@@ -3690,7 +3635,7 @@ Abstract: PURPOSE: One of the main limitations to anticancer radiotherapy lies i
 
 ---
 
-## 336. The Importance and Clinical Implications of FLASH Ultra-High Dose-Rate Studies for Proton and Heavy Ion Radiotherapy.
+## 331. The Importance and Clinical Implications of FLASH Ultra-High Dose-Rate Studies for Proton and Heavy Ion Radiotherapy.
 Authors: Colangelo NW, Azzam EI
 Journal: Radiation research (2020)
 Identifiers: PMID 31657670; DOI 10.1667/RR15537.1; PMC PMC6949397 (open access)
@@ -3701,7 +3646,7 @@ Abstract: The goal of radiation therapy is to provide the highest probability of
 
 ---
 
-## 337. Erratum for the Research Article: "Ultrahigh dose-rate FLASH irradiation increases the differential response between normal and tumor tissue in mice" by V. Favaudon, L. Caplier, V. Monceau, F. Pouzoulet, M. Sayarath, C. Fouillade, M.-F. Poupon, I. Brito, P. Hupé, J. Bourhis, J. Hall, J.-J. Fontaine, M.-C. Vozenin.
+## 332. Erratum for the Research Article: "Ultrahigh dose-rate FLASH irradiation increases the differential response between normal and tumor tissue in mice" by V. Favaudon, L. Caplier, V. Monceau, F. Pouzoulet, M. Sayarath, C. Fouillade, M.-F. Poupon, I. Brito, P. Hupé, J. Bourhis, J. Hall, J.-J. Fontaine, M.-C. Vozenin.
 Authors: 
 Journal: Science translational medicine (2019)
 Identifiers: PMID 31852799; DOI 10.1126/scitranslmed.aba4525
@@ -3712,7 +3657,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 338. Ultra high dose rate (35 Gy/sec) radiation does not spare the normal tissue in cardiac and splenic models of lymphopenia and gastrointestinal syndrome.
+## 333. Ultra high dose rate (35 Gy/sec) radiation does not spare the normal tissue in cardiac and splenic models of lymphopenia and gastrointestinal syndrome.
 Authors: Venkatesulu BP, Sharma A, Pollard-Larkin JM, Sadagopan R, Symons J, Neri S, Singh PK, Tailor R et al.
 Journal: Scientific reports (2019)
 Identifiers: PMID 31748640; DOI 10.1038/s41598-019-53562-y; PMC PMC6868225 (open access)
@@ -3723,7 +3668,7 @@ Abstract: Recent reports have shown that very high dose rate radiation (35-100�
 
 ---
 
-## 339. Response to letter regarding "An integrated physico-chemical approach for explaining the differential impact of FLASH versus conventional dose rate irradiation on cancer and normal tissue responses".
+## 334. Response to letter regarding "An integrated physico-chemical approach for explaining the differential impact of FLASH versus conventional dose rate irradiation on cancer and normal tissue responses".
 Authors: Spitz DR, Buettner GR, Limoli CL
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2019)
 Identifiers: PMID 31427044; DOI 10.1016/j.radonc.2019.07.009; PMC PMC7254962 (open access)
@@ -3734,7 +3679,7 @@ Abstract: Response to Ling et al. regarding “An integrated physico-chemical ap
 
 ---
 
-## 340. Erratum to: Al-Hallaq H, Cao M, Kruse J, Klein E. Cured in a FLASH: Reducing Normal Tissue Toxicities Using Ultra-High-Dose Rates. Int J Radiat Oncol Biol Phys 2019;104:257-260.
+## 335. Erratum to: Al-Hallaq H, Cao M, Kruse J, Klein E. Cured in a FLASH: Reducing Normal Tissue Toxicities Using Ultra-High-Dose Rates. Int J Radiat Oncol Biol Phys 2019;104:257-260.
 Authors: 
 Journal: International journal of radiation oncology, biology, physics (2019)
 Identifiers: PMID 31327422; DOI 10.1016/j.ijrobp.2019.05.008
@@ -3745,7 +3690,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 341. Feasibility of proton FLASH effect tested by zebrafish embryo irradiation.
+## 336. Feasibility of proton FLASH effect tested by zebrafish embryo irradiation.
 Authors: Beyreuther E, Brand M, Hans S, Hideghéty K, Karsch L, Leßmann E, Schürer M, Szabó ER et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2019)
 Identifiers: PMID 31266652; DOI 10.1016/j.radonc.2019.06.024
@@ -3756,7 +3701,7 @@ Abstract: BACKGROUND AND PURPOSE: Motivated by first animal trials showing the n
 
 ---
 
-## 342. Reduced cognitive deficits after FLASH irradiation of whole mouse brain are associated with less hippocampal dendritic spine loss and neuroinflammation.
+## 337. Reduced cognitive deficits after FLASH irradiation of whole mouse brain are associated with less hippocampal dendritic spine loss and neuroinflammation.
 Authors: Simmons DA, Lartey FM, Schüler E, Rafat M, King G, Kim A, Ko R, Semaan S et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2019)
 Identifiers: PMID 31253467; DOI 10.1016/j.radonc.2019.06.006
@@ -3767,7 +3712,7 @@ Abstract: AIM: To evaluate the impact of ultra-rapid FLASH mouse whole brain irr
 
 ---
 
-## 343. Ultra-High-Dose-Rate FLASH Irradiation May Spare Hypoxic Stem Cell Niches in Normal Tissues.
+## 338. Ultra-High-Dose-Rate FLASH Irradiation May Spare Hypoxic Stem Cell Niches in Normal Tissues.
 Authors: Pratx G, Kapp DS
 Journal: International journal of radiation oncology, biology, physics (2019)
 Identifiers: PMID 31145965; DOI 10.1016/j.ijrobp.2019.05.030
@@ -3778,7 +3723,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 344. Long-term neurocognitive benefits of FLASH radiotherapy driven by reduced reactive oxygen species.
+## 339. Long-term neurocognitive benefits of FLASH radiotherapy driven by reduced reactive oxygen species.
 Authors: Montay-Gruel P, Acharya MM, Petersson K, Alikhani L, Yakkala C, Allen BD, Ollivier J, Petit B et al.
 Journal: Proceedings of the National Academy of Sciences of the United States of America (2019)
 Identifiers: PMID 31097580; DOI 10.1073/pnas.1901777116; PMC PMC6561167 (open access)
@@ -3789,7 +3734,7 @@ Abstract: Here, we highlight the potential translational benefits of delivering 
 
 ---
 
-## 345. Cured in a FLASH: Reducing Normal Tissue Toxicities Using Ultra-High-Dose Rates.
+## 340. Cured in a FLASH: Reducing Normal Tissue Toxicities Using Ultra-High-Dose Rates.
 Authors: Al-Hallaq H, Cao M, Kruse J, Klein E
 Journal: International journal of radiation oncology, biology, physics (2019)
 Identifiers: PMID 31047621; DOI 10.1016/j.ijrobp.2019.01.093
@@ -3800,7 +3745,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 346. Comparison of Biological Effects of γ-Radiation of Low and Ultra-High Dose Rate on Lymphocytes and Cultured Human Malignant Lymphoma Cells.
+## 341. Comparison of Biological Effects of γ-Radiation of Low and Ultra-High Dose Rate on Lymphocytes and Cultured Human Malignant Lymphoma Cells.
 Authors: Bozhenko VK, Ivanov AV, Kulinich TM, Smirnov VP, Shishkin AM, Solodky VA
 Journal: Bulletin of experimental biology and medicine (2019)
 Identifiers: PMID 31028581; DOI 10.1007/s10517-019-04440-0
@@ -3811,7 +3756,7 @@ Abstract: We studied the effect of low and high-dose rate photon radiation on ac
 
 ---
 
-## 347. An integrated physico-chemical approach for explaining the differential impact of FLASH versus conventional dose rate irradiation on cancer and normal tissue responses.
+## 342. An integrated physico-chemical approach for explaining the differential impact of FLASH versus conventional dose rate irradiation on cancer and normal tissue responses.
 Authors: Spitz DR, Buettner GR, Petronek MS, St-Aubin JJ, Flynn RT, Waldron TJ, Limoli CL
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2019)
 Identifiers: PMID 31010709; DOI 10.1016/j.radonc.2019.03.028; PMC PMC6761031 (open access)
@@ -3822,7 +3767,7 @@ Abstract: For decades the field of radiation oncology has sought to improve the 
 
 ---
 
-## 348. Biological effects in normal cells exposed to FLASH dose rate protons.
+## 343. Biological effects in normal cells exposed to FLASH dose rate protons.
 Authors: Buonanno M, Grilj V, Brenner DJ
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2019)
 Identifiers: PMID 30850209; DOI 10.1016/j.radonc.2019.02.009; PMC PMC6728238 (open access)
@@ -3833,7 +3778,7 @@ Abstract: BACKGROUND: Radiotherapy outcomes are limited by toxicity in the healt
 
 ---
 
-## 349. The Advantage of FLASH Radiotherapy Confirmed in Mini-pig and Cat-cancer Patients.
+## 344. The Advantage of FLASH Radiotherapy Confirmed in Mini-pig and Cat-cancer Patients.
 Authors: Vozenin MC, De Fornel P, Petersson K, Favaudon V, Jaccard M, Germond JF, Petit B, Burki M et al.
 Journal: Clinical cancer research : an official journal of the American Association for Cancer Research (2019)
 Identifiers: PMID 29875213; DOI 10.1158/1078-0432.CCR-17-3375
@@ -3844,7 +3789,7 @@ Abstract: PURPOSE: Previous studies using FLASH radiotherapy (RT) in mice showed
 
 ---
 
-## 350. X-rays can trigger the FLASH effect: Ultra-high dose-rate synchrotron light source prevents normal brain injury after whole brain irradiation in mice.
+## 345. X-rays can trigger the FLASH effect: Ultra-high dose-rate synchrotron light source prevents normal brain injury after whole brain irradiation in mice.
 Authors: Montay-Gruel P, Bouchet A, Jaccard M, Patin D, Serduc R, Aim W, Petersson K, Petit B et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2018)
 Identifiers: PMID 30177374; DOI 10.1016/j.radonc.2018.08.016
@@ -3855,7 +3800,7 @@ Abstract: This study is the first proof of concept that the FLASH effect can be 
 
 ---
 
-## 351. Faster and safer? FLASH ultra-high dose rate in radiotherapy.
+## 346. Faster and safer? FLASH ultra-high dose rate in radiotherapy.
 Authors: Durante M, Bräuer-Krisch E, Hill M
 Journal: The British journal of radiology (2018)
 Identifiers: PMID 29172684; DOI 10.1259/bjr.20170628; PMC PMC5965780 (open access)
@@ -3866,7 +3811,7 @@ Abstract: Recent results from the Franco-Swiss team of Institute Curie and Centr
 
 ---
 
-## 352. [Ultrahigh dose-rate, "flash" irradiation minimizes the side-effects of radiotherapy].
+## 347. [Ultrahigh dose-rate, "flash" irradiation minimizes the side-effects of radiotherapy].
 Authors: Favaudon V, Fouillade C, Vozenin MC
 Journal: Cancer radiotherapie : journal de la Societe francaise de radiotherapie oncologique (2015)
 Identifiers: PMID 26277238; DOI 10.1016/j.canrad.2015.04.006
@@ -3877,7 +3822,7 @@ Abstract: PURPOSE: Pencil beam scanning and filter free techniques may involve d
 
 ---
 
-## 353. [The radiotherapy FLASH to save healthy tissues].
+## 348. [The radiotherapy FLASH to save healthy tissues].
 Authors: Favaudon V, Fouillade C, Vozenin MC
 Journal: Medecine sciences : M/S (2015)
 Identifiers: PMID 25744253; DOI 10.1051/medsci/20153102002
@@ -3888,7 +3833,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 354. Comparison study of in vivo dose response to laser-driven versus conventional electron beam.
+## 349. Comparison study of in vivo dose response to laser-driven versus conventional electron beam.
 Authors: Oppelt M, Baumann M, Bergmann R, Beyreuther E, Brüchner K, Hartmann J, Karsch L, Krause M et al.
 Journal: Radiation and environmental biophysics (2015)
 Identifiers: PMID 25600561; DOI 10.1007/s00411-014-0582-1
@@ -3899,7 +3844,7 @@ Abstract: The long-term goal to integrate laser-based particle accelerators into
 
 ---
 
-## 355. Ultrahigh dose-rate FLASH irradiation increases the differential response between normal and tumor tissue in mice.
+## 350. Ultrahigh dose-rate FLASH irradiation increases the differential response between normal and tumor tissue in mice.
 Authors: Favaudon V, Caplier L, Monceau V, Pouzoulet F, Sayarath M, Fouillade C, Poupon MF, Brito I et al.
 Journal: Science translational medicine (2014)
 Identifiers: PMID 25031268; DOI 10.1126/scitranslmed.3008973
@@ -3910,7 +3855,7 @@ Abstract: In vitro studies suggested that sub-millisecond pulses of radiation el
 
 ---
 
-## 356. The effects of ultra-high dose rate proton irradiation on growth delay in the treatment of human tumor xenografts in nude mice.
+## 351. The effects of ultra-high dose rate proton irradiation on growth delay in the treatment of human tumor xenografts in nude mice.
 Authors: Zlobinskaya O, Siebenwirth C, Greubel C, Hable V, Hertenberger R, Humble N, Reinhardt S, Michalski D et al.
 Journal: Radiation research (2014)
 Identifiers: PMID 24524347; DOI 10.1667/RR13464.1
@@ -3921,7 +3866,7 @@ Abstract: The new technology of laser-driven ion acceleration (LDA) has shown th
 
 ---
 
-## 357. Cancer radiotherapy based on femtosecond IR laser-beam filamentation yielding ultra-high dose rates and zero entrance dose.
+## 352. Cancer radiotherapy based on femtosecond IR laser-beam filamentation yielding ultra-high dose rates and zero entrance dose.
 Authors: Meesat R, Belmouaddine H, Allard JF, Tanguay-Renaud C, Lemay R, Brastaviceanu T, Tremblay L, Paquette B et al.
 Journal: Proceedings of the National Academy of Sciences of the United States of America (2012)
 Identifiers: PMID 22927378; DOI 10.1073/pnas.1116286109; PMC PMC3458390 (open access)
@@ -3932,7 +3877,7 @@ Abstract: Since the invention of cancer radiotherapy, its primary goal has been 
 
 ---
 
-## 358. Survival of tumor cells after proton irradiation with ultra-high dose rates.
+## 353. Survival of tumor cells after proton irradiation with ultra-high dose rates.
 Authors: Auer S, Hable V, Greubel C, Drexler GA, Schmid TE, Belka C, Dollinger G, Friedl AA
 Journal: Radiation oncology (London, England) (2011)
 Identifiers: PMID 22008289; DOI 10.1186/1748-717X-6-139; PMC PMC3215966 (open access)
@@ -3943,7 +3888,7 @@ Abstract: BACKGROUND: Laser acceleration of protons and heavy ions may in the fu
 
 ---
 
-## 359. Apparent absence of a proton beam dose rate effect and possible differences in RBE between Bragg peak and plateau.
+## 354. Apparent absence of a proton beam dose rate effect and possible differences in RBE between Bragg peak and plateau.
 Authors: Matsuura T, Egashira Y, Nishio T, Matsumoto Y, Wada M, Koike S, Furusawa Y, Kohno R et al.
 Journal: Medical physics (2010)
 Identifiers: PMID 21089773; DOI 10.1118/1.3490086
@@ -3954,7 +3899,7 @@ Abstract: PURPOSE: Respiration-gated irradiation for a moving target requires a 
 
 ---
 
-## 360. [Effect of temperature on the development of chromosome aberrations in human blood lymphocytes irradiated in pulse and continuous modes at BARS-6 reactor].
+## 355. [Effect of temperature on the development of chromosome aberrations in human blood lymphocytes irradiated in pulse and continuous modes at BARS-6 reactor].
 Authors: Sevan'kaev AV, Potetnia OI, Potetnia VI, Koriakina EV, Pozdyshkina OV, Piatenko VS
 Journal: Radiatsionnaia biologiia, radioecologiia (2007)
 Identifiers: PMID 18380325
@@ -3965,7 +3910,7 @@ Abstract: Summarized results of 5 repeated experiments of comparative study of r
 
 ---
 
-## 361. [Cytogenetic effect of the pulse reactor BARS-6 continuous or one-time irradiation with ultrahigh dose rate on human lymphocytes].
+## 356. [Cytogenetic effect of the pulse reactor BARS-6 continuous or one-time irradiation with ultrahigh dose rate on human lymphocytes].
 Authors: Koriakina EV, Sevan'kaev AV, Potetnia VI, Potetnia OI
 Journal: Radiatsionnaia biologiia, radioecologiia (2005)
 Identifiers: PMID 16209185
@@ -3976,7 +3921,7 @@ Abstract: The results of the comparative study of radiation effects of the pulse
 
 ---
 
-## 362. Effects of single-pulse (< or = 1 ps) X-rays from laser-produced plasmas on mammalian cells.
+## 357. Effects of single-pulse (< or = 1 ps) X-rays from laser-produced plasmas on mammalian cells.
 Authors: Shinohara K, Nakano H, Miyazaki N, Tago M, Kodama R
 Journal: Journal of radiation research (2004)
 Identifiers: PMID 15635259; DOI 10.1269/jrr.45.509
@@ -3987,7 +3932,7 @@ Abstract: The effects of low linear energy transfer (LET) radiation on mammalian
 
 ---
 
-## 363. On various possibilities in pulsed radiation biochemistry and chemistry.
+## 358. On various possibilities in pulsed radiation biochemistry and chemistry.
 Authors: Gribkov VA, Orlova MA
 Journal: Radiation and environmental biophysics (2004)
 Identifiers: PMID 15549348; DOI 10.1007/s00411-004-0259-2
@@ -3998,7 +3943,7 @@ Abstract: Several experiments are described that relate to the application of ne
 
 ---
 
-## 364. [Comparative study of chromosome aberration formation in lymphocytes culture under pulsed and continuous neutron irradiation].
+## 359. [Comparative study of chromosome aberration formation in lymphocytes culture under pulsed and continuous neutron irradiation].
 Authors: Pozdyshkina OV, Sevan'kaev AV, Obaturov GM
 Journal: Radiatsionnaia biologiia, radioecologiia (2000)
 Identifiers: PMID 11155330
@@ -4009,7 +3954,7 @@ Abstract: Frequencies of chromosome aberration induced by prolong (continuous) n
 
 ---
 
-## 365. Hyperfast, early cell response to ionizing radiation.
+## 360. Hyperfast, early cell response to ionizing radiation.
 Authors: Ponette V, Le Péchoux C, Deniaud-Alexandre E, Fernet M, Giocanti N, Tourbez H, Favaudon V
 Journal: International journal of radiation biology (2000)
 Identifiers: PMID 10993634; DOI 10.1080/09553000050134465
@@ -4020,7 +3965,7 @@ Abstract: PURPOSE: To determine whether the oscillatory changes of radio-sensiti
 
 ---
 
-## 366. The survival of aerobic and anoxic human glioma and melanoma cells after irradiation at ultrahigh and clinical dose rates.
+## 361. The survival of aerobic and anoxic human glioma and melanoma cells after irradiation at ultrahigh and clinical dose rates.
 Authors: Cygler J, Klassen NV, Ross CK, Bichay TJ, Raaphorst GP
 Journal: Radiation research (1994)
 Identifiers: PMID 7938458
@@ -4031,7 +3976,7 @@ Abstract: This in vitro study was undertaken to determine if ultrahigh dose rate
 
 ---
 
-## 367. [Hypoxic proton radiotherapy of solid Ehrlich tumors with different dose magnitudes].
+## 362. [Hypoxic proton radiotherapy of solid Ehrlich tumors with different dose magnitudes].
 Authors: Kozin SV, Zolotov VA, Ponomareva NA
 Journal: Meditsinskaia radiologiia (1984)
 Identifiers: PMID 6087078
@@ -4042,7 +3987,7 @@ Abstract: The paper is devoted to an experimental evaluation of the efficiency o
 
 ---
 
-## 368. Effects of modifiers of the yield of hydroxyl radicals on the radiosensitivity of mammalian cells at ultrahigh dose rates.
+## 363. Effects of modifiers of the yield of hydroxyl radicals on the radiosensitivity of mammalian cells at ultrahigh dose rates.
 Authors: Michaels HB, Peterson EC, Epp ER
 Journal: Radiation research (1983)
 Identifiers: PMID 6684311
@@ -4053,7 +3998,7 @@ Abstract: Experiments were conducted to investigate the effects of increasing or
 
 ---
 
-## 369. Interaction of nitroimidazole sensitizers and oxygen in the radiosensitization of mammalian cells at ultrahigh dose rates.
+## 364. Interaction of nitroimidazole sensitizers and oxygen in the radiosensitization of mammalian cells at ultrahigh dose rates.
 Authors: Michaels HB, Ling CC, Epp ER, Peterson EC
 Journal: Radiation research (1981)
 Identifiers: PMID 7208811
@@ -4064,7 +4009,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 370. [Therapeutic trials in inoperable carcinoma of the bladder (author's transl)].
+## 365. [Therapeutic trials in inoperable carcinoma of the bladder (author's transl)].
 Authors: Droz JP, Ben Ayed F, Pascal B, Beurton D, Cukier J, Amiel JL
 Journal: Journal d'urologie (1980)
 Identifiers: PMID 6160185
@@ -4075,7 +4020,7 @@ Abstract: The authors report the preliminary results of attempts at treatment us
 
 ---
 
-## 371. Repair of sublethal damage in mammalian cells irradiated at ultrahigh dose rates.
+## 366. Repair of sublethal damage in mammalian cells irradiated at ultrahigh dose rates.
 Authors: Gerweck LE, Epp ER, Michaels HB, Clifton Ling C, Peterson EC
 Journal: Radiation research (1979)
 Identifiers: PMID 424512
@@ -4086,7 +4031,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 372. Oxygen diffusion into mammalian cells following ultrahigh dose rate irradiation and lifetime estimates of oxygen-sensitive species.
+## 367. Oxygen diffusion into mammalian cells following ultrahigh dose rate irradiation and lifetime estimates of oxygen-sensitive species.
 Authors: Ling CC, Michaels HB, Epp ER, Peterson EC
 Journal: Radiation research (1978)
 Identifiers: PMID 734054
@@ -4097,7 +4042,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 373. Oxygen sensitization of CHO cells at ultrahigh dose rates: prelude to oxygen diffusion studies.
+## 368. Oxygen sensitization of CHO cells at ultrahigh dose rates: prelude to oxygen diffusion studies.
 Authors: Michaels HB, Epp ER, Ling CC, Peterson EC
 Journal: Radiation research (1978)
 Identifiers: PMID 569880
@@ -4108,7 +4053,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 374. The effects of ultra-high dose rates on survival and sublethal repair in Chinese-hamster cells.
+## 369. The effects of ultra-high dose rates on survival and sublethal repair in Chinese-hamster cells.
 Authors: Schulz RJ, Nath R, Testa JR
 Journal: International journal of radiation biology and related studies in physics, chemistry, and medicine (1978)
 Identifiers: PMID 304852; DOI 10.1080/09553007714551521
@@ -4119,7 +4064,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 375. Chromosome aberration yields induced in human lymphocytes by 15 MeV electrons given at a conventional dose-rate and in microsecond pulses.
+## 370. Chromosome aberration yields induced in human lymphocytes by 15 MeV electrons given at a conventional dose-rate and in microsecond pulses.
 Authors: Purrott RJ, Reeder EJ
 Journal: International journal of radiation biology and related studies in physics, chemistry, and medicine (1977)
 Identifiers: PMID 300727; DOI 10.1080/09553007714550291
@@ -4130,7 +4075,7 @@ Abstract: Yields of unstable chromosome aberration were analysed in human lympho
 
 ---
 
-## 376. A study of the biological effectiveness of high-energy electrons at ultra-high dose rates using dry eggs of Artemia.
+## 371. A study of the biological effectiveness of high-energy electrons at ultra-high dose rates using dry eggs of Artemia.
 Authors: Iwasaki T, Kato Y, Antoku S
 Journal: Radiation research (1974)
 Identifiers: PMID 10874936
@@ -4141,7 +4086,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 377. [Techniques of radiotherapy in so-called operable carcinoma of the breast].
+## 372. [Techniques of radiotherapy in so-called operable carcinoma of the breast].
 Authors: Pierquin B
 Journal: Revue francaise de gynecologie et d'obstetrique (1973)
 Identifiers: PMID 17474652
@@ -4152,7 +4097,7 @@ Abstract: The techniques of radiotherapy alone in carcinoma of the breast are de
 
 ---
 
-## 378. An equation for predicting the surviving fraction of cells irradiated with single pulses delivered at ultra-high dose rates.
+## 373. An equation for predicting the surviving fraction of cells irradiated with single pulses delivered at ultra-high dose rates.
 Authors: Weiss H
 Journal: Radiation research (1972)
 Identifiers: PMID 5025236
@@ -4163,7 +4108,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 379. Reproductive survival of mammalian cells after irradiation at ultra-high dose-rates: further observations and their importance for radiotherapy.
+## 374. Reproductive survival of mammalian cells after irradiation at ultra-high dose-rates: further observations and their importance for radiotherapy.
 Authors: Berry RJ, Stedeford JB
 Journal: The British journal of radiology (1972)
 Identifiers: PMID 5015264; DOI 10.1259/0007-1285-45-531-171
@@ -4174,7 +4119,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 380. Reproductive survival of mammalian cells after irradiation at ultra-high dose-rates: further observations and their importance for radiotherapy.
+## 375. Reproductive survival of mammalian cells after irradiation at ultra-high dose-rates: further observations and their importance for radiotherapy.
 Authors: Berry RJ, Stedeford JB
 Journal: The British journal of radiology (1971)
 Identifiers: PMID 5090736
@@ -4185,7 +4130,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 381. Response of photobacterium fischeri MAV exposed to an ultra high dose-rate pulsed electron beam.
+## 376. Response of photobacterium fischeri MAV exposed to an ultra high dose-rate pulsed electron beam.
 Authors: Lerch IA
 Journal: Radiation research (1971)
 Identifiers: PMID 5539709
@@ -4196,7 +4141,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 382. The effect of ultra-high dose-rate beta-ray irradiation in aerobic and hypoxic conditions on the survival of diploid yeast.
+## 377. The effect of ultra-high dose-rate beta-ray irradiation in aerobic and hypoxic conditions on the survival of diploid yeast.
 Authors: Kiefer J, Ebert M
 Journal: Biophysik (1970)
 Identifiers: PMID 5435969; DOI 10.1007/BF01189087
@@ -4207,7 +4152,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 383. Survival of mammalian cells exposed to x rays at ultra-high dose-rates.
+## 378. Survival of mammalian cells exposed to x rays at ultra-high dose-rates.
 Authors: Berry RJ, Hall EJ, Forster DW, Storr TH, Goodman MJ
 Journal: The British journal of radiology (1969)
 Identifiers: PMID 4975207; DOI 10.1259/0007-1285-42-494-102
@@ -4218,7 +4163,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 384. Ultra-high dose-rate effects in radiosensitive bacteria.
+## 379. Ultra-high dose-rate effects in radiosensitive bacteria.
 Authors: Phillips TL, Worsnop BR
 Journal: International journal of radiation biology and related studies in physics, chemistry, and medicine (1969)
 Identifiers: PMID 5305081; DOI 10.1080/09553006914551761
@@ -4229,7 +4174,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 385. The repair time of chromosome breaks induced by pulsed x-rays on ultra-high dose-rate.
+## 380. The repair time of chromosome breaks induced by pulsed x-rays on ultra-high dose-rate.
 Authors: Prempree T, Michelsen A, Merz T
 Journal: International journal of radiation biology and related studies in physics, chemistry, and medicine (1969)
 Identifiers: PMID 5307280; DOI 10.1080/09553006914550871

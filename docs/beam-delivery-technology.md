@@ -2,7 +2,7 @@
 
 Accelerators, LINAC conversions, laser-driven and VHEE sources, and beam-delivery hardware for UHDR.
 
-*122 records. Newest first.*
+*126 records. Newest first.*
 
 ---
 
@@ -1879,6 +1879,10 @@ Accelerators, LINAC conversions, laser-driven and VHEE sources, and beam-deliver
 **TL;DR.** The Radiological Research Accelerator Facility has modified a decommissioned Varian Clinac to deliver ultra-high dose rates: operating in 9 MeV electron mode (FLASH mode), samples can be irradiated at a Source-Surface Distance (SSD) of 20 cm at average dose rates of up to 600 Gy/s (3.3 Gy per 0.13 µs pulse, 180 pulses per second). In this mode multiple pulses are required for most irradiations.
 
 
+??? abstract "Summary — AI-generated, curator-reviewed"
+    The Radiological Research Accelerator Facility describes a modified Varian Clinac delivering ultra-high dose rates in two configurations: 9 MeV electron mode (FLASH mode) at up to 600 Gy/s average dose rate with 3.3 Gy per 0.13 µs pulse at 180 Hz, and 6 MV photon mode (SuperFLASH mode) at 0.2–150 Gy per 5 µs pulse at 360 Hz. By modulating pulse repetition rate and source-to-surface distance, the facility can also deliver conventional dose rates below 1 Gy/min for direct FLASH–conventional comparison with the same beam. The system achieves highest dose rates for beams with ~2 cm FWHM and ±10% uniformity over 1 cm diameter, demonstrating an inverse relationship between dose rate and irradiated area. Dicentric chromosome yields are presented as an example application.
+
+
 ??? note "Abstract"
     The Radiological Research Accelerator Facility has modified a decommissioned Varian Clinac to deliver ultra-high dose rates: operating in 9 MeV electron mode (FLASH mode), samples can be irradiated at a Source-Surface Distance (SSD) of 20 cm at average dose rates of up to 600 Gy/s (3.3 Gy per 0.13 µs pulse, 180 pulses per second). In this mode multiple pulses are required for most irradiations. By modulating pulse repetition rate and irradiating at SSD = 171 cm, dose rates below 1 Gy/min can be achieved, allowing comparison of FLASH and conventional irradiations with the same beam. Operating in 6 MV photon mode, with the conversion target removed (SuperFLASH mode), samples are irradiated at higher dose rates (0.2-150 Gy per 5 µs pulse, 360 pulses per second) and most irradiations can be performed with a single very high dose rate pulse. In both modes we have seen the expected inverse relation between dose rate and irradiated area, with the highest dose rates obtained for beams with a FWHM of about 2 cm and ± 10% uniformity over 1 cm diameter. As an example of operation of the ultra-high dose rate FLASH irradiator, we present dose rate dependence of dicentric chromosome yields.
 
@@ -1898,30 +1902,15 @@ Accelerators, LINAC conversions, laser-driven and VHEE sources, and beam-deliver
 **TL;DR.** At the Photo Injector Test facility at DESY in Zeuthen (PITZ), an R&amp;D platform for electron FLASH and very high energy electron radiation therapy and radiation biology is being prepared (FLASHlab@PITZ). The beam parameters available at PITZ are worldwide unique.
 
 
+??? abstract "Summary — AI-generated, curator-reviewed"
+    FLASHlab@PITZ describes an R&amp;D platform under development at DESY for electron FLASH and very high energy electron radiation therapy. The facility will deliver 22 MeV electrons (upgradeable to 250 MeV) in picosecond bunches at MHz repetition rate with peak dose rates up to 10^14 Gy/s and the ability to deliver 10 Gy within picoseconds. Bunch-by-bunch steering enables either micro-beam painting or cumulative dose delivery, with complete tumor treatment possible within 1 millisecond, addressing organ motion concerns.
+
+
 ??? note "Abstract"
     At the Photo Injector Test facility at DESY in Zeuthen (PITZ), an R&amp;D platform for electron FLASH and very high energy electron radiation therapy and radiation biology is being prepared (FLASHlab@PITZ). The beam parameters available at PITZ are worldwide unique. They are based on experiences from 20 + years of developing high brightness beam sources and an ultra-intensive THz light source demonstrator for ps scale electron bunches with up to 5 nC bunch charge at MHz repetition rate in bunch trains of up to 1 ms length, currently 22 MeV (upgrade to 250 MeV planned). Individual bunches can provide peak dose rates up to 1014 Gy/s, and 10 Gy can be delivered within picoseconds. Upon demand, each bunch of the bunch train can be guided to a different transverse location, so that either a &quot;painting&quot; with micro beams (comparable to pencil beam scanning in proton therapy) or a cumulative increase of absorbed dose, using a wide beam distribution, can be realized at the tumor. Full tumor treatment can hence be completed within 1 ms, mitigating organ movement issues. With extremely flexible beam manipulation capabilities, FLASHlab@PITZ will cover the current parameter range of successfully demonstrated FLASH effects and extend the parameter range towards yet unexploited short treatment times and high dose rates. A summary of the plans for FLASHlab@PITZ and the status of its realization will be presented.
 
 
 [PubMed](https://pubmed.ncbi.nlm.nih.gov/36463582/) · [DOI](https://doi.org/10.1016/j.ejmp.2022.10.026)
-
-
----
-
-### Practice-oriented solutions integrating intraoperative electron irradiation and personalized proton therapy for recurrent or unresectable cancers: Proof of concept and potential for dual FLASH effect.
-
-*Calvo FA, Ayestaran A, Serrano J, Cambeiro M, Palma J, Meiriño R et al.* — Frontiers in oncology (2022)  
-
-<span class="badge oa">Open access</span> <span class="badge tag">Beam Delivery &amp; Technology</span> <span class="badge tag">Radiobiology</span> <span class="badge tag">Clinical &amp; Translational</span> <span class="badge tag">Modeling &amp; Mechanisms</span>
-
-
-**TL;DR.** Oligo-recurrent disease has a consolidated evidence of long-term surviving patients due to the use of intense local cancer therapy. The latter combines real-time surgical exploration/resection with high-energy electron beam single dose of irradiation.
-
-
-??? note "Abstract"
-    BACKGROUND: Oligo-recurrent disease has a consolidated evidence of long-term surviving patients due to the use of intense local cancer therapy. The latter combines real-time surgical exploration/resection with high-energy electron beam single dose of irradiation. This results in a very precise radiation dose deposit, which is an essential element of contemporary multidisciplinary individualized oncology. METHODS: Patient candidates to proton therapy were evaluated in Multidisciplinary Tumor Board to consider improved treatment options based on the institutional resources and expertise. Proton therapy was delivered by a synchrotron-based pencil beam scanning technology with energy levels from 70.2 to 228.7 MeV, whereas intraoperative electrons were generated in a miniaturized linear accelerator with dose rates ranging from 22 to 36 Gy/min (at Dmax) and energies from 6 to 12 MeV. RESULTS: In a period of 24 months, 327 patients were treated with proton therapy: 218 were adults, 97 had recurrent cancer, and 54 required re-irradiation. The specific radiation modalities selected in five cases included an integral strategy to optimize the local disease management by the combination of surgery, intraoperative electron boost, and external pencil beam proton therapy as components of the radiotherapy management. Recurrent cancer was present in four cases (cervix, sarcoma, melanoma, and rectum), and one patient had a primary unresectable locally advanced pancreatic adenocarcinoma. In re-irradiated patients (cervix and rectum), a tentative radical total dose was achieved by integrating beams of electrons (ranging from 10- to 20-Gy single dose) and protons (30 to 54-Gy Relative Biological Effectiveness (RBE), in 10-25 fractions). CONCLUSIONS: Individual case solution strategies combining intraoperative electron radiation therapy and proton therapy for patients with oligo-recurrent or unresectable localized cancer are feasible. The potential of this combination can be clinically explored with electron and proton FLASH beams.
-
-
-[PubMed](https://pubmed.ncbi.nlm.nih.gov/36452493/) · [DOI](https://doi.org/10.3389/fonc.2022.1037262) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9703091/)
 
 
 ---
@@ -1936,11 +1925,153 @@ Accelerators, LINAC conversions, laser-driven and VHEE sources, and beam-deliver
 **TL;DR.** In order to translate the FLASH effect in clinical use and to treat deep tumors, Very High Electron Energy irradiations could represent a valid technique. Here, we address the main issues in the design of a VHEE FLASH machine.
 
 
+??? abstract "Summary — AI-generated, curator-reviewed"
+    The paper presents a preliminary design study of a compact C-band linear accelerator system for very high electron energy (VHEE) FLASH radiotherapy. The proposed system aims to deliver ultra-high dose rate with a 3 μs pulse duration, combining a low-energy high-current injector linac with a high-gradient acceleration structure. Simulations using CST, TSTEP, and ASTRA codes predict achievable parameters of 160 MeV maximum energy with 200 mA peak current (600 nC charge per pulse). The work addresses accelerator RF design, beam dynamics, and engineering feasibility for UHDR delivery to deep tumors.
+
+
 ??? note "Abstract"
     PURPOSE: In order to translate the FLASH effect in clinical use and to treat deep tumors, Very High Electron Energy irradiations could represent a valid technique. Here, we address the main issues in the design of a VHEE FLASH machine. We present preliminary results for a compact C-band system aiming to reach a high accelerating gradient and high current necessary to deliver a Ultra High Dose Rate with a beam pulse duration of 3μs. METHODS: The proposed system is composed by low energy high current injector linac followed by a high acceleration gradient structure able to reach 60-160 MeV energy range. To obtain the maximum energy, an energy pulse compressor options is considered. CST code was used to define the specifications RF parameters of the linac. To optimize the accelerated current and therefore the delivered dose, beam dynamics simulations was performed using TSTEP and ASTRA codes. RESULTS: The VHEE parameters Linac suitable to satisfy FLASH criteria were simulated. Preliminary results allow to obtain a maximum energy of 160 MeV, with a peak current of 200 mA, which corresponds to a charge of 600 nC. CONCLUSIONS: A promising preliminary design of VHEE linac for FLASH RT has been performed. Supplementary studies are on going to complete the characterization of the machine and to manufacture and test the RF prototypes.
 
 
 [PubMed](https://pubmed.ncbi.nlm.nih.gov/36427487/) · [DOI](https://doi.org/10.1016/j.ejmp.2022.10.018)
+
+
+---
+
+### Universal and dynamic ridge filter for pencil beam scanning particle therapy: a novel concept for ultra-fast treatment delivery.
+
+*Maradia V, Colizzi I, Meer D, Weber DC, Lomax AJ, Actis O et al.* — Physics in medicine and biology (2022)  
+
+<span class="badge tag">Modeling &amp; Mechanisms</span> <span class="badge tag">Beam Delivery &amp; Technology</span>
+
+
+**TL;DR.** Objective.In pencil beam scanning particle therapy, a short treatment delivery time is paramount for the efficient treatment of moving targets with motion mitigation techniques (such as breath-hold, rescanning, and gating). Energy and spot position change time are limiting factors in reducing treatment time.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    A novel dynamic ridge filter (RF) system for pencil beam scanning proton therapy reduces treatment delivery time by 50% and energy layers by &gt;60% through adaptive Bragg peak broadening. The work emphasizes ultra-fast delivery within 5–10 s breath-hold windows and mentions application to small-animal irradiation with ultra-high dose rates (FLASH), validated by Monte Carlo simulation (TOPAS) and experimental measurement in water at 1 Gy/fraction.
+
+
+??? note "Abstract"
+    Objective.In pencil beam scanning particle therapy, a short treatment delivery time is paramount for the efficient treatment of moving targets with motion mitigation techniques (such as breath-hold, rescanning, and gating). Energy and spot position change time are limiting factors in reducing treatment time. In this study, we designed a universal and dynamic energy modulator (ridge filter, RF) to broaden the Bragg peak, to reduce the number of energies and spots required to cover the target volume, thus lowering the treatment time.Approach. Our RF unit comprises two identical RFs placed just before the isocenter. Both RFs move relative to each other, changing the Bragg peak&#x27;s characteristics dynamically. We simulated different Bragg peak shapes with the RF in Monte Carlo simulation code (TOPAS) and validated them experimentally. We then delivered single-field plans with 1 Gy/fraction to different geometrical targets in water, to measure the dose delivery time using the RF and compare it with the clinical settings.Main results.Aligning the RFs in different positions produces different broadening in the Bragg peak; we achieved a maximum broadening of 2.5 cm. With RF we reduced the number of energies in a field by more than 60%, and the dose delivery time by 50%, for all geometrical targets investigated, without compromising the dose distribution transverse and distal fall-off.Significance. Our novel universal and dynamic RF allows for the adaptation of the Bragg peak broadening for a spot and/or energy layer based on the requirement of dose shaping in the target volume. It significantly reduces the number of energy layers and spots to cover the target volume, and thus the treatment time. This RF design is ideal for ultra-fast treatment delivery within a single breath-hold (5-10 s), efficient delivery of motion mitigation techniques, and small animal irradiation with ultra-high dose rates (FLASH).
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/36279860/) · [DOI](https://doi.org/10.1088/1361-6560/ac9d1f)
+
+
+---
+
+### Evaluation of a conventionally shielded proton treatment room for FLASH radiotherapy.
+
+*Xiao Z, Zhang Y, Speth J, Lee E, Mascia A, Lamba M* — Medical physics (2022)  
+
+<span class="badge oa">Open access</span> <span class="badge tag">Clinical &amp; Translational</span> <span class="badge tag">Physics &amp; Dosimetry</span> <span class="badge tag">Beam Delivery &amp; Technology</span>
+
+
+**TL;DR.** FLASH radiotherapy (FLASH-RT) is the potential for a major breakthrough in cancer care, as preclinical results have shown significantly reduced toxicities to healthy tissues while maintaining excellent tumor control. However, FLASH conditions were not considered in the current proton facilities&#x27; shielding designs.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    A proton therapy facility evaluated the adequacy of conventionally designed shielding for FLASH-rate irradiation using a 250 MeV proton beam. Radiation surveys were performed at multiple gantry angles with and without beam stoppers to characterize ambient doses at ultra-high dose rate. The study concluded that occupational and public doses remained acceptable under a 200-Gy/h workload assumption (25 FLASH beams at 8 Gy per beam), with maximum annual occupational dose of 2.46 mSv/year in the adjacent treatment room.
+
+
+??? note "Abstract"
+    PURPOSE: FLASH radiotherapy (FLASH-RT) is the potential for a major breakthrough in cancer care, as preclinical results have shown significantly reduced toxicities to healthy tissues while maintaining excellent tumor control. However, FLASH conditions were not considered in the current proton facilities&#x27; shielding designs. The purpose of this study is to validate the adequacy of conventionally shielded proton rooms used for FLASH-RT. METHODS: Clinical FLASH irradiations typically take place in a few 100 ms, orders of magnitude shorter than the response time of the wide-energy neutron detector (WENDI-II). The nozzle beam current (representing the dose rate) dependence of the WENDI-II detector response was empirically determined to stabilize with a beam current of ≤10 nA at the measurement point with the highest dose rate. A large, predefined proton transmission FLASH plan (250 MeV, 7 × 20 cm2 , 8 Gy at isocenter) was commissioned as part of a FLASH clinical trial. For purpose of this study, that field was adjusted from 250 to 244 MeV, allowing a lower beam current of 10 nA to provide reliable detector response. Radiation surveys were performed for the proton beams with/without extra beam stopper (30 × 30 × 40-cm3 solid water slabs) at 0°, 90°, 180°, and 270° gantry angles. RESULTS: Ambient doses were recorded at seven different locations. A 170-nA beam current, commonly used for clinical FLASH plans, was chosen to normalize the average ambient dose rate to FLASH conditions. Assuming 200-Gy/h workload (25 FLASH beams, 8 Gy/beam), annual occupational dose at controlled areas was calculated. For all gantry angles, ≤0.4 mSv/year is expected at treatment room door. The highest ambient dose, 2.46 mSv/year, ∼5% of the maximum annual permissible occupational dose, was identified at the isocenter of the adjacent treatment room with 90° gantry. CONCLUSION: These survey results indicate that our conventionally shielded proton rotating gantry rooms result in acceptable occupational and public doses when the transmission FLASH beams delivered at four cardinal gantry angles based on 200-Gy/h workload assumption. These findings support that FLASH clinical trials in our conventionally shielded proton facilities can be safely implemented.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/36114793/) · [DOI](https://doi.org/10.1002/mp.15964) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10091931/)
+
+
+---
+
+### Development of Ultra-High Dose-Rate (FLASH) Particle Therapy.
+
+*Kim MM, Darafsheh A, Schuemann J, Dokic I, Lundh O, Zhao T et al.* — IEEE transactions on radiation and plasma medical sciences (2022)  
+
+<span class="badge oa">Open access</span> <span class="badge tag">Radiobiology</span> <span class="badge tag">Physics &amp; Dosimetry</span> <span class="badge tag">Treatment Planning &amp; Optimization</span> <span class="badge tag">Modeling &amp; Mechanisms</span>
+
+
+**TL;DR.** Research efforts in FLASH radiotherapy have increased at an accelerated pace recently. FLASH radiotherapy involves ultra-high dose rates and has shown to reduce toxicity to normal tissue while maintaining tumor response in pre-clinical studies when compared to conventional dose rate radiotherapy.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    A comprehensive review of ultra-high dose-rate particle therapy across proton, electron, and heavy-ion modalities. The paper summarizes preclinical studies demonstrating normal-tissue sparing with maintained tumor control, describes beam delivery parameters and dosimetry tools specific to each modality, and discusses modeling and treatment planning approaches. The review identifies advantages and disadvantages of each particle type and raises open questions for safe clinical translation of FLASH particle therapy.
+
+
+??? note "Abstract"
+    Research efforts in FLASH radiotherapy have increased at an accelerated pace recently. FLASH radiotherapy involves ultra-high dose rates and has shown to reduce toxicity to normal tissue while maintaining tumor response in pre-clinical studies when compared to conventional dose rate radiotherapy. The goal of this review is to summarize the studies performed to-date with proton, electron, and heavy ion FLASH radiotherapy, with particular emphasis on the physical aspects of each study and the advantages and disadvantages of each modality. Beam delivery parameters, experimental set-up, and the dosimetry tools used are described for each FLASH modality. In addition, modeling efforts and treatment planning for FLASH radiotherapy is discussed along with potential drawbacks when translated into the clinical setting. The final section concludes with further questions that have yet to be answered before safe clinical implementation of FLASH radiotherapy.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/36092270/) · [DOI](https://doi.org/10.1109/trpms.2021.3091406) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9457346/)
+
+
+---
+
+### Monte Carlo optimization of a GRID collimator for preclinical megavoltage ultra-high dose rate spatially-fractionated radiation therapy.
+
+*Clements N, Bazalova-Carter M, Esplen N* — Physics in medicine and biology (2022)  
+
+<span class="badge tag">Modeling &amp; Mechanisms</span> <span class="badge tag">Physics &amp; Dosimetry</span> <span class="badge tag">Radiobiology</span> <span class="badge tag">Beam Delivery &amp; Technology</span>
+
+
+**TL;DR.** Objective. A 2-dimensional pre-clinical SFRT (GRID) collimator was designed for use on the ultra-high dose rate (UHDR) 10 MV ARIEL beamline at TRIUMF.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    Monte Carlo simulations using TOPAS were employed to optimize a two-dimensional GRID collimator for preclinical spatially-fractionated radiation therapy on the 10 MV ultra-high dose rate ARIEL beamline at TRIUMF. The optimization investigated collimator geometry parameters (thickness, focus position, septal width, hole width) to maximize peak-to-valley dose ratio and peak dose rates across 10, 5, and 1 MV photon beams in water phantom. The optimized design (75 mm thickness, 0.8 mm septal and hole widths) achieved a PVDR ≥5 at 0–10 cm depth and mean peak dose rate of 3.06 ± 0.02 Gy/s at 0–1 cm depth at 10 MV, intended to enable radiobiology studies combining ultra-high dose rate and spatial fractionation.
+
+
+??? note "Abstract"
+    Objective. A 2-dimensional pre-clinical SFRT (GRID) collimator was designed for use on the ultra-high dose rate (UHDR) 10 MV ARIEL beamline at TRIUMF. TOPAS Monte Carlo simulations were used to determine optimal collimator geometry with respect to various dosimetric quantities.Approach. The GRID-averaged peak-to-valley dose ratio (PVDR) and mean dose rate of the peaks were investigated with the intent of maximizing both values in a given design. The effects of collimator thickness, focus position, septal width, and hole width on these metrics were found by testing a range of values for each parameter on a cylindrical GRID collimator. For each tested collimator geometry, photon beams with energies of 10, 5, and 1 MV were transported through the collimator and dose rates were calculated at various depths in a water phantom located 1.0 cm from the collimator exit.Main results. In our optimization, hole width proved to be the only collimator parameter which increased both PVDR and peak dose rates. From the optimization results, it was determined that our optimized design would be one which achieves the maximum dose rate for a PVDR≥5at 10 MV. Ultimately, this was achieved using a collimator with a thickness of 75 mm, 0.8 mm septal and hole widths, and a focus position matched to the beam divergence. This optimized collimator maintained the PVDR of 5 in the phantom between water depths of 0-10 cm at 10 MV and had a mean peak dose rate of3.06±0.02Gys-1at 0-1 cm depth.Significance. We have investigated the impact of various GRID-collimator design parameters on the dose rate and spatial fractionation of 10, 5, and 1 MV photon beams. The optimized collimator design for the 10 MV ultra-high dose rate photon beam could become a useful tool for radiobiology studies synergizing the effects of ultra-high dose rate (FLASH) delivery and spatial fractionation.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/35998651/) · [DOI](https://doi.org/10.1088/1361-6560/ac8c1a)
+
+
+---
+
+### Bayesian optimization to design a novel x-ray shaping device.
+
+*Whelan B, Trovati S, Wang J, Fahrig R, Maxim PG, Hanuka A et al.* — Medical physics (2022)  
+
+<span class="badge tag">Modeling &amp; Mechanisms</span> <span class="badge tag">Beam Delivery &amp; Technology</span> <span class="badge tag">Treatment Planning &amp; Optimization</span> <span class="badge tag">Radiobiology</span>
+
+
+**TL;DR.** In radiation therapy, x-ray dose must be precisely sculpted to the tumor, while simultaneously avoiding surrounding organs at risk. This requires modulation of x-ray intensity in space and/or time.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    This paper presents SPHINX, a novel all-electronic x-ray collimation device using a spatially distributed bremsstrahlung target and magnetic beam scanning to generate multiple x-ray beamlets. Monte Carlo simulation in TOPAS coupled with Bayesian optimization was used to design collimator geometries for beamlet widths of 5, 7, and 10 mm². Optimized designs achieved dose rates of 3574, 6351, and 10,015 Gy/C respectively. Simulations demonstrated potential delivery of intensity-modulated fields in 0.9 to 10.6 seconds, with authors proposing SPHINX as a candidate for megavoltage FLASH radiotherapy in humans.
+
+
+??? note "Abstract"
+    PURPOSE: In radiation therapy, x-ray dose must be precisely sculpted to the tumor, while simultaneously avoiding surrounding organs at risk. This requires modulation of x-ray intensity in space and/or time. Typically, this is achieved using a multi leaf collimator (MLC)-a complex mechatronic device comprising over one hundred individually powered tungsten &#x27;leaves&#x27; that move in or out of the radiation field as required. Here, an all-electronic x-ray collimation concept with no moving parts is presented, termed &quot;SPHINX&quot;: Scanning Pencil-beam High-speed Intensity-modulated X-ray source. SPHINX utilizes a spatially distributed bremsstrahlung target and collimator array in conjunction with magnetic scanning of a high energy electron beam to generate a plurality of small x-ray &quot;beamlets.&quot; METHODS: A simulation framework was developed in Topas Monte Carlo incorporating a phase space electron source, transport through user defined magnetic fields, bremsstrahlung x-ray production, transport through a SPHINX collimator, and dose in water. This framework was completely parametric, meaning a simulation could be built and run for any supplied geometric parameters. This functionality was coupled with Bayesian optimization to find the best parameter set based on an objective function which included terms to maximize dose rate for a user defined beamlet width while constraining inter-channel cross talk and electron contamination. Designs for beamlet widths of 5, 7, and 10 mm2 were generated. Each optimization was run for 300 iterations and took approximately 40 h on a 24-core computer. For the optimized 7-mm model, a simulation of all beamlets in water was carried out including a linear scanning magnet calibration simulation. Finally, a back-of-envelope dose rate formalism was developed and used to estimate dose rate under various conditions. RESULTS: The optimized 5-, 7-, and 10-mm models had beamlet widths of 5.1 , 7.2 , and 10.1 mm2 and dose rates of 3574, 6351, and 10 015 Gy/C, respectively. The reduction in dose rate for smaller beamlet widths is a result of both increased collimation and source occlusion. For the simulation of all beamlets in water, the scanning magnet calibration reduced the offset between the collimator channels and beam centroids from 2.9 ±1.9 mm to 0.01 ±0.03 mm. A slight reduction in dose rate of approximately 2% per degree of scanning angle was observed. Based on a back-of-envelope dose rate formalism, SPHINX in conjunction with next-generation linear accelerators has the potential to achieve substantially higher dose rates than conventional MLC-based delivery, with delivery of an intensity modulated 100 × 100 mm2 field achievable in 0.9 to 10.6 s depending on the beamlet widths used. CONCLUSIONS: Bayesian optimization was coupled with Monte Carlo modeling to generate SPHINX geometries for various beamlet widths. A complete Monte Carlo simulation for one of these designs was developed, including electron beam transport of all beamlets through scanning magnets, x-ray production and collimation, and dose in water. These results demonstrate that SPHINX is a promising candidate for sculpting radiation dose with no moving parts, and has the potential to vastly improve both the speed and robustness of radiotherapy delivery. A multi-beam SPHINX system may be a candidate for delivering magavoltage FLASH RT in humans.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/35904020/) · [DOI](https://doi.org/10.1002/mp.15887)
+
+
+---
+
+### Optimization of FLASH proton beams using a track-repeating algorithm.
+
+*Wang Q, Titt U, Mohan R, Guan F, Zhao Y, Yang M et al.* — Medical physics (2022)  
+
+<span class="badge tag">Modeling &amp; Mechanisms</span> <span class="badge tag">Radiobiology</span> <span class="badge tag">Clinical &amp; Translational</span> <span class="badge tag">Beam Delivery &amp; Technology</span>
+
+
+**TL;DR.** Radiation with high dose rate (FLASH) has shown to reduce toxicities to normal tissues around the target and maintain tumor control with the same amount of dose compared to conventional radiation. This phenomenon has been widely studied in electron therapy, which is often used for shallow tumor treatment.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    The authors developed a track-repeating algorithm and fast dose calculator to optimize passive-scattering proton beam design for FLASH delivery. Two proton energies (87.0 and 159.5 MeV) were modeled with varying ridge filters, scatterers, and collimators to produce spread-out Bragg peaks (8.5–39.0 mm modulation) and specified lateral beam widths (11.0–20.5 mm). Optimized beams achieved dose rates exceeding 40 Gy/s on the central axis across most depths except at the distal end of the depth-dose profile.
+
+
+??? note "Abstract"
+    BACKGROUND: Radiation with high dose rate (FLASH) has shown to reduce toxicities to normal tissues around the target and maintain tumor control with the same amount of dose compared to conventional radiation. This phenomenon has been widely studied in electron therapy, which is often used for shallow tumor treatment. Proton therapy is considered a more suitable treatment modality for deep-seated tumors. The feasibility of FLASH proton therapy has recently been demonstrated by a series of pre- and clinical trials. One of the challenges is to efficiently generate wide enough dose distributions in both lateral and longitudinal directions to cover the entire tumor volume. The goal of this paper is to introduce a set of automatic FLASH proton beam optimization algorithms developed recently. PURPOSE: To develop a fast and efficient optimizer for the design of a passive scattering proton FLASH radiotherapy delivery at The University of Texas MD Anderson Proton Therapy Center, based on the fast dose calculator (FDC). METHODS: A track-repeating algorithm, FDC, was validated versus Geant4 simulations and applied to calculate dose distributions in various beamline setups. The design of the components was optimized to deliver homogeneous fields with well-defined diameters between 11.0 and 20.5 mm, as well as a spread-out Bragg peak (SOBP) with modulations between 8.5 and 39.0 mm. A ridge filter, a high-Z material scatterer, and a collimator with range compensator were inserted in the beam path, and their shapes and sizes were optimized to spread out the Bragg peak, widen the beam, and reduce the penumbra. The optimizer was developed and tested using two proton energies (87.0 and 159.5 MeV) in a variety of beamline arrangements. Dose rates of the optimized beams were estimated by scaling their doses to those of unmodified beams. RESULTS: The optimized 87.0-MeV beams, with a distance from the beam pipe window to the phantom surface (window-to-surface distance \[WSD\]) of 550 mm, produced an 8.5-mm-wide SOBP (proximal 90% to distal 90% of the maximum dose); 14.5, 12.0, and 11.0-mm lateral widths at the 50%, 80%, and 90% dose location, respectively; and a 2.5-mm penumbra from 80% to 20% in the lateral profile. The 159.5-MeV beam had an SOBP of 39.0 mm and lateral widths of 20.5, 15.0, and 12.5 mm at 50%, 80%, and 90% dose location, respectively, when the WSD was 550 mm. Wider lateral widths were obtained with increased WSD. The SOBP modulations changed when the ridge filters with different characteristics were inserted. Dose rates on the beam central axis for all optimized beams (other than the 87.0-MeV beam with 2000-mm WSD) were above that needed for the FLASH effect threshold (40 Gy/s) except at the very end of the depth dose profile scaling with a dose rate of 1400 Gy/s at the Bragg peak in the unmodified beams. The optimizer was able to instantly design the individual beamline components for each of the beamline setups, without the need of time intensive iterative simulations. CONCLUSION: An efficient system, consisting of an optimizer and an FDC have been developed and validated in a variety of beamline setups, comprising two proton energies, several WSDs, and SOBPs. The set of automatic optimization algorithms produces beam shaping element designs efficiently and with excellent quality.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/35900902/) · [DOI](https://doi.org/10.1002/mp.15849)
 
 
 ---
@@ -1953,6 +2084,10 @@ Accelerators, LINAC conversions, laser-driven and VHEE sources, and beam-deliver
 
 
 **TL;DR.** Higher dose rates, a trend for radiotherapy machines, can be beneficial in shortening treatment times for radiosurgery and mitigating the effects of motion. Recently, even higher doses (e.g., 100 times greater) have become targeted because of their potential to generate the FLASH effect (FE).
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    This review examines ultra-high dose rate (UHDR) radiation production and delivery systems developed to enable exploration and clinical application of the FLASH effect. The authors survey existing and emerging accelerator technologies—linacs, cyclotrons, synchrotrons, synchrocyclotrons, and laser accelerators—and discuss their capacity to meet UHDR requirements. The paper addresses beam production mechanisms, delivery approaches, and required advances in beam diagnostics and dose control systems necessary for preclinical and clinical UHDR treatments.
 
 
 ??? note "Abstract"
@@ -1974,6 +2109,10 @@ Accelerators, LINAC conversions, laser-driven and VHEE sources, and beam-deliver
 **TL;DR.** Microbeam and x-ray FLASH radiation therapy are innovative concepts that promise reduced normal tissue toxicity in radiation oncology without compromising tumor control. However, currently only large third-generation synchrotrons deliver acceptable x-ray beam qualities and there is a need for compact, hospital-based radiation sources to facilitate clinical translation of these novel treatment stra…
 
 
+??? abstract "Summary — AI-generated, curator-reviewed"
+    This paper describes the design and thermal analysis of a line-focus x-ray tube prototype intended to deliver ultra-high dose rates exceeding 100 Gy/s from a compact, hospital-based source for microbeam radiotherapy and FLASH treatments. The authors used Monte Carlo simulations and finite element analysis to investigate heat management across different focal spot widths, comparing thermal performance to commercial x-ray tubes and identifying active cooling requirements for the target shaft and vacuum chamber housing to sustain high power densities at the focal spot.
+
+
 ??? note "Abstract"
     BACKGROUND: Microbeam and x-ray FLASH radiation therapy are innovative concepts that promise reduced normal tissue toxicity in radiation oncology without compromising tumor control. However, currently only large third-generation synchrotrons deliver acceptable x-ray beam qualities and there is a need for compact, hospital-based radiation sources to facilitate clinical translation of these novel treatment strategies. PURPOSE: We are currently setting up the first prototype of a line-focus x-ray tube (LFxT), a promising technology that may deliver ultra-high dose rates (UHDRs) of more than 100 Gy/s from a table-top source. The operation of the source in the heat capacity limit allows very high dose rates with micrometer-sized focal spot widths. Here, we investigate concepts of effective heat management for the LFxT, a prerequisite for the performance of the source. METHODS: For different focal spot widths, we investigated the temperature increase numerically with Monte Carlo simulations and finite element analysis (FEA). We benchmarked the temperature and thermal stresses at the focal spot against a commercial x-ray tube with similar power characteristics. We assessed thermal loads at the vacuum chamber housing caused by scattering electrons in Monte Carlo simulations and FEA. Further, we discuss active cooling strategies and present a design of the rotating target. RESULTS: Conventional focal spot widths led to a temperature increase dominated by heat conduction, while very narrow focal spots led to a temperature increase dominated by the heat capacity of the target material. Due to operation in the heat capacity limit, the temperature increase at the focal spot was lower than for the investigated commercial x-ray tube. Hence, the thermal stress at the focal spot of the LFxT was considered uncritical. The target shaft and the vacuum chamber housing require active cooling to withstand the high heat loads. CONCLUSIONS: The heat capacity limit allows very high power densities at the focal spot of the LFxT and thus facilitates very high dose rates. Numerical simulations demonstrated that the heat load imparted by scattering electrons requires active cooling.
 
@@ -1993,6 +2132,10 @@ Accelerators, LINAC conversions, laser-driven and VHEE sources, and beam-deliver
 **TL;DR.** To develop a bremsstrahlung target and megavoltage (MV) x-ray irradiation platform for ultrahigh dose-rate (UHDR) irradiation of small-animals on the Advanced Rare Isotope Laboratory (ARIEL) electron linac (e-linac) at TRIUMF. APPROACH: An electron-to-photon converter design for UHDR radiotherapy (RT) was centered around optimization of a tantalum-aluminum (Ta-Al) explosion-bonded target.
 
 
+??? abstract "Summary — AI-generated, curator-reviewed"
+    This paper describes design optimization of a bremsstrahlung target system for ultra-high dose rate x-ray delivery using the ARIEL electron linac at TRIUMF. Monte Carlo simulations (EGSnrc and FLUKA) and finite-element thermo-mechanical analysis were used to optimize a tantalum-aluminum explosion-bonded target for 8–10 MeV electron beams. The system achieved surface dose rates up to 128 Gy/s (85 Gy/s at 1 cm depth) with a 1 mm Ta target, 1×1 cm² field, and standard collimation, or &gt;600 Gy/s without collimation at shorter source-to-surface distance. Target thermal and mechanical integrity were confirmed for a 5-year operational lifetime.
+
+
 ??? note "Abstract"
     OBJECTIVE: To develop a bremsstrahlung target and megavoltage (MV) x-ray irradiation platform for ultrahigh dose-rate (UHDR) irradiation of small-animals on the Advanced Rare Isotope Laboratory (ARIEL) electron linac (e-linac) at TRIUMF. APPROACH: An electron-to-photon converter design for UHDR radiotherapy (RT) was centered around optimization of a tantalum-aluminum (Ta-Al) explosion-bonded target. Energy deposition within a homogeneous water-phantom and the target itself were evaluated using EGSnrc and FLUKA MC codes, respectively, for various target thicknesses (0.5-1.5 mm), beam energies (Ee-= 8, 10 MeV) and electron (Gaussian) beam sizes (2σ= 2-10 mm). Depth dose-rates in a 3D-printed mouse phantom were also calculated to infer the compatibility of the 10 MV dose distributions for FLASH-RT in small-animal models. Coupled thermo-mechanical FEA simulations in ANSYS were subsequently used to inform the stress-strain conditions and fatigue life of the target assembly. MAIN RESULTS: Dose-rates of up to 128 Gy s-1at the phantom surface, or 85 Gy s-1at 1 cm depth, were obtained for a 1 × 1 cm2field size, 1 mm thick Ta target and 7.5 cm source-to-surface distance using the FLASH-mode beam (Ee-= 10 MeV, 2σ= 5 mm,P = 1 kW); furthermore, removal of the collimation assembly and using a shorter (3.5 cm) SSD afforded dose-rates &gt;600 Gy s-1, albeit at the expense of field conformality. Target temperatures were maintained below the tantalum, aluminum and cooling-water thresholds of 2000 °C, 300 °C and 100 °C, respectively, while the aluminum strain behavior remained everywhere elastic and helped ensure   the converter survives its prescribed 5 yr operational lifetime. SIGNIFICANCE: Effective design iteration, target cooling and failure mitigation have culminated in a robust target compatible with intensive transient (FLASH) and steady-state (diagnostic) applications. The ARIEL UHDR photon source will facilitate FLASH-RT experiments concerned with sub-second, pulsed or continuous beam irradiations at dose rates in excess of 40 Gy s-1.
 
@@ -2002,40 +2145,25 @@ Accelerators, LINAC conversions, laser-driven and VHEE sources, and beam-deliver
 
 ---
 
-### Quantifying the DNA-damaging Effects of FLASH Irradiation With Plasmid DNA.
+### Development, Monte Carlo simulations and experimental evaluation of a 3D range-modulator for a complex target in scanned proton therapy.
 
-*Perstin A, Poirier Y, Sawant A, Tambasco M* — International journal of radiation oncology, biology, physics (2022)  
+*Simeonov Y, Weber U, Schuy C, Engenhart-Cabillic R, Penchev P, Flatten V et al.* — Biomedical physics &amp; engineering express (2022)  
 
-<span class="badge tag">Beam Delivery &amp; Technology</span> <span class="badge tag">Radiobiology</span>
-
-
-**TL;DR.** To investigate a plasmid DNA nicking assay approach for isolating and quantifying the DNA-damaging effects of ultrahigh-dose-rate (ie, FLASH) irradiation relative to conventional dose-rate irradiation. METHODS AND MATERIALS: We constructed and irradiated phantoms containing plasmid DNA to nominal doses of 20 Gy and 30 Gy using 16 MeV electrons at conventional (0.167 Gy/s) and FLASH (46.6 Gy/s and …
+<span class="badge tag">Modeling &amp; Mechanisms</span> <span class="badge tag">Radiobiology</span> <span class="badge tag">Physics &amp; Dosimetry</span> <span class="badge tag">Treatment Planning &amp; Optimization</span>
 
 
-??? note "Abstract"
-    PURPOSE: To investigate a plasmid DNA nicking assay approach for isolating and quantifying the DNA-damaging effects of ultrahigh-dose-rate (ie, FLASH) irradiation relative to conventional dose-rate irradiation. METHODS AND MATERIALS: We constructed and irradiated phantoms containing plasmid DNA to nominal doses of 20 Gy and 30 Gy using 16 MeV electrons at conventional (0.167 Gy/s) and FLASH (46.6 Gy/s and 93.2 Gy/s) dose rates. We delivered conventional dose rates using a standard clinical Varian iX linear accelerator and FLASH dose rates (FDRs) using a modified Varian 21EX C-series linear accelerator. We ran the irradiated DNA and controls (0 Gy) through an agarose gel electrophoresis procedure that sorted and localized the DNA into bands associated with single strand breaks (SSBs), double strand breaks (DSBs), and undamaged DNA. We quantitatively analyzed the gel images to compute the relative yields of SSBs and DSBs and applied a mathematical model of plasmid DNA damage as a function of dose to compute the relative biological effectiveness (RBE) of SSB and DSB (RBESSB and RBEDSB) damage for a given endpoint and FDR. RESULTS: Both RBESSB and RBEDSB were less than unity with the FDR irradiations, indicating FLASH sparing. With regard to the more deleterious DNA DSB damage, the DSB RBEs of FLASH beams at dose rates of 46.6 Gy/s and 93.2 Gy/s relative to the conventional 16 MeV beam dose rate were 0.54 ± 0.15 and 0.55 ± 0.17, respectively. CONCLUSIONS: This study demonstrated the feasibility of using a DNA-based phantom to isolate and assess the FLASH sparing effect on DNA. We also found that FLASH irradiation causes less damage to DNA compared with a conventional dose rate. This result supports the notion that the protective effect of FLASH irradiation occurs at least partially via fundamental biochemical processes.
+**TL;DR.** The purpose of this work was to develop and manufacture a 3D range-modulator (3D RM) for a complex target contour for scanned proton therapy. The 3D RM is considered to be a viable technique for the very fast dose application in patient-specific tumors with only one fixed energy.
 
 
-[PubMed](https://pubmed.ncbi.nlm.nih.gov/35124135/) · [DOI](https://doi.org/10.1016/j.ijrobp.2022.01.049)
-
-
----
-
-### Technical note: Validation of an ultrahigh dose rate pulsed electron beam monitoring system using a current transformer for FLASH preclinical studies.
-
-*Gonçalves Jorge P, Grilj V, Bourhis J, Vozenin MC, Germond JF, Bochud F et al.* — Medical physics (2022)  
-
-<span class="badge oa">Open access</span> <span class="badge tag">Beam Delivery &amp; Technology</span> <span class="badge tag">Physics &amp; Dosimetry</span> <span class="badge tag">Clinical &amp; Translational</span>
-
-
-**TL;DR.** The Oriatron eRT6 is a linear accelerator (linac) used in FLASH preclinical studies able to reach dose rates ranging from conventional (CONV) up to ultrahigh (UHDR). This work describes the implementation of commercially available beam current transformers (BCTs) as online monitoring tools compatible with CONV and UHDR irradiations for preclinical FLASH studies.
+??? abstract "Summary — AI-generated, curator-reviewed"
+    This work describes development and validation of a 3D range-modulator for scanned proton therapy, designed to deliver dose to complex target contours using a single fixed beam energy. Monte Carlo simulations were performed to characterize the modulating properties and resulting dose distribution, with validation against measurements at the Marburg Ion-Beam Therapy Centre. The authors report homogeneous dose distributions with conformity to target edges and claim applicability to FLASH treatment with very short irradiation times.
 
 
 ??? note "Abstract"
-    PURPOSE: The Oriatron eRT6 is a linear accelerator (linac) used in FLASH preclinical studies able to reach dose rates ranging from conventional (CONV) up to ultrahigh (UHDR). This work describes the implementation of commercially available beam current transformers (BCTs) as online monitoring tools compatible with CONV and UHDR irradiations for preclinical FLASH studies. METHODS: Two BCTs were used to measure the output of the Oriatron eRT6 linac. First, the correspondence between the set nominal beam parameters and those measured by the BCTs was checked. Then, we established the relationship between the total exit charge (measured by BCTs) and the absorbed dose to water. The influence of the pulse width (PW) and the pulse repetition frequency (PRF) at UHDR was characterized, as well as the short- and long-term stabilities of the relationship between the exit charge and the dose at CONV and UHDR. RESULTS: The BCTs were able to determine consistently the number of pulses, PW, and PRF. For fixed PW and pulse height, the exit charge measured from BCTs was correlated with the dose, and linear relationships were found with uncertainties of 0.5 % and 3 % in CONV and UHDR mode, respectively. Short- and long-term stabilities of the dose-to-charge ratio were below 1.6 %. CONCLUSIONS: We implemented commercially available BCTs and demonstrated their ability to act as online beam monitoring systems to support FLASH preclinical studies with CONV and UHDR irradiations. The implemented BCTs support dosimetric measurements, highlight variations among multiple measurements in a row, enable monitoring of the physics parameters used for irradiation, and are an important step for the safety of the clinical translation of FLASH radiation therapy.
+    The purpose of this work was to develop and manufacture a 3D range-modulator (3D RM) for a complex target contour for scanned proton therapy. The 3D RM is considered to be a viable technique for the very fast dose application in patient-specific tumors with only one fixed energy. The RM was developed based on a tumor from a patient CT and manufactured with high-quality 3D printing techniques with both polymer resin and aluminum. Monte Carlo simulations were utilized to investigate its modulating properties and the resulting dose distribution. Additionally, the simulation results were validated with measurements at the Marburg Ion-Beam Therapy Centre. For this purpose, a previously developed water phantom was used to conduct fast, automated high-resolution dose measurements. The results show a very good agreement between simulations and measurements and indicate that highly homogeneous dose distributions are possible. The delivered dose is conformed to the distal as well as to the proximal edge of the target. The 3D range-modulator concept combines a high degree of dose homogeneity and conformity, comparable to standard IMPT with very short irradiation times, promising clinically applicable dose distributions for lung and/or FLASH treatment, comparable and competitive to those from conventional irradiation techniques.
 
 
-[PubMed](https://pubmed.ncbi.nlm.nih.gov/35066878/) · [DOI](https://doi.org/10.1002/mp.15474) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9303205/)
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/35226887/) · [DOI](https://doi.org/10.1088/2057-1976/ac5937)
 
 
 ---
