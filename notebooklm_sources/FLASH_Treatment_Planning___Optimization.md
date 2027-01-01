@@ -1,11 +1,44 @@
 # FLASH Radiotherapy Literature — Treatment Planning & Optimization
-AAPM BESC FLASH Working Group. Corpus generated 2026-12-02. 102 papers.
+AAPM BESC FLASH Working Group. Corpus generated 2027-01-01. 110 papers.
 
 Each entry below is one peer-reviewed publication: title, authors, journal/year, identifiers, and the authors' abstract.
 
 ---
 
-## 1. In silicofeasibility and robustness evaluation of a single-spot proton Bragg peak FLASH platform for small-animal irradiation using a generalised 3D-printed bolus.
+## 1. Initial beam energy and target volume dependency of spread-out Bragg peak FLASH proton therapy on treatment plan quality and achievable dose rates for brain targets.
+Authors: Lövgren N, Nilsson R, Traneus E, Petersson K
+Journal: Physics and imaging in radiation oncology (2027)
+Identifiers: PMID 43260808; DOI 10.1016/j.phro.2026.101162; PMC PMC13922634 (open access)
+URL: https://pubmed.ncbi.nlm.nih.gov/43260808/
+Category: Treatment Planning & Optimization | Tags: Treatment Planning & Optimization, Beam Delivery & Technology
+
+Abstract: BACKGROUND AND PURPOSE: Spread-out Bragg peak FLASH proton therapy (FLASH-PT) is delivered using mono-energetic protons at maximum initial beam energy with static energy degraders and compensators. Compared with intensity modulated proton therapy (IMPT), FLASH-PT has shown inferior treatment plan quality and higher organ of interest (OOI) doses. This study investigated the impact of initial beam energy and target volume on FLASH-PT plan quality and achievable dose rates. MATERIALS AND METHODS: FLASH-PT plans using maximum (FLASH Max) and reduced (FLASH Non-max) initial beam energies, and IMPT plans, were generated for 10 brain patients (median volume: 36.7 cm3) prescribed 30 Gy in three fractions. Each Non-max plan used a patient- and plan-specific energy. Non-max dose rates were evaluated under three beam delivery scenarios: an operational research beamline, a modified clinical beamline with momentum cooling, and an idealised variable-energy cyclotron. RESULTS: FLASH Non-max achieved IMPT-equivalent target coverage and improved OOI sparing relative to FLASH Max, although OOI doses remained higher than those achieved with IMPT. FLASH Max plans achieved average dose rate (ADR) and 90th percentile dose rates ≥ 40 Gy/s (for doses ≥ 2 Gy). FLASH Non-max achieved this only in the idealised variable-energy cyclotron scenario. Maximum ADR depended on target volume, with an exploratory threshold of 32.0 cm3 for predicting ADR ≥ 40 Gy/s. CONCLUSIONS: For this brain cohort, lowering the initial beam energy improved FLASH-PT plan quality but did not eliminate excess OOI dose relative to IMPT. Maximum dose rates remained strongly dependent on target volume and beam delivery technology.
+
+---
+
+## 2. Validation, application and evaluation of a fast MC-based treatment planning system for VHEE-RT.
+Authors: Plana Herranz M, Lysakovski P, Osburg AP, Karle C, Magro G, Debus J, Tessonnier T, Mairani A
+Journal: Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB) (2026)
+Identifiers: PMID 43258202; DOI 10.1016/j.ejmp.2026.107345
+URL: https://pubmed.ncbi.nlm.nih.gov/43258202/
+Category: Treatment Planning & Optimization | Tags: Beam Delivery & Technology, Modeling & Mechanisms, Physics & Dosimetry, Treatment Planning & Optimization, Radiobiology
+
+Abstract: BACKGROUND: Very-high-energy electrons (VHEEs) are re-emerging as a radiotherapy modality for deep-seated tumors, offering increased penetration, reduced sensitivity to heterogeneities, and potential for FLASH with compact linacs. However, validation and treatment planning studies are required to assess their advantages over established radiotherapy (RT) techniques. PURPOSE: This work validates the fast Monte Carlo dose engine, MonteRay (MR), for VHEE-RT application, and employs a MR-based treatment planning system (TPS) to compare VHEE plans against clinical proton therapy (PT) standards. METHODS: MR predictions were benchmarked against FLUKA simulations and published experimental data for 50-200 MeV beams in both homogeneous and heterogeneous geometries. VHEE-RT plans were generated using a fixed seven-field coplanar setup and optimized with MR's TPS for lung, prostate, high-grade glioma and two pediatric brain cases. These were compared to reference PT plans. RESULTS: MR reproduced reference depth-dose distributions and lateral profiles from FLUKA within 3.3 % and agreed with experimental data within 3.5 %. For the heterogeneous slab and anthropomorphic geometries, local gamma passing rates compared to FLUKA exceeded 99.0 % using 2 %/2mm and 3 %/2mm criteria, respectively. With similar target coverage, VHEE plans exhibited a broader low-dose bath and higher integral dose in organs at risk compared to PT plans. Both pediatric brain cases showcased better sparing of critical structures including brainstem, optic chiasm or spinal cord. CONCLUSIONS: MR has demonstrated high dosimetric accuracy across a range of VHEE beam energies and geometries. While the TPS study suggests that PT achieves overall superior dose distributions, VHEE-RT can offer patient-specific advantages. MR's speed and accuracy position the engine as a suitable candidate for clinical support.
+
+---
+
+## 3. A new ridge filter design method for PBS-IMPT.
+Authors: Sheng H, Zhang G
+Journal: Frontiers in oncology (2026)
+Identifiers: PMID 43156621; DOI 10.3389/fonc.2026.1939160; PMC PMC13844435 (open access)
+URL: https://pubmed.ncbi.nlm.nih.gov/43156621/
+Category: Treatment Planning & Optimization | Tags: Treatment Planning & Optimization, Modeling & Mechanisms
+
+Abstract: BACKGROUND: Adopting the new ridge filter (RF) design method enables the use of a single proton beam energy to achieve plan quality comparable to IMPT while reducing treatment time. PURPOSE: The study enhances the RF design, significantly improving its dose modulation capability and further demonstrates the ability to complete more complex plan. METHODS: A PTV-based optimization method (Monte Carlo calculation + IPOPT solver) was used to first create a standard IMPT plan as reference. RF hexagon was then assembled based on the optimized spot weights according to the new design method. The dose distribution through the RF was compared with that of the reference plan and previous design to validate the new design. The study also evaluated the modulation capability of RF in a simultaneous integrated boost (SIB) plan and analyzed relevant FLASH parameters (DADR, total treatment duration). RESULTS: For both the standard IMPT plan and the simultaneous boost plan, the dose distribution through RF hexagon was highly comparable to the reference, with gamma passing rates exceeding 97%. Compared to RF square, the RF hexagon shows a closer similarity to the reference. The entire PTV and ~85% of the oar volume received DADRs higher than 40 Gy/s when the beam intensity reached 1.0 × 1010 protons/s. When the beam intensity surpassed 5×1011 protons/s, the total treatment time was reduced to less than 2.66 second. CONCLUSION: Compare to square RF, the new RF design improve its dose modulation capability at single spot. Furthermore, the RF's performance in the simultaneous boost plan confirms that the new design exhibits modulation capability for more complex dose distributions (versus single-target dose plan).
+
+---
+
+## 4. In silicofeasibility and robustness evaluation of a single-spot proton Bragg peak FLASH platform for small-animal irradiation using a generalised 3D-printed bolus.
 Authors: de Koster RJC, Gunawan JP, Barazzuol L, van Goethem MJ, Coppes RP, Gerbershagen A, Both S
 Journal: Physics in medicine and biology (2026)
 Identifiers: PMID 43063603; DOI 10.1088/1361-6560/aec530
@@ -16,7 +49,7 @@ Abstract: Objective.FLASH radiotherapy has shown potential to reduce normal tiss
 
 ---
 
-## 2. Dynamic range modulation via integrated universal range shifter and ridge filter: enabling simplified delivery for FLASH-enabled IMPT.
+## 5. Dynamic range modulation via integrated universal range shifter and ridge filter: enabling simplified delivery for FLASH-enabled IMPT.
 Authors: Wang H, Quan H, Pang B, Zhang Q, Xie Q, Tan P, Liu X, Lin Q et al.
 Journal: Physics in medicine and biology (2026)
 Identifiers: PMID 43008392; DOI 10.1088/1361-6560/aec05f
@@ -27,7 +60,7 @@ Abstract: Objective. In proton FLASH therapy, using a transmission beam (TB) wit
 
 ---
 
-## 3. A prototype system for fast clinical treatment with carbon ions using a 3D range modulator.
+## 6. A prototype system for fast clinical treatment with carbon ions using a 3D range modulator.
 Authors: Nguyen HH, Alot HE, Boscolo D, Charuchinda W, Simeonov Y, Schuy C, Baumann KS, Volz L et al.
 Journal: Zeitschrift fur medizinische Physik (2026)
 Identifiers: PMID 42982689; DOI 10.1016/j.zemedi.2026.10.005
@@ -38,7 +71,7 @@ Abstract: BACKGROUND: Carbon-ion radiotherapy provides highly conformal dose dis
 
 ---
 
-## 4. Novel Bragg peak FLASH radiotherapy: treatment of base-of-skull tumors within existing clinical guidelines.
+## 7. Novel Bragg peak FLASH radiotherapy: treatment of base-of-skull tumors within existing clinical guidelines.
 Authors: Pennock M, Selvaraj B, Cheng C, Kyler A, Lin H, Hasan S, Chhabra A, Choi JI et al.
 Journal: Frontiers in oncology (2026)
 Identifiers: PMID 42761104; DOI 10.3389/fonc.2026.1909184; PMC PMC13585589 (open access)
@@ -49,7 +82,7 @@ Abstract: BACKGROUND AND PURPOSE: Proton therapy is commonly delivered for base-
 
 ---
 
-## 5. STAR in a Second: Ultra-High-Dose-Rate Spread-Out Bragg Peak Proton Therapy for Breath-Hold Stereotactic Arrhythmia Radioablation.
+## 8. STAR in a Second: Ultra-High-Dose-Rate Spread-Out Bragg Peak Proton Therapy for Breath-Hold Stereotactic Arrhythmia Radioablation.
 Authors: Ramesh P, Schwarz M, Colbert C, Chen XC, Panjwani N, Bowen SR, Grassberger C, Wei C et al.
 Journal: Advances in radiation oncology (2026)
 Identifiers: PMID 42746327; DOI 10.1016/j.adro.2026.102150; PMC PMC13576714 (open access)
@@ -60,7 +93,7 @@ Abstract: PURPOSE: Stereotactic arrhythmia radioablation (STAR) is a noninvasive
 
 ---
 
-## 6. Breathing-phase selection for gated proton therapy in lung cancer towards temporally targeted ultra-high dose rate delivery.
+## 9. Breathing-phase selection for gated proton therapy in lung cancer towards temporally targeted ultra-high dose rate delivery.
 Authors: Visser SN, van Doorn-Wink KCJ, Crama KF, Rasch CRN, Habraken SJM
 Journal: Physics and imaging in radiation oncology (2026)
 Identifiers: PMID 42699310; DOI 10.1016/j.phro.2026.101065; PMC PMC13544324 (open access)
@@ -71,7 +104,7 @@ Abstract: BACKGROUND AND PURPOSE: Ultra-high dose rate (UHDR) irradiation has be
 
 ---
 
-## 7. Proton Bragg peak flash stereotactic radiosurgery for recurrent glioblastoma reirradiation.
+## 10. Proton Bragg peak flash stereotactic radiosurgery for recurrent glioblastoma reirradiation.
 Authors: Ma Y, Wang Y, Zhang T, Zhao X, Selvaraj B, Cheng C, Pennock M, Jackson J et al.
 Journal: Physics and imaging in radiation oncology (2026)
 Identifiers: PMID 42630800; DOI 10.1016/j.phro.2026.101044; PMC PMC13495584 (open access)
@@ -82,7 +115,7 @@ Abstract: BACKGROUND AND PURPOSE: Stereotactic Radiosurgery with robotic image-g
 
 ---
 
-## 8. Biologically optimized 3D range modulators for fast conformal carbon ion therapy:in vitrovalidation, treatment planning, and robustness analysis.
+## 11. Biologically optimized 3D range modulators for fast conformal carbon ion therapy:in vitrovalidation, treatment planning, and robustness analysis.
 Authors: Ahn SHH, Filosa DI, Lysakovski P, Brons S, Abdollahi A, Debus J, Dokic I, Tessonnier T et al.
 Journal: Physics in medicine and biology (2026)
 Identifiers: PMID 42624158; DOI 10.1088/1361-6560/ae9c86
@@ -93,7 +126,7 @@ Abstract: Objective.Patient-specific 3D range modulators (RMs) allow rapid and c
 
 ---
 
-## 9. Commissioning and Validation of a Synchrocyclotron - Based Ultra-High-Dose-Rate Beamline for FLASH.
+## 12. Commissioning and Validation of a Synchrocyclotron - Based Ultra-High-Dose-Rate Beamline for FLASH.
 Authors: Lin Y, Setianegara J, Wang A, Gerard N, Nys J, Labarbe R, Traneus E, Gao H et al.
 Journal: International journal of particle therapy (2026)
 Identifiers: PMID 42502287; DOI 10.1016/j.ijpt.2026.101323; PMC PMC13400413 (open access)
@@ -104,7 +137,7 @@ Abstract: PURPOSE: FLASH radiotherapy delivers ultra-high dose rate radiation (>
 
 ---
 
-## 10. Optimizing Transmission FLASH Radiation Therapy for Large-Field Postmastectomy Breast Treatment.
+## 13. Optimizing Transmission FLASH Radiation Therapy for Large-Field Postmastectomy Breast Treatment.
 Authors: Zafar AJ, Dutta SW, Case MJ, Diamond Z, Bohannon D, Jagsi R, Yang X, Zhou J
 Journal: International journal of radiation oncology, biology, physics (2026)
 Identifiers: PMID 42107782; DOI 10.1016/j.ijrobp.2026.04.095
@@ -115,7 +148,7 @@ Abstract: PURPOSE: We investigated the effect of scanning speed, beam configurat
 
 ---
 
-## 11. Use of apertures in single-energy pristine Bragg peak FLASH radiotherapy.
+## 14. Use of apertures in single-energy pristine Bragg peak FLASH radiotherapy.
 Authors: Ma Y, Selvaraj B, Zhao X, Cheng C, Chen CC, Diao L, Wang Y, Wang Z et al.
 Journal: Journal of applied clinical medical physics (2026)
 Identifiers: PMID 42050792; DOI 10.1002/acm2.70593; PMC PMC13125415 (open access)
@@ -126,7 +159,7 @@ Abstract: BACKGROUND: Proton single-energy Bragg peak (SEBP) FLASH delivery can 
 
 ---
 
-## 12. A beam model and Boltzmann solver for radiotherapy treatment planning of superficial brain metastases using a scanned electron beam at ultra-high (FLASH) dose rate.
+## 15. A beam model and Boltzmann solver for radiotherapy treatment planning of superficial brain metastases using a scanned electron beam at ultra-high (FLASH) dose rate.
 Authors: Bedford J, Gross M, Riemer F, Amirkhanyan Z, Stephan F, Oelfke U
 Journal: Physics in medicine and biology (2026)
 Identifiers: PMID 42009057; DOI 10.1088/1361-6560/ae6225; PMC PMC13145812 (open access)
@@ -137,7 +170,7 @@ Abstract: Objective.Contemporary particle accelerators allow for the generation 
 
 ---
 
-## 13. Experimental data-driven design of 3D range modulators for proton conformal FLASH applications.
+## 16. Experimental data-driven design of 3D range modulators for proton conformal FLASH applications.
 Authors: Wang A, Setianegara J, Lin Y, Xiao P, Gerard N, Nys J, Chen RC, Xie Q et al.
 Journal: Medical physics (2026)
 Identifiers: PMID 41984546; DOI 10.1002/mp.70436
@@ -148,7 +181,7 @@ Abstract: BACKGROUND: Proton ultra-high-dose-rate (FLASH) radiotherapy has shown
 
 ---
 
-## 14. FLASH Stereotactic radiosurgery for brain metastases using proton Bragg peak tracking can achieve IMPT equivalent dosimetry.
+## 17. FLASH Stereotactic radiosurgery for brain metastases using proton Bragg peak tracking can achieve IMPT equivalent dosimetry.
 Authors: Lynch N, Jackson J, Cheng C, Zhao X, Wei Z, Lin H, Morris B, Glide-Hurst C et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2026)
 Identifiers: PMID 41933594; DOI 10.1016/j.radonc.2026.111512
@@ -159,7 +192,7 @@ Abstract: PURPOSE/OBJECTIVES: Stereotactic radiosurgery (SRS) is a primary techn
 
 ---
 
-## 15. Enabling time-aware treatment plan evaluation for clinical proton pencil beam scanning systems.
+## 18. Enabling time-aware treatment plan evaluation for clinical proton pencil beam scanning systems.
 Authors: Meijers A, Reimold MN, Pisciotta P, Zou W, Burguete J, Knopf AC, Fracchiolla F
 Journal: Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB) (2026)
 Identifiers: PMID 41905127; DOI 10.1016/j.ejmp.2026.105787
@@ -170,7 +203,7 @@ Abstract: INTRODUCTION: Clinical Treatment Planning Systems (TPS) for proton pen
 
 ---
 
-## 16. 4D robust evaluation for the intensity-modulated-proton-radiotherapy plans for patients with ventricular tachycardia based on cardiopulmonary motion characteristics.
+## 19. 4D robust evaluation for the intensity-modulated-proton-radiotherapy plans for patients with ventricular tachycardia based on cardiopulmonary motion characteristics.
 Authors: Wang S, Fan X, Tong Y, Su M, Li W, Sha X, Yin Y, Dai T
 Journal: Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB) (2026)
 Identifiers: PMID 41871504; DOI 10.1016/j.ejmp.2026.105790
@@ -181,7 +214,7 @@ Abstract: BACKGROUND: Clinical trials and case reports have demonstrated that ra
 
 ---
 
-## 17. Single-field-uniform-dose-per-fraction simultaneous dose and dose rate optimization (SFUDPF-SDDRO) method for proton FLASH therapy.
+## 20. Single-field-uniform-dose-per-fraction simultaneous dose and dose rate optimization (SFUDPF-SDDRO) method for proton FLASH therapy.
 Authors: Luo Y, Zhu YN, Setianegara J, Hong X, Zhang W, Wang C, Lin Y, Li Q et al.
 Journal: Medical physics (2026)
 Identifiers: PMID 41833534; DOI 10.1002/mp.70291; PMC PMC13613197 (open access)
@@ -192,7 +225,7 @@ Abstract: BACKGROUND: The FLASH effect can significantly reduce radiation-induce
 
 ---
 
-## 18. Treatment planning comparison of focused very high energy electron and volumetric modulated arc therapy.
+## 21. Treatment planning comparison of focused very high energy electron and volumetric modulated arc therapy.
 Authors: Amstutz F, Zhu C, Volken W, Loebner HA, Mueller S, Frei S, Bertholet J, Manser P et al.
 Journal: Physics and imaging in radiation oncology (2026)
 Identifiers: PMID 41783835; DOI 10.1016/j.phro.2026.100934; PMC PMC12955155 (open access)
@@ -203,7 +236,7 @@ Abstract: BACKGROUND AND PURPOSE: Very high energy electron (VHEE) radiotherapy 
 
 ---
 
-## 19. Spread-Out Bragg Peak FLASH Radiotherapy for Head and Neck Reirradiation: A Treatment Planning Study.
+## 22. Spread-Out Bragg Peak FLASH Radiotherapy for Head and Neck Reirradiation: A Treatment Planning Study.
 Authors: Alomar M, Pin A, Nilsson R, Traneus E, Gan GN, Gao H, Lin Y
 Journal: International journal of particle therapy (2026)
 Identifiers: PMID 41716727; DOI 10.1016/j.ijpt.2026.101302; PMC PMC12914863 (open access)
@@ -214,7 +247,7 @@ Abstract: PURPOSE: Proton FLASH radiotherapy offers the potential to enhance nor
 
 ---
 
-## 20. Development of a proof-of-concept treatment planning system for multi-beam photon FLASH intensity modulated radiation therapy.
+## 23. Development of a proof-of-concept treatment planning system for multi-beam photon FLASH intensity modulated radiation therapy.
 Authors: Chenlei G, Weijie C, Hao Z, Meng Z, Jin Y, He W, Weiping W, Hongyu Z et al.
 Journal: Medical physics (2026)
 Identifiers: PMID 41665596; DOI 10.1002/mp.70331
@@ -225,7 +258,7 @@ Abstract: BACKGROUND: The development of FLASH radiotherapy has gained attention
 
 ---
 
-## 21. 3D range modulators for fast, conformal carbon ion therapy: anthropomorphic phantom validation and robustness analysis.
+## 24. 3D range modulators for fast, conformal carbon ion therapy: anthropomorphic phantom validation and robustness analysis.
 Authors: Hailey Ahn SH, Lysakovski P, Brons S, Karle C, Longarino F, Abdollahi A, Debus J, Tessonnier T et al.
 Journal: Physics in medicine and biology (2026)
 Identifiers: PMID 41525717; DOI 10.1088/1361-6560/ae36e5
@@ -236,7 +269,7 @@ Abstract: Objective. Fast and precise delivery of ion-beam therapy is essential 
 
 ---
 
-## 22. Novel Treatment Planning Strategy using Single Switching of Universal Range Shifters in Bragg Peak Proton FLASH Radiotherapy.
+## 25. Novel Treatment Planning Strategy using Single Switching of Universal Range Shifters in Bragg Peak Proton FLASH Radiotherapy.
 Authors: Zhang Q, Quan H, Zeng Y, Pang B, Liu M, Chen S, Wang H, Xie Q et al.
 Journal: Medical physics (2026)
 Identifiers: PMID 41521619; DOI 10.1002/mp.70275
@@ -247,7 +280,7 @@ Abstract: BACKGROUND: Bragg peak (BP) proton FLASH radiotherapy (FLASH-RT) holds
 
 ---
 
-## 23. Deliverable proton conformal FLASH radiotherapy treatment planning for head and neck re-irradiation patients.
+## 26. Deliverable proton conformal FLASH radiotherapy treatment planning for head and neck re-irradiation patients.
 Authors: Zou W, Dong L, Pin A, Nilsson R, Kim M, Apinorasethkul O, Pakela J, Friberg A et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2026)
 Identifiers: PMID 41423134; DOI 10.1016/j.radonc.2025.111349; PMC PMC13151878 (open access)
@@ -258,7 +291,7 @@ Abstract: PURPOSE: Clinical translation of ultra-high dose rate (UHDR) delivery 
 
 ---
 
-## 24. Mitigating the impact of FLASH-model uncertainties through personalized FLASH optimization functions for delivery pattern optimization for lung IMPT.
+## 27. Mitigating the impact of FLASH-model uncertainties through personalized FLASH optimization functions for delivery pattern optimization for lung IMPT.
 Authors: van Zon MC, Breedveld S, Hoogeman MS, Habraken SJM
 Journal: Physics in medicine and biology (2026)
 Identifiers: PMID 41411757; DOI 10.1088/1361-6560/ae2f16
@@ -269,7 +302,7 @@ Abstract: Objective.It is generally assumed that the FLASH effect is triggered a
 
 ---
 
-## 25. Assessing the potential and pitfalls of spot sequence optimization for OAR-specific dose rate control in proton PBS Bragg peak FLASH radiotherapy.
+## 28. Assessing the potential and pitfalls of spot sequence optimization for OAR-specific dose rate control in proton PBS Bragg peak FLASH radiotherapy.
 Authors: Diao L, Zhao X, Cheng C, Zhang T, Wei S, Meng D, Wei Z, Ma Y et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2026)
 Identifiers: PMID 41271173; DOI 10.1016/j.radonc.2025.111291
@@ -280,7 +313,7 @@ Abstract: PURPOSE: To evaluate the impact of key treatment planning parameters-i
 
 ---
 
-## 26. The impact of dose rate optimisation and robust optimisation on FLASH proton therapy treatment plan quality and dose rates.
+## 29. The impact of dose rate optimisation and robust optimisation on FLASH proton therapy treatment plan quality and dose rates.
 Authors: Lövgren N, Nilsson R, Traneus E, Petersson K
 Journal: Frontiers in oncology (2025)
 Identifiers: PMID 41487594; DOI 10.3389/fonc.2025.1638319; PMC PMC12757242 (open access)
@@ -291,7 +324,7 @@ Abstract: BACKGROUND AND PURPOSE: Bragg peak FLASH proton therapy (FLASH-PT) rel
 
 ---
 
-## 27. Proton pencil beam scanning ultra-high dose rate 3D lattice radiotherapy: A proof-of-concept FLASH SFRT study.
+## 30. Proton pencil beam scanning ultra-high dose rate 3D lattice radiotherapy: A proof-of-concept FLASH SFRT study.
 Authors: Wei S, Qi H, Xu L, Selvaraj B, Zhao X, Zheng A, Vermeulen M, Lee NY et al.
 Journal: Medical physics (2025)
 Identifiers: PMID 41330730; DOI 10.1002/mp.70187
@@ -302,7 +335,7 @@ Abstract: BACKGROUND: 3D lattice radiation therapy (3D-LRT) is an effective trea
 
 ---
 
-## 28. Joint range-modulator and spot optimization for Bragg-peak proton FLASH radiotherapy.
+## 31. Joint range-modulator and spot optimization for Bragg-peak proton FLASH radiotherapy.
 Authors: Han J, Wang A, Zhu YN, Li W, Lin Y, Gao H
 Journal: Medical physics (2025)
 Identifiers: PMID 41316733; DOI 10.1002/mp.70171
@@ -313,7 +346,7 @@ Abstract: BACKGROUND: Ultra-high-dose-rate (UHDR) radiation therapy has demonstr
 
 ---
 
-## 29. Comparison of protons and very high-energy electrons transmission pencil-beam-scanning for FLASH radiotherapy.
+## 32. Comparison of protons and very high-energy electrons transmission pencil-beam-scanning for FLASH radiotherapy.
 Authors: Gesualdi F, Ermeneux L, Lansonneur P, Sitarz M, Loap P, Créhange G, Magliari A, De Marzi L
 Journal: Physics and imaging in radiation oncology (2025)
 Identifiers: PMID 41278487; DOI 10.1016/j.phro.2025.100860; PMC PMC12639469 (open access)
@@ -324,7 +357,7 @@ Abstract: BACKGROUND AND PURPOSE: Very High-Energy Electron (VHEE) radiotherapy 
 
 ---
 
-## 30. Monoenergetic Bragg peak FLASH proton therapy with universal range shifter in multi-field optimization.
+## 33. Monoenergetic Bragg peak FLASH proton therapy with universal range shifter in multi-field optimization.
 Authors: Zhang Q, Zeng Y, Pang B, Liu M, Chen S, Wang H, Xie Q, Deng J et al.
 Journal: Physics in medicine and biology (2025)
 Identifiers: PMID 41125106; DOI 10.1088/1361-6560/ae1650
@@ -335,7 +368,7 @@ Abstract: Objective.Monoenergetic high-energy Bragg peak (monoBP) proton therapy
 
 ---
 
-## 31. Translating FLASH to the clinic: treatment planning system for a FLASH-compatible dose delivery using a novel x-ray UHDR machine.
+## 34. Translating FLASH to the clinic: treatment planning system for a FLASH-compatible dose delivery using a novel x-ray UHDR machine.
 Authors: Krim DE, Whelan B, Harkness M, Otto K, W Loo B, Bazalova-Carter M
 Journal: Physics in medicine and biology (2025)
 Identifiers: PMID 41056970; DOI 10.1088/1361-6560/ae107b
@@ -346,7 +379,7 @@ Abstract: Objective.To develop and validate a treatment planning system (TPS) fo
 
 ---
 
-## 32. A methodology for optimizing treatment head angle arrangement for multi-angle FLASH intensity modulated radiation therapy platforms.
+## 35. A methodology for optimizing treatment head angle arrangement for multi-angle FLASH intensity modulated radiation therapy platforms.
 Authors: Cui W, Guo C, Hu Z, Wang Y, Men K, Dai J
 Journal: Frontiers in oncology (2025)
 Identifiers: PMID 41040529; DOI 10.3389/fonc.2025.1628281; PMC PMC12483917 (open access)
@@ -357,7 +390,7 @@ Abstract: PURPOSE: Flash therapy technology has been introduced, and several sys
 
 ---
 
-## 33. Bragg-peak FLASH biological optimization enables enhanced normal tissue sparing and dose escalation for ocular stereotactic body radiation therapy.
+## 36. Bragg-peak FLASH biological optimization enables enhanced normal tissue sparing and dose escalation for ocular stereotactic body radiation therapy.
 Authors: Hamza M, Selvaraj B, Cheng C, Zhao X, Kaulfers T, Lattery G, Zhai H, Simone Ii CB et al.
 Journal: Physics in medicine and biology (2025)
 Identifiers: PMID 41038240; DOI 10.1088/1361-6560/ae0ef7
@@ -368,7 +401,7 @@ Abstract: Objective.To evaluate proton Bragg peak FLASH for ocular treatments to
 
 ---
 
-## 34. Treatment parameters consideration for universal range shifter-based multi-energy proton FLASH-RT.
+## 37. Treatment parameters consideration for universal range shifter-based multi-energy proton FLASH-RT.
 Authors: Zeng Y, Quan H, Zhang Q, Wang W, Liu X, Qin B, Pang B, Liu M et al.
 Journal: Medical physics (2025)
 Identifiers: PMID 41028909; DOI 10.1002/mp.70039
@@ -379,7 +412,7 @@ Abstract: BACKGROUND: Compared to conventional dose rate irradiation, ultra-high
 
 ---
 
-## 35. An adaptive proton FLASH therapy using modularized pin ridge filter.
+## 38. An adaptive proton FLASH therapy using modularized pin ridge filter.
 Authors: Zafar AJ, Yang X, Diamond Z, Sibo T, Yu D, Patel PR, Zhou J
 Journal: Medical physics (2025)
 Identifiers: PMID 40940290; DOI 10.1002/mp.18109
@@ -390,7 +423,7 @@ Abstract: BACKGROUND: In our previous study, we developed a modular pin ridge fi
 
 ---
 
-## 36. FLASH-enabled proton SBRT for a challenging case of spine metastasis.
+## 39. FLASH-enabled proton SBRT for a challenging case of spine metastasis.
 Authors: Wuyckens S, Vera MC, Nilsson R, Wase V, Di Perri D, Geets X, Lee JA, Sterpin E
 Journal: Physics in medicine and biology (2025)
 Identifiers: PMID 40897368; DOI 10.1088/1361-6560/ae023c
@@ -401,7 +434,7 @@ Abstract: Objective. The FLASH effect, characterized by potential sparing of org
 
 ---
 
-## 37. In silico evaluation of the potential of very high energy electrons delivered in both conventional and FLASH regimes for the SBRT treatment of pancreatic cancer: A report of three case studies.
+## 40. In silico evaluation of the potential of very high energy electrons delivered in both conventional and FLASH regimes for the SBRT treatment of pancreatic cancer: A report of three case studies.
 Authors: De Gregorio A, Muscato A, Burattini A, Carlotti D, Fiore M, Franciosini G, Insero T, Marafini M et al.
 Journal: Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB) (2025)
 Identifiers: PMID 40858068; DOI 10.1016/j.ejmp.2025.105076
@@ -412,7 +445,7 @@ Abstract: BACKGROUND AND PURPOSE: As the incidence and mortality rates of pancre
 
 ---
 
-## 38. FLASH Stereotactic Body Radiation Therapy for Spine Tumors Using a Single-Energy Proton Pristine Bragg Peak Delivery Technique.
+## 41. FLASH Stereotactic Body Radiation Therapy for Spine Tumors Using a Single-Energy Proton Pristine Bragg Peak Delivery Technique.
 Authors: Selvaraj B, Zhao X, Lin H, Shen J, Cheng C, Bookbinder A, Wu H, Zhai H et al.
 Journal: Advances in radiation oncology (2025)
 Identifiers: PMID 40416512; DOI 10.1016/j.adro.2025.101776; PMC PMC12098142 (open access)
@@ -423,7 +456,7 @@ Abstract: PURPOSE: To investigate the dosimetric performance and dose rate of Br
 
 ---
 
-## 39. Investigating the therapeutic potential of FLASH radiotherapy - a treatment planning study.
+## 42. Investigating the therapeutic potential of FLASH radiotherapy - a treatment planning study.
 Authors: Hörberger F, Petersson K, Ceberg S, Bäck S, Adrian G, Ceberg C
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2025)
 Identifiers: PMID 40409370; DOI 10.1016/j.radonc.2025.110947
@@ -434,7 +467,7 @@ Abstract: PURPOSE/BACKGROUND: Ultra-high dose rate radiotherapy (RT) has shown p
 
 ---
 
-## 40. Implementation of a novel pencil beam scanning Bragg peak FLASH technique to a commercial treatment planning system.
+## 43. Implementation of a novel pencil beam scanning Bragg peak FLASH technique to a commercial treatment planning system.
 Authors: Bookbinder A, Krieger M, Lansonneur P, Magliari A, Zhao X, Choi JI, Simone CB, Lin H et al.
 Journal: Medical physics (2025)
 Identifiers: PMID 40344192; DOI 10.1002/mp.17876; PMC PMC12257904 (open access)
@@ -445,7 +478,7 @@ Abstract: BACKGROUND: Ultra-high dose rate, or FLASH, radiotherapy has shown pro
 
 ---
 
-## 41. Comparative treatment planning of very high-energy electrons and photon volumetric modulated arc therapy: Optimising energy and beam parameters.
+## 44. Comparative treatment planning of very high-energy electrons and photon volumetric modulated arc therapy: Optimising energy and beam parameters.
 Authors: D'Andrea FS, Chuter R, Aitkenhead AH, MacKay RI, Jones RM
 Journal: Physics and imaging in radiation oncology (2025)
 Identifiers: PMID 40123772; DOI 10.1016/j.phro.2025.100732; PMC PMC11926434 (open access)
@@ -456,7 +489,7 @@ Abstract: BACKGROUND: Very High-Energy Electron (VHEE) beams offer potential adv
 
 ---
 
-## 42. Anticipating potential bottlenecks in adaptive proton FLASH therapy: a ridge filter reuse strategy.
+## 45. Anticipating potential bottlenecks in adaptive proton FLASH therapy: a ridge filter reuse strategy.
 Authors: Roberfroid B, Chocan Vera MS, Draguet C, Lee JA, Barragán-Montero AM, Sterpin E
 Journal: Physics in medicine and biology (2025)
 Identifiers: PMID 39993377; DOI 10.1088/1361-6560/adb9b2
@@ -467,7 +500,7 @@ Abstract: Objective.Achieving FLASH dose rate with pencil beam scanning intensit
 
 ---
 
-## 43. Biological dose-based fractional dose optimization of Bragg peak FLASH-RT for lung cancer treatment.
+## 46. Biological dose-based fractional dose optimization of Bragg peak FLASH-RT for lung cancer treatment.
 Authors: Zeng Y, Zhang Q, Wang W, Liu X, Qin B, Pang B, Liu M, Chen S et al.
 Journal: Medical physics (2025)
 Identifiers: PMID 39967009; DOI 10.1002/mp.17697
@@ -478,7 +511,7 @@ Abstract: BACKGROUND: The FLASH effect is dose-dependent, and fractional dose op
 
 ---
 
-## 44. Pulse-by-pulse treatment planning and its application to generic observations of ultra-high dose rate (FLASH) radiotherapy with photons and protons.
+## 47. Pulse-by-pulse treatment planning and its application to generic observations of ultra-high dose rate (FLASH) radiotherapy with photons and protons.
 Authors: Bedford JL
 Journal: Physics in medicine and biology (2025)
 Identifiers: PMID 39870031; DOI 10.1088/1361-6560/adaf04
@@ -489,7 +522,7 @@ Abstract: Objective.The exact temporal characteristics of beam delivery affect t
 
 ---
 
-## 45. Fast spot order optimization to increase dose rates in scanned particle therapy FLASH treatments.
+## 48. Fast spot order optimization to increase dose rates in scanned particle therapy FLASH treatments.
 Authors: Wase V, Widenfalk O, Nilsson R, Fälth C, Fredriksson A
 Journal: Physics in medicine and biology (2025)
 Identifiers: PMID 39774312; DOI 10.1088/1361-6560/ada715
@@ -500,7 +533,7 @@ Abstract: The advent of ultra-high dose rate irradiation, known as FLASH radiati
 
 ---
 
-## 46. Proton FLASH-arc therapy (PFAT): A feasibility study for meeting FLASH dose-rate requirements in the clinic.
+## 49. Proton FLASH-arc therapy (PFAT): A feasibility study for meeting FLASH dose-rate requirements in the clinic.
 Authors: Rothwell B, Bertolet A, Schuemann J
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2025)
 Identifiers: PMID 39528113; DOI 10.1016/j.radonc.2024.110623; PMC PMC11663118 (open access)
@@ -511,7 +544,7 @@ Abstract: BACKGROUND AND PURPOSE: Proton arc therapy and FLASH radiotherapy (FLA
 
 ---
 
-## 47. Implementation and validation of a very-high-energy electron model in the matRad treatment planning system.
+## 50. Implementation and validation of a very-high-energy electron model in the matRad treatment planning system.
 Authors: Sitarz M, Ronga MG, Gesualdi F, Bonfrate A, Wahl N, De Marzi L
 Journal: Medical physics (2025)
 Identifiers: PMID 39419015; DOI 10.1002/mp.17392; PMC PMC11699996 (open access)
@@ -522,7 +555,7 @@ Abstract: BACKGROUND: While electron beams of up to 20 MeV are commonly used in 
 
 ---
 
-## 48. Feasibility study of modularized pin ridge filter implementation in proton FLASH planning for liver stereotactic ablative body radiotherapy.
+## 51. Feasibility study of modularized pin ridge filter implementation in proton FLASH planning for liver stereotactic ablative body radiotherapy.
 Authors: Ma C, Yang X, Setianegara J, Wang Y, Gao Y, Yu D, Patel P, Zhou J
 Journal: Physics in medicine and biology (2024)
 Identifiers: PMID 39571283; DOI 10.1088/1361-6560/ad95d6; PMC PMC11653111 (open access)
@@ -533,7 +566,7 @@ Abstract: Objective.We previously developed a FLASH planning framework for strea
 
 ---
 
-## 49. Hybrid ultra-high and conventional dose rate treatments with electrons and photons for the clinical transfer of FLASH-RT to deep-seated targets: A treatment planning study.
+## 52. Hybrid ultra-high and conventional dose rate treatments with electrons and photons for the clinical transfer of FLASH-RT to deep-seated targets: A treatment planning study.
 Authors: Böhlen TT, Zeverino M, Germond JF, Kinj R, Schiappacasse L, Bochud F, Herrera F, Bourhis J et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2024)
 Identifiers: PMID 39395673; DOI 10.1016/j.radonc.2024.110576
@@ -544,7 +577,7 @@ Abstract: PURPOSE: This study explores the dosimetric feasibility and plan quali
 
 ---
 
-## 50. Recording and reporting of ultra-high dose rate "FLASH" delivery for preclinical and clinical settings.
+## 53. Recording and reporting of ultra-high dose rate "FLASH" delivery for preclinical and clinical settings.
 Authors: Tobias Böhlen T, Psoroulas S, Aylward JD, Beddar S, Douralis A, Delpon G, Garibaldi C, Gasparini A et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2024)
 Identifiers: PMID 39245070; DOI 10.1016/j.radonc.2024.110507
@@ -555,7 +588,7 @@ Abstract: Treatments at ultra-high dose rate (UHDR) have the potential to improv
 
 ---
 
-## 51. Fractionation dose optimization facilities the implementation of transmission proton FLASH-RT.
+## 54. Fractionation dose optimization facilities the implementation of transmission proton FLASH-RT.
 Authors: Zeng Y, Zhang Q, Pang B, Liu M, Chang Y, Wang Y, Quan H, Yang Z
 Journal: Physics in medicine and biology (2024)
 Identifiers: PMID 39214129; DOI 10.1088/1361-6560/ad75e3
@@ -566,7 +599,7 @@ Abstract: Objective.The beam switching time and fractional dose influence the FL
 
 ---
 
-## 52. Biological-equivalent-dose-based integrated optimization framework for fast-energy-switching Bragg peak FLASH-RT using single-beam-per-fraction.
+## 55. Biological-equivalent-dose-based integrated optimization framework for fast-energy-switching Bragg peak FLASH-RT using single-beam-per-fraction.
 Authors: Zeng Y, Li H, Zhang Q, Wang W, Liu X, Qin B, Pang B, Liu M et al.
 Journal: Medical physics (2024)
 Identifiers: PMID 39031641; DOI 10.1002/mp.17264
@@ -577,7 +610,7 @@ Abstract: BACKGROUNDS: When comparing the delivery of all beams per fraction (AB
 
 ---
 
-## 53. Using Modularized Pin Ridge Filter in Proton FLASH Planning for Liver Stereotactic Ablative Body Radiotherapy.
+## 56. Using Modularized Pin Ridge Filter in Proton FLASH Planning for Liver Stereotactic Ablative Body Radiotherapy.
 Authors: Ma C, Yang X, Wang Y, Yu D, Patel P, Zhou J
 Journal: ArXiv (2024)
 Identifiers: PMID 38883238; PMC PMC11177950 (open access)
@@ -588,7 +621,7 @@ Abstract: We previously developed a FLASH planning framework for streamlined pin
 
 ---
 
-## 54. A Novel Dose Rate Optimization Method to Maximize Ultrahigh-Dose-Rate Coverage of Critical Organs at Risk Without Compromising Dosimetry Metrics in Proton Pencil Beam Scanning FLASH Radiation Therapy.
+## 57. A Novel Dose Rate Optimization Method to Maximize Ultrahigh-Dose-Rate Coverage of Critical Organs at Risk Without Compromising Dosimetry Metrics in Proton Pencil Beam Scanning FLASH Radiation Therapy.
 Authors: Zhao X, Huang S, Lin H, Choi JI, Zhu K, Simone CB, Yan X, Kang M
 Journal: International journal of radiation oncology, biology, physics (2024)
 Identifiers: PMID 38879087; DOI 10.1016/j.ijrobp.2024.06.002
@@ -599,7 +632,7 @@ Abstract: PURPOSE: This study aimed to investigate a dose rate optimization fram
 
 ---
 
-## 55. Simultaneous dose and dose rate optimization via dose modifying factor modeling for FLASH effective dose.
+## 58. Simultaneous dose and dose rate optimization via dose modifying factor modeling for FLASH effective dose.
 Authors: Ma J, Lin Y, Tang M, Zhu YN, Gan GN, Rotondo RL, Chen RC, Gao H
 Journal: Medical physics (2024)
 Identifiers: PMID 38873848; DOI 10.1002/mp.17251; PMC PMC11783338 (open access)
@@ -610,7 +643,7 @@ Abstract: BACKGROUND: Although the FLASH radiotherapy (FLASH) can improve the sp
 
 ---
 
-## 56. Technical note: Dosimetry and FLASH potential of UHDR proton PBS for small lung tumors: Bragg-peak-based delivery versus transmission beam and IMPT.
+## 59. Technical note: Dosimetry and FLASH potential of UHDR proton PBS for small lung tumors: Bragg-peak-based delivery versus transmission beam and IMPT.
 Authors: van Marlen P, van de Water S, Slotman BJ, Dahele M, Verbakel W
 Journal: Medical physics (2024)
 Identifiers: PMID 38795376; DOI 10.1002/mp.17185
@@ -621,7 +654,7 @@ Abstract: BACKGROUND: High-energy transmission beams (TBs) are currently the mai
 
 ---
 
-## 57. Combined optimization of spot positions and weights for better FLASH proton therapy.
+## 60. Combined optimization of spot positions and weights for better FLASH proton therapy.
 Authors: Lansonneur P, Magliari A, Rosa L, Perez J, Niemelä P, Folkerts M
 Journal: Physics in medicine and biology (2024)
 Identifiers: PMID 38749462; DOI 10.1088/1361-6560/ad4c53
@@ -632,7 +665,7 @@ Abstract: Objective.In Intensity Modulated Proton Therapy (IMPT), the weights of
 
 ---
 
-## 58. Feasibility and constraints of Bragg peak FLASH proton therapy treatment planning.
+## 61. Feasibility and constraints of Bragg peak FLASH proton therapy treatment planning.
 Authors: Lövgren N, Fagerström Kristensen I, Petersson K
 Journal: Frontiers in oncology (2024)
 Identifiers: PMID 38737902; DOI 10.3389/fonc.2024.1369065; PMC PMC11082391 (open access)
@@ -643,7 +676,7 @@ Abstract: INTRODUCTION: FLASH proton therapy (FLASH-PT) requires ultra-high dose
 
 ---
 
-## 59. IOeRT conventional and FLASH treatment planning system implementation exploiting fast GPU Monte Carlo: The case of breast cancer.
+## 62. IOeRT conventional and FLASH treatment planning system implementation exploiting fast GPU Monte Carlo: The case of breast cancer.
 Authors: Franciosini G, Carlotti D, Cattani F, De Gregorio A, De Liso V, De Rosa F, Di Francesco M, Di Martino F et al.
 Journal: Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB) (2024)
 Identifiers: PMID 38608421; DOI 10.1016/j.ejmp.2024.103346
@@ -654,7 +687,7 @@ Abstract: Partial breast irradiation for the treatment of early-stage breast can
 
 ---
 
-## 60. Pencil Beam Scanning Proton Bragg Peak Conformal FLASH in Prostate Cancer Stereotactic Body Radiotherapy.
+## 63. Pencil Beam Scanning Proton Bragg Peak Conformal FLASH in Prostate Cancer Stereotactic Body Radiotherapy.
 Authors: Kaulfers T, Lattery G, Cheng C, Zhao X, Selvaraj B, Wu H, Chhabra AM, Choi JI et al.
 Journal: Cancers (2024)
 Identifiers: PMID 38398188; DOI 10.3390/cancers16040798; PMC PMC10886659 (open access)
@@ -665,7 +698,7 @@ Abstract: Bragg peak FLASH radiotherapy (RT) uses a distal tracking method to el
 
 ---
 
-## 61. Very high-energy electron therapy as light-particle alternative to transmission proton FLASH therapy - An evaluation of dosimetric performances.
+## 64. Very high-energy electron therapy as light-particle alternative to transmission proton FLASH therapy - An evaluation of dosimetric performances.
 Authors: Böhlen TT, Germond JF, Desorgher L, Veres I, Bratel A, Landström E, Engwall E, Herrera FG et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2024)
 Identifiers: PMID 38378075; DOI 10.1016/j.radonc.2024.110177
@@ -676,7 +709,7 @@ Abstract: PURPOSE: Clinical translation of FLASH-radiotherapy (RT) to deep-seate
 
 ---
 
-## 62. Commissioning and initial validation of Eclipse eMC algorithm for the electron FLASH research extension (FLEX) system for pre-clinical studies.
+## 65. Commissioning and initial validation of Eclipse eMC algorithm for the electron FLASH research extension (FLEX) system for pre-clinical studies.
 Authors: Oh K, Gallagher KJ, Yan Y, Zhou S
 Journal: Journal of applied clinical medical physics (2024)
 Identifiers: PMID 38319666; DOI 10.1002/acm2.14289; PMC PMC11087161 (open access)
@@ -687,7 +720,7 @@ Abstract: PURPOSE: To investigate the feasibility of commissioning the 16 MeV el
 
 ---
 
-## 63. Streamlined pin-ridge-filter design for single-energy proton FLASH planning.
+## 66. Streamlined pin-ridge-filter design for single-energy proton FLASH planning.
 Authors: Ma C, Zhou J, Chang CW, Wang Y, Patel PR, Yu DS, Tian S, Yang X
 Journal: Medical physics (2024)
 Identifiers: PMID 38214381; DOI 10.1002/mp.16939
@@ -698,7 +731,7 @@ Abstract: BACKGROUND: FLASH radiotherapy (FLASH-RT) with ultra-high dose rate ha
 
 ---
 
-## 64. Feasibility study of multiple-energy Bragg peak proton FLASH on a superconducting gantry with large momentum acceptance.
+## 67. Feasibility study of multiple-energy Bragg peak proton FLASH on a superconducting gantry with large momentum acceptance.
 Authors: Zeng Y, Li H, Wang W, Liu X, Qin B, Dai S, Pang B, Liu M et al.
 Journal: Medical physics (2024)
 Identifiers: PMID 38169535; DOI 10.1002/mp.16932
@@ -709,7 +742,7 @@ Abstract: BACKGROUND: While the Bragg peak proton beam (BP) is capable of superi
 
 ---
 
-## 65. A Novel Inverse Algorithm To Solve the Integrated Optimization of Dose, Dose Rate, and Linear Energy Transfer of Proton FLASH Therapy With Sparse Filters.
+## 68. A Novel Inverse Algorithm To Solve the Integrated Optimization of Dose, Dose Rate, and Linear Energy Transfer of Proton FLASH Therapy With Sparse Filters.
 Authors: Harrison N, Kang M, Liu R, Charyyev S, Wahl N, Liu W, Zhou J, Higgins KA et al.
 Journal: International journal of radiation oncology, biology, physics (2024)
 Identifiers: PMID 38104869; DOI 10.1016/j.ijrobp.2023.11.061
@@ -720,7 +753,7 @@ Abstract: PURPOSE: The recently proposed Integrated Physical Optimization Intens
 
 ---
 
-## 66. Development and benchmarking of a dose rate engine for raster-scanned FLASH helium ions.
+## 69. Development and benchmarking of a dose rate engine for raster-scanned FLASH helium ions.
 Authors: Rank L, Dogan O, Kopp B, Mein S, Verona-Rinati G, Kranzer R, Marinelli M, Mairani A et al.
 Journal: Medical physics (2024)
 Identifiers: PMID 37847027; DOI 10.1002/mp.16793; PMC PMC10939952 (open access)
@@ -731,7 +764,7 @@ Abstract: BACKGROUND: Radiotherapy with charged particles at high dose and ultra
 
 ---
 
-## 67. Key changes in the future clinical application of ultra-high dose rate radiotherapy.
+## 70. Key changes in the future clinical application of ultra-high dose rate radiotherapy.
 Authors: Lin B, Fan M, Niu T, Liang Y, Xu H, Tang W, Du X
 Journal: Frontiers in oncology (2023)
 Identifiers: PMID 37941555; DOI 10.3389/fonc.2023.1244488; PMC PMC10628486 (open access)
@@ -742,7 +775,7 @@ Abstract: Ultra-high dose rate radiotherapy (FLASH-RT) is an external beam radio
 
 ---
 
-## 68. Shoot-through proton FLASH irradiation lowers linear energy transfer in organs at risk for neurological tumors and is robust against density variations.
+## 71. Shoot-through proton FLASH irradiation lowers linear energy transfer in organs at risk for neurological tumors and is robust against density variations.
 Authors: Kneepkens E, Wolfs C, Wanders RG, Traneus E, Eekers D, Verhaegen F
 Journal: Physics in medicine and biology (2023)
 Identifiers: PMID 37820687; DOI 10.1088/1361-6560/ad0280
@@ -753,7 +786,7 @@ Abstract: Objective. The goal of the study was to test the hypothesis that shoot
 
 ---
 
-## 69. Pencil Beam Scanning Bragg Peak FLASH Technique for Ultra-High Dose Rate Intensity-Modulated Proton Therapy in Early-Stage Breast Cancer Treatment.
+## 72. Pencil Beam Scanning Bragg Peak FLASH Technique for Ultra-High Dose Rate Intensity-Modulated Proton Therapy in Early-Stage Breast Cancer Treatment.
 Authors: Lattery G, Kaulfers T, Cheng C, Zhao X, Selvaraj B, Lin H, Simone CB, Choi JI et al.
 Journal: Cancers (2023)
 Identifiers: PMID 37760528; DOI 10.3390/cancers15184560; PMC PMC10527307 (open access)
@@ -764,7 +797,7 @@ Abstract: Bragg peak FLASH-RT can deliver highly conformal treatment and potenti
 
 ---
 
-## 70. Pulse parameter optimizer: an efficient tool for achieving prescribed dose and dose rate with electron FLASH platforms.
+## 73. Pulse parameter optimizer: an efficient tool for achieving prescribed dose and dose rate with electron FLASH platforms.
 Authors: Jain S, Cetnar A, Woollard J, Gupta N, Blakaj D, Chakravarti A, Ayan AS
 Journal: Physics in medicine and biology (2023)
 Identifiers: PMID 37735967; DOI 10.1088/1361-6560/acf63e
@@ -775,7 +808,7 @@ Abstract: Purpose. Commercial electron FLASH platforms deliver ultra-high dose r
 
 ---
 
-## 71. Evaluation of intensity-modulated electron FLASH radiotherapy in a clinical setting using veterinary cases.
+## 74. Evaluation of intensity-modulated electron FLASH radiotherapy in a clinical setting using veterinary cases.
 Authors: Konradsson E, Szecsenyi RE, Adrian G, Coskun M, Børresen B, Arendt ML, Erhart K, Bäck SÅ et al.
 Journal: Medical physics (2023)
 Identifiers: PMID 37696040; DOI 10.1002/mp.16737
@@ -786,7 +819,7 @@ Abstract: PURPOSE: The increased normal tissue tolerance for FLASH radiotherapy 
 
 ---
 
-## 72. Proton Bragg Peak FLASH Enables Organ Sparing and Ultra-High Dose-Rate Delivery: Proof of Principle in Recurrent Head and Neck Cancer.
+## 75. Proton Bragg Peak FLASH Enables Organ Sparing and Ultra-High Dose-Rate Delivery: Proof of Principle in Recurrent Head and Neck Cancer.
 Authors: Pennock M, Wei S, Cheng C, Lin H, Hasan S, Chhabra AM, Choi JI, Bakst RL et al.
 Journal: Cancers (2023)
 Identifiers: PMID 37568644; DOI 10.3390/cancers15153828; PMC PMC10417542 (open access)
@@ -797,7 +830,7 @@ Abstract: Proton pencil-beam scanning (PBS) Bragg peak FLASH combines ultra-high
 
 ---
 
-## 73. Deep learning-based Fast Volumetric Image Generation for Image-guided Proton FLASH Radiotherapy.
+## 76. Deep learning-based Fast Volumetric Image Generation for Image-guided Proton FLASH Radiotherapy.
 Authors: Chang CW, Lei Y, Wang T, Tian S, Roper J, Lin L, Bradley J, Liu T et al.
 Journal: Research square (2023)
 Identifiers: PMID 37546731; DOI 10.21203/rs.3.rs-3112632/v1; PMC PMC10402267 (open access)
@@ -808,7 +841,7 @@ Abstract: OBJECTIVE: FLASH radiotherapy leverages ultra-high dose-rate radiation
 
 ---
 
-## 74. A feasibility study of ultra-high dose rate mini-GRID therapy using very-high-energy electron beams for a simulated pediatric brain case.
+## 77. A feasibility study of ultra-high dose rate mini-GRID therapy using very-high-energy electron beams for a simulated pediatric brain case.
 Authors: Clements N, Esplen N, Bazalova-Carter M
 Journal: Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB) (2023)
 Identifiers: PMID 37454482; DOI 10.1016/j.ejmp.2023.102637
@@ -819,7 +852,7 @@ Abstract: Ultra-high dose rate (UHDR, >40 Gy/s), spatially-fractionated minibeam
 
 ---
 
-## 75. Definition of dose rate for FLASH pencil-beam scanning proton therapy: A comparative study.
+## 78. Definition of dose rate for FLASH pencil-beam scanning proton therapy: A comparative study.
 Authors: Deffet S, Hamaide V, Sterpin E
 Journal: Medical physics (2023)
 Identifiers: PMID 37439504; DOI 10.1002/mp.16607
@@ -830,7 +863,7 @@ Abstract: BACKGROUND: FLASH proton therapy has the potential to reduce side effe
 
 ---
 
-## 76. An orthogonal matching pursuit optimization method for solving minimum-monitor-unit problems: Applications to proton IMPT, ARC and FLASH.
+## 79. An orthogonal matching pursuit optimization method for solving minimum-monitor-unit problems: Applications to proton IMPT, ARC and FLASH.
 Authors: Zhu YN, Zhang X, Lin Y, Lominska C, Gao H
 Journal: Medical physics (2023)
 Identifiers: PMID 37427749; DOI 10.1002/mp.16577; PMC PMC11031273 (open access)
@@ -841,7 +874,7 @@ Abstract: BACKGROUND: The intensities (i.e., number of protons in monitor unit [
 
 ---
 
-## 77. 3D-conformal very-high energy electron therapy as candidate modality for FLASH-RT: A treatment planning study for glioblastoma and lung cancer.
+## 80. 3D-conformal very-high energy electron therapy as candidate modality for FLASH-RT: A treatment planning study for glioblastoma and lung cancer.
 Authors: Böhlen TT, Germond JF, Traneus E, Vallet V, Desorgher L, Ozsahin EM, Bochud F, Bourhis J et al.
 Journal: Medical physics (2023)
 Identifiers: PMID 37427669; DOI 10.1002/mp.16586
@@ -852,7 +885,7 @@ Abstract: BACKGROUND: Pre-clinical ultra-high dose rate (UHDR) electron irradiat
 
 ---
 
-## 78. A Novel Ultrahigh-Dose-Rate Proton Therapy Technology: Spot-Scanning Proton Arc Therapy + FLASH (SPLASH).
+## 81. A Novel Ultrahigh-Dose-Rate Proton Therapy Technology: Spot-Scanning Proton Arc Therapy + FLASH (SPLASH).
 Authors: Liu G, Zhao L, Li X, Zhang S, Dai S, Lu X, Ding X
 Journal: International journal of radiation oncology, biology, physics (2023)
 Identifiers: PMID 37196836; DOI 10.1016/j.ijrobp.2023.05.012
@@ -863,7 +896,7 @@ Abstract: PURPOSE: To take full advantage of FLASH dose rate (40 Gy/s) and high-
 
 ---
 
-## 79. Single Ultra-High Dose Rate Proton Transmission Beam for Whole Breast FLASH-Irradiation: Quantification of FLASH-Dose and Relation with Beam Parameters.
+## 82. Single Ultra-High Dose Rate Proton Transmission Beam for Whole Breast FLASH-Irradiation: Quantification of FLASH-Dose and Relation with Beam Parameters.
 Authors: van Marlen P, van de Water S, Dahele M, Slotman BJ, Verbakel WFAR
 Journal: Cancers (2023)
 Identifiers: PMID 37174045; DOI 10.3390/cancers15092579; PMC PMC10177419 (open access)
@@ -874,7 +907,7 @@ Abstract: Healthy tissue-sparing effects of FLASH (≥40 Gy/s, ≥4-8 Gy/fractio
 
 ---
 
-## 80. Impact of respiratory motion on proton pencil beam scanning FLASH radiotherapy: anin silicoand phantom measurement study.
+## 83. Impact of respiratory motion on proton pencil beam scanning FLASH radiotherapy: anin silicoand phantom measurement study.
 Authors: Yang Y, Kang M, Huang S, Chen CC, Tsai P, Hu L, Yu F, Hajj C et al.
 Journal: Physics in medicine and biology (2023)
 Identifiers: PMID 36944258; DOI 10.1088/1361-6560/acc632
@@ -885,7 +918,7 @@ Abstract: Objective. To investigate the effects of respiratory motion on the del
 
 ---
 
-## 81. Feasibility study of hybrid inverse planning with transmission beams and single-energy spread-out Bragg peaks for proton FLASH radiotherapy.
+## 84. Feasibility study of hybrid inverse planning with transmission beams and single-energy spread-out Bragg peaks for proton FLASH radiotherapy.
 Authors: Ma C, Yang X, Chang CW, Liu R, Bohannon D, Lin L, Liu T, Tian S et al.
 Journal: Medical physics (2023)
 Identifiers: PMID 36932635; DOI 10.1002/mp.16370; PMC PMC11700378 (open access)
@@ -896,7 +929,7 @@ Abstract: BACKGROUND: Ultra-high dose rate (FLASH) proton planning with only tra
 
 ---
 
-## 82. Treatment planning consideration for very high-energy electron FLASH radiotherapy.
+## 85. Treatment planning consideration for very high-energy electron FLASH radiotherapy.
 Authors: Zhang G, Zhang Z, Gao W, Quan H
 Journal: Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB) (2023)
 Identifiers: PMID 36804694; DOI 10.1016/j.ejmp.2023.102539
@@ -907,7 +940,7 @@ Abstract: PURPOSE: Very high-energy electron (VHEE) can make up the insufficient
 
 ---
 
-## 83. An Integrated Physical Optimization Framework for Proton Stereotactic Body Radiation Therapy FLASH Treatment Planning Allows Dose, Dose Rate, and Linear Energy Transfer Optimization Using Patient-Specific Ridge Filters.
+## 86. An Integrated Physical Optimization Framework for Proton Stereotactic Body Radiation Therapy FLASH Treatment Planning Allows Dose, Dose Rate, and Linear Energy Transfer Optimization Using Patient-Specific Ridge Filters.
 Authors: Liu R, Charyyev S, Wahl N, Liu W, Kang M, Zhou J, Yang X, Baltazar F et al.
 Journal: International journal of radiation oncology, biology, physics (2023)
 Identifiers: PMID 36736634; DOI 10.1016/j.ijrobp.2023.01.048
@@ -918,7 +951,7 @@ Abstract: PURPOSE: Patient-specific ridge filters provide a passive means to mod
 
 ---
 
-## 84. Pencil-beam Delivery Pattern Optimization Increases Dose Rate for Stereotactic FLASH Proton Therapy.
+## 87. Pencil-beam Delivery Pattern Optimization Increases Dose Rate for Stereotactic FLASH Proton Therapy.
 Authors: José Santo R, Habraken SJM, Breedveld S, Hoogeman MS
 Journal: International journal of radiation oncology, biology, physics (2023)
 Identifiers: PMID 36057377; DOI 10.1016/j.ijrobp.2022.08.053
@@ -929,7 +962,18 @@ Abstract: PURPOSE: FLASH dose rates >40 Gy/s are readily available in proton the
 
 ---
 
-## 85. Dose and dose rate objectives in Bragg peak and shoot-through beam orientation optimization for FLASH proton therapy.
+## 88. Longitudinally Heterogeneous Tumor Dose Optimizes Proton Broadbeam, Interlaced Minibeam, and FLASH Therapy.
+Authors: Sammer M, Rousseti A, Girst S, Reindl J, Dollinger G
+Journal: Cancers (2022)
+Identifiers: PMID 36291946; DOI 10.3390/cancers14205162; PMC PMC9601234 (open access)
+URL: https://pubmed.ncbi.nlm.nih.gov/36291946/
+Category: Treatment Planning & Optimization | Tags: Radiobiology
+
+Abstract: The prerequisite of any radiation therapy modality (X-ray, electron, proton, and heavy ion) is meant to meet at least a minimum prescribed dose at any location in the tumor for the best tumor control. In addition, there is also an upper dose limit within the tumor according to the International Commission on Radiation Units (ICRU) recommendations in order to spare healthy tissue as well as possible. However, healthy tissue may profit from the lower side effects when waving this upper dose limit and allowing a larger heterogeneous dose deposition in the tumor, but maintaining the prescribed minimum dose level, particularly in proton minibeam therapy. Methods: Three different longitudinally heterogeneous proton irradiation modes and a standard spread-out Bragg peak (SOBP) irradiation mode are simulated for their depth-dose curves under the constraint of maintaining a minimum prescribed dose anywhere in the tumor region. Symmetric dose distributions of two opposing directions are overlaid in a 25 cm-thick water phantom containing a 5 cm-thick tumor region. Interlaced planar minibeam dose distributions are compared to those of a broadbeam using the same longitudinal dose profiles. Results and Conclusion: All longitudinally heterogeneous proton irradiation modes show a dose reduction in the healthy tissue compared to the common SOBP mode in the case of broad proton beams. The proton minibeam cases show eventually a much larger mean cell survival and thus a further reduced equivalent uniform dose (EUD) in the healthy tissue than any broadbeam case. In fact, the irradiation mode using only one proton energy from each side shows better sparing capabilities in the healthy tissue than the common spread-out Bragg peak irradiation mode with the option of a better dose fall-off at the tumor edges and an easier technical realization, particularly in view of proton minibeam irradiation at ultra-high dose rates larger than ~10 Gy/s (so-called FLASH irradiation modes).
+
+---
+
+## 89. Dose and dose rate objectives in Bragg peak and shoot-through beam orientation optimization for FLASH proton therapy.
 Authors: Ramesh P, Gu W, Ruan D, Sheng K
 Journal: Medical physics (2022)
 Identifiers: PMID 36222217; DOI 10.1002/mp.16009; PMC PMC9829523 (open access)
@@ -940,7 +984,7 @@ Abstract: PURPOSE: The combined use of Bragg peak (BP) and shoot-through (ST) be
 
 ---
 
-## 86. Dose rate and dose robustness for proton transmission FLASH-RT treatment in lung cancer.
+## 90. Dose rate and dose robustness for proton transmission FLASH-RT treatment in lung cancer.
 Authors: Wei S, Lin H, Huang S, Shi C, Xiong W, Zhai H, Hu L, Yu G et al.
 Journal: Frontiers in oncology (2022)
 Identifiers: PMID 36059710; DOI 10.3389/fonc.2022.970602; PMC PMC9435957 (open access)
@@ -951,7 +995,18 @@ Abstract: PURPOSES: To evaluate the plan quality and robustness of both dose and
 
 ---
 
-## 87. Advanced pencil beam scanning Bragg peak FLASH-RT delivery technique can enhance lung cancer planning treatment outcomes compared to conventional multiple-energy proton PBS techniques.
+## 91. Trade-off in healthy tissue sparing of FLASH and fractionation in stereotactic proton therapy of lung lesions with transmission beams.
+Authors: Habraken S, Breedveld S, Groen J, Nuyttens J, Hoogeman M
+Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2022)
+Identifiers: PMID 35988773; DOI 10.1016/j.radonc.2022.08.015
+URL: https://pubmed.ncbi.nlm.nih.gov/35988773/
+Category: Treatment Planning & Optimization | Tags: Radiobiology, Treatment Planning & Optimization
+
+Abstract: PURPOSE AND OBJECTIVE: Besides a dose-rate threshold of 40-100 Gy/s, the FLASH effect may require a dose > 3.5-7 Gy. Even in hypofractioned treatments, with all beams delivered in each fraction (ABEF), most healthy tissue is irradiated to a lower fraction dose. This can be circumvented by single-beam-per-fraction (SBPF) delivery, with a loss of healthy tissue sparing by fractionation. We investigated the trade-off between FLASH and loss of fractionation in SBPF stereotactic proton therapy of lung cancer and determined break-even FLASH-enhancement ratios (FERs). MATERIALS AND METHODS: Treatment plans for 12 patients were generated. GTV delineations were available and a 5 mm GTV-PTV margin was applied. Equiangular arrangements of 3, 5, 7, and 9 244 MeV proton transmission beams were used. To facilitate SBPF, the number of fractions was equal to the number of beams. Iso-effective fractionation schedules with a single field uniform dose prescription were used: D95%,PTV = 100%Dpres per beam. All plans were evaluated in terms of dose to lung and conformity of dose to target of FLASH-enhanced biologically equivalent dose (EQD2). RESULTS: Compared to ABEF, SBPF resulted in a median increase of EQD2mean to healthy lung of 56%, 58%, 55% and 54% in plans with 3, 5, 7 and 9 fractions respectively and of 236%, 78%, 50% and 41% in V100% EQD2, quantifying conformity. This can be compensated for by FERs of at least 1.28, 1.32, 1.30 and 1.23 respectively for EQD2mean and 1.29, 1.18, 1.28 and 1.15 for V100%,EQD2. CONCLUSION: A FLASH effect outweighing the loss of fractionation in SBPF may be achieved in stereotactic lung treatments. The trade-off with fractionation depends on the conditions under which the FLASH effect occurs. Better understanding of the underlying biology and the impact of delivery conditions is needed.
+
+---
+
+## 92. Advanced pencil beam scanning Bragg peak FLASH-RT delivery technique can enhance lung cancer planning treatment outcomes compared to conventional multiple-energy proton PBS techniques.
 Authors: Wei S, Lin H, Isabelle Choi J, Shi C, Simone CB, Kang M
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2022)
 Identifiers: PMID 35961583; DOI 10.1016/j.radonc.2022.08.005
@@ -962,7 +1017,7 @@ Abstract: PURPOSE: To investigate the dosimetric characteristics between an adva
 
 ---
 
-## 88. Use of single-energy proton pencil beam scanning Bragg peak for intensity-modulated proton therapy FLASH treatment planning in liver-hypofractionated radiation therapy.
+## 93. Use of single-energy proton pencil beam scanning Bragg peak for intensity-modulated proton therapy FLASH treatment planning in liver-hypofractionated radiation therapy.
 Authors: Wei S, Lin H, Shi C, Xiong W, Chen CC, Huang S, Press RH, Hasan S et al.
 Journal: Medical physics (2022)
 Identifiers: PMID 35929404; DOI 10.1002/mp.15894
@@ -973,7 +1028,18 @@ Abstract: PURPOSE: The transmission proton FLASH technique delivers high doses t
 
 ---
 
-## 89. Single-fraction 34 Gy Lung Stereotactic Body Radiation Therapy Using Proton Transmission Beams: FLASH-dose Calculations and the Influence of Different Dose-rate Methods and Dose/Dose-rate Thresholds.
+## 94. Treatment Planning in Intraoperative Radiation Therapy (IORT): Where Should We Go?
+Authors: Cavedon C, Mazzarotto R
+Journal: Cancers (2022)
+Identifiers: PMID 35884591; DOI 10.3390/cancers14143532; PMC PMC9319593 (open access)
+URL: https://pubmed.ncbi.nlm.nih.gov/35884591/
+Category: Treatment Planning & Optimization | Tags: Modeling & Mechanisms, Physics & Dosimetry, Treatment Planning & Optimization, Radiobiology, Clinical & Translational
+
+Abstract: As opposed to external beam radiation therapy (EBRT), treatment planning systems (TPS) dedicated to intraoperative radiation therapy (IORT) were not subject to radical modifications in the last two decades. However, new treatment regimens such as ultrahigh dose rates and combination with multiple treatment modalities, as well as the prospected availability of dedicated in-room imaging, call for important new features in the next generation of treatment planning systems in IORT. Dosimetric accuracy should be guaranteed by means of advanced dose calculation algorithms, capable of modelling complex scattering phenomena and accounting for the non-tissue equivalent materials used to shape and compensate electron beams. Kilovoltage X-ray based IORT also presents special needs, including the correct description of extremely steep dose gradients and the accurate simulation of applicators. TPSs dedicated to IORT should also allow real-time imaging to be used for treatment adaptation at the time of irradiation. Other features implemented in TPSs should include deformable registration and capability of radiobiological planning, especially if unconventional irradiation schemes are used. Finally, patient safety requires that the multiple features be integrated in a comprehensive system in order to facilitate control of the whole process.
+
+---
+
+## 95. Single-fraction 34 Gy Lung Stereotactic Body Radiation Therapy Using Proton Transmission Beams: FLASH-dose Calculations and the Influence of Different Dose-rate Methods and Dose/Dose-rate Thresholds.
 Authors: van Marlen P, Verbakel WFAR, Slotman BJ, Dahele M
 Journal: Advances in radiation oncology (2022)
 Identifiers: PMID 35634574; DOI 10.1016/j.adro.2022.100954; PMC PMC9130077 (open access)
@@ -984,7 +1050,7 @@ Abstract: PURPOSE: Research suggests that in addition to the dose-rate, a dose t
 
 ---
 
-## 90. Design of static and dynamic ridge filters for FLASH-IMPT: A simulation study.
+## 96. Design of static and dynamic ridge filters for FLASH-IMPT: A simulation study.
 Authors: Zhang G, Gao W, Peng H
 Journal: Medical physics (2022)
 Identifiers: PMID 35595708; DOI 10.1002/mp.15717
@@ -995,7 +1061,29 @@ Abstract: PURPOSE: This paper focused on the design and optimization of ridge fi
 
 ---
 
-## 91. A Universal Range Shifter and Range Compensator Can Enable Proton Pencil Beam Scanning Single-Energy Bragg Peak FLASH-RT Treatment Using Current Commercially Available Proton Systems.
+## 97. Image guidance for FLASH radiotherapy.
+Authors: El Naqa I, Pogue BW, Zhang R, Oraiqat I, Parodi K
+Journal: Medical physics (2022)
+Identifiers: PMID 35396707; DOI 10.1002/mp.15662; PMC PMC9844128 (open access)
+URL: https://pubmed.ncbi.nlm.nih.gov/35396707/
+Category: Treatment Planning & Optimization | Tags: Radiobiology, Beam Delivery & Technology, Physics & Dosimetry
+
+Abstract: FLASH radiotherapy (FLASH-RT) is an emerging ultra-high dose (>40 Gy/s) delivery that promises to improve the therapeutic potential by limiting toxicities compared to conventional RT while maintaining similar tumor eradication efficacy. Image guidance is an essential component of modern RT that should be harnessed to meet the special emerging needs of FLASH-RT and its associated high risks in planning and delivering of such ultra-high doses in short period of times. Hence, this contribution will elaborate on the imaging requirements and possible solutions in the entire chain of FLASH-RT treatment, from the planning, through the setup and delivery with online in vivo imaging and dosimetry, up to the assessment of biological mechanisms and treatment response. In patient setup and delivery, higher temporal sampling than in conventional RT should ensure that the short treatment is delivered precisely to the targeted region. Additionally, conventional imaging tools such as cone-beam computed tomography will continue to play an important role in improving patient setup prior to delivery, while techniques based on magnetic resonance imaging or positron emission tomography may be extremely valuable for either linear accelerator (Linac) or particle FLASH therapy, to monitor and track anatomical changes during delivery. In either planning or assessing outcomes, quantitative functional imaging could supplement conventional imaging for more accurate utilization of the biological window of the FLASH effect, selecting for or verifying things such as tissue oxygen and existing or transient hypoxia on the relevant timescales of FLASH-RT delivery. Perhaps most importantly at this time, these tools might help improve the understanding of the biological mechanisms of FLASH-RT response in tumor and normal tissues. The high dose deposition of FLASH provides an opportunity to utilize pulse-to-pulse imaging tools such as Cherenkov or radiation acoustic emission imaging. These could provide individual pulse mapping or assessing the 3D dose delivery superficially or at tissue depth, respectively. In summary, the most promising components of modern RT should be used for safer application of FLASH-RT, and new promising developments could be advanced to cope with its novel demands but also exploit new opportunities in connection with the unique nature of pulsed delivery at unprecedented dose rates, opening a new era of biological image guidance and ultrafast, pulse-based in vivo dosimetry.
+
+---
+
+## 98. Treatment planning for Flash radiotherapy: General aspects and applications to proton beams.
+Authors: Schwarz M, Traneus E, Safai S, Kolano A, van de Water S
+Journal: Medical physics (2022)
+Identifiers: PMID 35213040; DOI 10.1002/mp.15579
+URL: https://pubmed.ncbi.nlm.nih.gov/35213040/
+Category: Treatment Planning & Optimization | Tags: Radiobiology, Treatment Planning & Optimization
+
+Abstract: The increased radioresistence of healthy tissues when irradiated at very high dose rates (known as the Flash effect) is a radiobiological mechanism that is currently investigated to increase the therapeutic ratio of radiotherapy treatments. To maximize the benefits of the clinical application of Flash, a patient-specific balance between different properties of the dose distribution should be found, that is, Flash needs to be one of the variables considered in treatment planning. We investigated the Flash potential of three proton therapy planning and beam delivery techniques, each on a different anatomical region. Based on a set of beam delivery parameters, on hypotheses on the dose and dose rate thresholds needed for the Flash effect to occur, and on two definitions of Flash dose rate, we generated exemplary illustrations of the capabilities of current proton therapy equipment to generate Flash dose distributions. All techniques investigated could both produce dose distributions comparable with a conventional proton plan and reach the Flash regime, to an extent that was strongly dependent on the dose per fraction and the Flash dose threshold. The beam current, Flash dose rate threshold, and dose rate definition typically had a more moderate effect on the amount of Flash dose in normal tissue. A systematic estimation of the impact of Flash on different patient anatomies and treatment protocols is possible only if Flash-specific treatment planning features become readily available. Planning evaluation tools such as a voxel-based dose delivery time structure, and the inclusion in the optimization cost function of parameters directly associated with Flash (e.g., beam current, spot delivery sequence, and scanning speed), are needed to generate treatment plans that are taking full advantage of the potential benefits of the Flash effect.
+
+---
+
+## 99. A Universal Range Shifter and Range Compensator Can Enable Proton Pencil Beam Scanning Single-Energy Bragg Peak FLASH-RT Treatment Using Current Commercially Available Proton Systems.
 Authors: Kang M, Wei S, Choi JI, Lin H, Simone CB
 Journal: International journal of radiation oncology, biology, physics (2022)
 Identifiers: PMID 35101597; DOI 10.1016/j.ijrobp.2022.01.009
@@ -1006,7 +1094,7 @@ Abstract: PURPOSE: Transmission beams have been proposed for ultra-high dose (or
 
 ---
 
-## 92. Simultaneous dose and dose rate optimization (SDDRO) of the FLASH effect for pencil-beam-scanning proton therapy.
+## 100. Simultaneous dose and dose rate optimization (SDDRO) of the FLASH effect for pencil-beam-scanning proton therapy.
 Authors: Gao H, Liu J, Lin Y, Gan GN, Pratx G, Wang F, Langen K, Bradley JD et al.
 Journal: Medical physics (2022)
 Identifiers: PMID 34800301; DOI 10.1002/mp.15356; PMC PMC8917068 (open access)
@@ -1017,7 +1105,7 @@ Abstract: PURPOSE: Compared to CONV-RT (with conventional dose rate), FLASH-RT (
 
 ---
 
-## 93. FLASH Radiotherapy Using Single-Energy Proton PBS Transmission Beams for Hypofractionation Liver Cancer: Dose and Dose Rate Quantification.
+## 101. FLASH Radiotherapy Using Single-Energy Proton PBS Transmission Beams for Hypofractionation Liver Cancer: Dose and Dose Rate Quantification.
 Authors: Wei S, Lin H, Choi JI, Press RH, Lazarev S, Kabarriti R, Hajj C, Hasan S et al.
 Journal: Frontiers in oncology (2021)
 Identifiers: PMID 35096620; DOI 10.3389/fonc.2021.813063; PMC PMC8794777 (open access)
@@ -1028,7 +1116,7 @@ Abstract: PURPOSE: This work aims to study the dose and ultra-high-dose rate cha
 
 ---
 
-## 94. A Novel Proton Pencil Beam Scanning FLASH RT Delivery Method Enables Optimal OAR Sparing and Ultra-High Dose Rate Delivery: A Comprehensive Dosimetry Study for Lung Tumors.
+## 102. A Novel Proton Pencil Beam Scanning FLASH RT Delivery Method Enables Optimal OAR Sparing and Ultra-High Dose Rate Delivery: A Comprehensive Dosimetry Study for Lung Tumors.
 Authors: Wei S, Lin H, Choi JI, Simone CB, Kang M
 Journal: Cancers (2021)
 Identifiers: PMID 34830946; DOI 10.3390/cancers13225790; PMC PMC8616118 (open access)
@@ -1039,7 +1127,7 @@ Abstract: PURPOSE: While transmission proton beams have been demonstrated to ach
 
 ---
 
-## 95. FLASH radiotherapy: Considerations for multibeam and hypofractionation dose delivery.
+## 103. FLASH radiotherapy: Considerations for multibeam and hypofractionation dose delivery.
 Authors: MacKay R, Burnet N, Lowe M, Rothwell B, Kirkby N, Kirkby K, Hendry J
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2021)
 Identifiers: PMID 34563608; DOI 10.1016/j.radonc.2021.09.011
@@ -1050,7 +1138,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 96. Quantitative Assessment of 3D Dose Rate for Proton Pencil Beam Scanning FLASH Radiotherapy and Its Application for Lung Hypofractionation Treatment Planning.
+## 104. Quantitative Assessment of 3D Dose Rate for Proton Pencil Beam Scanning FLASH Radiotherapy and Its Application for Lung Hypofractionation Treatment Planning.
 Authors: Kang M, Wei S, Choi JI, Simone CB, Lin H
 Journal: Cancers (2021)
 Identifiers: PMID 34298762; DOI 10.3390/cancers13143549; PMC PMC8303986 (open access)
@@ -1061,7 +1149,7 @@ Abstract: To quantitatively assess target and organs-at-risk (OAR) dose rate bas
 
 ---
 
-## 97. SDDRO-joint: simultaneous dose and dose rate optimization with the joint use of transmission beams and Bragg peaks for FLASH proton therapy.
+## 105. SDDRO-joint: simultaneous dose and dose rate optimization with the joint use of transmission beams and Bragg peaks for FLASH proton therapy.
 Authors: Lin Y, Lin B, Fu S, Folkerts MM, Abel E, Bradley J, Gao H
 Journal: Physics in medicine and biology (2021)
 Identifiers: PMID 34010818; DOI 10.1088/1361-6560/ac02d8; PMC PMC9288107 (open access)
@@ -1072,7 +1160,7 @@ Abstract: Cancer radiotherapy (RT) with the irradiation at ultra-high dose rates
 
 ---
 
-## 98. Ultra-High Dose Rate Transmission Beam Proton Therapy for Conventionally Fractionated Head and Neck Cancer: Treatment Planning and Dose Rate Distributions.
+## 106. Ultra-High Dose Rate Transmission Beam Proton Therapy for Conventionally Fractionated Head and Neck Cancer: Treatment Planning and Dose Rate Distributions.
 Authors: van Marlen P, Dahele M, Folkerts M, Abel E, Slotman BJ, Verbakel W
 Journal: Cancers (2021)
 Identifiers: PMID 33924627; DOI 10.3390/cancers13081859; PMC PMC8070061 (open access)
@@ -1083,7 +1171,7 @@ Abstract: Transmission beam (TB) proton therapy (PT) uses single, high energy be
 
 ---
 
-## 99. Simultaneous dose and dose rate optimization (SDDRO) for FLASH proton therapy.
+## 107. Simultaneous dose and dose rate optimization (SDDRO) for FLASH proton therapy.
 Authors: Gao H, Lin B, Lin Y, Fu S, Langen K, Liu T, Bradley J
 Journal: Medical physics (2020)
 Identifiers: PMID 33068294; DOI 10.1002/mp.14531
@@ -1094,7 +1182,7 @@ Abstract: PURPOSE: FLASH radiotherapy (RT) can potentially reduce normal tissue 
 
 ---
 
-## 100. Bringing FLASH to the Clinic: Treatment Planning Considerations for Ultrahigh Dose-Rate Proton Beams.
+## 108. Bringing FLASH to the Clinic: Treatment Planning Considerations for Ultrahigh Dose-Rate Proton Beams.
 Authors: van Marlen P, Dahele M, Folkerts M, Abel E, Slotman BJ, Verbakel WFAR
 Journal: International journal of radiation oncology, biology, physics (2020)
 Identifiers: PMID 31759074; DOI 10.1016/j.ijrobp.2019.11.011
@@ -1105,7 +1193,7 @@ Abstract: PURPOSE: Preclinical research into ultrahigh dose rate (eg, ≥40 Gy/s
 
 ---
 
-## 101. Towards FLASH proton therapy: the impact of treatment planning and machine characteristics on achievable dose rates.
+## 109. Towards FLASH proton therapy: the impact of treatment planning and machine characteristics on achievable dose rates.
 Authors: van de Water S, Safai S, Schippers JM, Weber DC, Lomax AJ
 Journal: Acta oncologica (Stockholm, Sweden) (2019)
 Identifiers: PMID 31241377; DOI 10.1080/0284186X.2019.1627416
@@ -1116,7 +1204,7 @@ Abstract: Background: This study aimed at evaluating spatially varying instantan
 
 ---
 
-## 102. Optimized treatment planning for prostate cancer comparing IMPT, VHEET and 15 MV IMXT.
+## 110. Optimized treatment planning for prostate cancer comparing IMPT, VHEET and 15 MV IMXT.
 Authors: Yeboah C, Sandison GA
 Journal: Physics in medicine and biology (2002)
 Identifiers: PMID 12164585; DOI 10.1088/0031-9155/47/13/305

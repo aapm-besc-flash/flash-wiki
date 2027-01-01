@@ -2,11 +2,87 @@
 
 Review articles, roadmaps, consensus statements and guidance documents.
 
-*211 records. Newest first.*
+*216 records. Newest first.*
 
 ---
 
-### FLASH Radiotherapy: A Paradigm Shift in Radiation Oncology from Physical to Biological Precision.
+### Helium Ion Radiotherapy: Are We Ready for Scalable Multicenter Adoption?
+
+*Pryanichnikov AA, Frank SJ, Popovtzer A, Koong AC, Mohan R, Wang L et al.* — International journal of particle therapy (2027)  
+
+<span class="badge oa">Open access</span> <span class="badge tag">Reviews &amp; Consensus</span> <span class="badge tag">Beam Delivery &amp; Technology</span> <span class="badge tag">Radiobiology</span> <span class="badge tag">Physics &amp; Dosimetry</span>
+
+
+**TL;DR.** Helium ion radiotherapy (HeRT) is re-emerging as a modality with physical and biological characteristics intermediate between proton and carbon-ion therapy. This systematic review with narrative synthesis assesses whether current evidence supports broad, scalable multicenter adoption of HeRT.
+
+
+??? note "Abstract"
+    PURPOSE: Helium ion radiotherapy (HeRT) is re-emerging as a modality with physical and biological characteristics intermediate between proton and carbon-ion therapy. This systematic review with narrative synthesis assesses whether current evidence supports broad, scalable multicenter adoption of HeRT. METHODS: PubMed, Scopus, and Web of Science were searched, supplemented by reference-list screening, for HeRT-related clinical, preclinical, in-silico, dosimetric, imaging, beam-delivery, and technology studies. The synthesis of 158 records, grouped into 5 domains, followed PRISMA 2020 principles. Meta-analysis was precluded by heterogeneity in populations, endpoints, delivery techniques, relative biological effectiveness (RBE) models, and designs. RESULTS: Historical passive-scattering programs achieved durable control in uveal melanoma and selected skull-base and CNS-adjacent tumors, although outdated imaging and heterogeneous reporting limit interpretation. Scanned-beam HeRT is commissioned and clinically delivered; prospective CNS and skull-base experience shows feasibility and favorable acute safety, but efficacy data are immature. Preclinical evidence supports a moderate, linear-energy-transfer (LET)-dependent effect, with RBE varying by dose, tissue, oxygenation, and endpoint. Dose engines, microdosimetry, imaging, range verification, and compact accelerators provide a credible platform for multicenter trials. CONCLUSION: HeRT is not yet ready for broad, scalable multicenter adoption; however, the available evidence is beginning to provide a sufficient rationale for controlled multicenter trials in selected indications as the necessary intermediate step. Early programs could prioritize anatomically constrained, CNS, skull-base, and craniospinal or neuraxis-adjacent indications, pediatrics, and re-irradiation, in which sharper distributions and moderate biological intensification may offer advantages over protons without the stronger high-LET biological effects, greater fragmentation, and infrastructure burden of carbon ions. Progress toward adoption would require coordinated multicenter studies with harmonized commissioning, QA, biological-dose reporting, and toxicity surveillance; research in biophysical, in-vivo radiobiological, immunomodulatory and dose rate effects (including FLASH); and health-economic evaluation. Standardized helium-capable systems, potentially based on compact synchrotrons, could broaden access to advanced particle therapy.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/43248895/) · [DOI](https://doi.org/10.1016/j.ijpt.2026.101975) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13914695/)
+
+
+---
+
+### FLASH Radiotherapy: History, Systemic and Tissue-Specific Responses, Precision Oncology, and Future Perspective.
+
+*Feng T, Li H, Wei Z, Zhang Y, Tang R, Guo J et al.* — MedComm (2027)  
+
+<span class="badge oa">Open access</span> <span class="badge tag">Reviews &amp; Consensus</span> <span class="badge tag">Radiobiology</span> <span class="badge tag">Modeling &amp; Mechanisms</span> <span class="badge tag">Clinical &amp; Translational</span>
+
+
+**TL;DR.** FLASH radiotherapy (FLASH-RT), characterized by ultra-high dose-rate irradiation, is a promising modality that maintains equivalent tumor control while sparing normal tissues. However, the mechanisms underlying this FLASH effect remain incompletely understood, and reported responses vary across beam parameters, tissues, and tumor types.
+
+
+??? note "Abstract"
+    FLASH radiotherapy (FLASH-RT), characterized by ultra-high dose-rate irradiation, is a promising modality that maintains equivalent tumor control while sparing normal tissues. However, the mechanisms underlying this FLASH effect remain incompletely understood, and reported responses vary across beam parameters, tissues, and tumor types. In this review, we integrate current evidence on the radiobiological mechanisms of FLASH-RT, including oxygen and free radical chemistry, DNA damage and repair, mitochondrial and metabolic regulation, microvascular protection, and immune remodeling. We then compare tumor-type-specific features of the tumor immune microenvironment (TIME) and discuss how these features, together with normal tissue context and treatment parameters, contribute to heterogeneous responses to FLASH-RT. On this basis, we propose a conceptual framework that links physical and biological variables to patient stratification and precision FLASH-RT. We further explore how TIME characteristics may guide FLASH-immunotherapy combinations, highlighting emerging preclinical evidence while identifying strategies that remain largely hypothetical. Finally, we summarize the current state of clinical translation and the challenges that remain. By shifting the focus from dose-rate escalation to biology-guided treatment planning, this review provides a reference for mechanistic studies, the rational design of combination regimens, and future clinical trials of FLASH-RT in precision oncology.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/43236772/) · [DOI](https://doi.org/10.1002/mco2.71247) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13898668/)
+
+
+---
+
+### Intestinal Sparing by FLASH Radiotherapy: A Multi-Omics Perspective.
+
+*Lyu S, Meng W, Zhang Y, Cheng Z, Hao Z, Guo J et al.* — Cancers (2026)  
+
+<span class="badge oa">Open access</span> <span class="badge tag">Reviews &amp; Consensus</span> <span class="badge tag">Radiobiology</span> <span class="badge tag">Modeling &amp; Mechanisms</span> <span class="badge tag">Physics &amp; Dosimetry</span>
+
+
+**TL;DR.** Radiotherapy is an important component of treatment for many abdominal and pelvic malignancies, but radiation injury to the adjacent intestine can constrain dose escalation and limit therapeutic potential. FLASH radiotherapy (FLASH-RT), delivered at ultra-high dose rates, has shown preclinical promise in reducing normal-tissue toxicity while maintaining tumor control, potentially widening the ther…
+
+
+??? note "Abstract"
+    Radiotherapy is an important component of treatment for many abdominal and pelvic malignancies, but radiation injury to the adjacent intestine can constrain dose escalation and limit therapeutic potential. FLASH radiotherapy (FLASH-RT), delivered at ultra-high dose rates, has shown preclinical promise in reducing normal-tissue toxicity while maintaining tumor control, potentially widening the therapeutic window. Yet intestinal sparing is inconsistent, and some regimens fail to protect the intestine or increase gastrointestinal toxicity. To identify conditions that balance tumor control and intestinal protection, we searched PubMed, Web of Science, and Google Scholar, using SinoMed to verify corresponding Chinese and English subject headings. We synthesized studies reporting both protective and non-protective intestinal outcomes and integrated evidence on radiation chemistry, cellular stress, epithelial regeneration, immune and stromal regulation, and the gut microbiome within a multi-omics and multiscale framework. Our synthesis indicates that mean dose rate, although a key FLASH parameter, cannot alone predict intestinal protection. Dose per pulse, total dose, beam quality, irradiated volume and field geometry, delivery pattern and fractionation, and tissue oxygenation also influence outcomes. Intestinal protection is associated with reduced cellular and oxidative injury, preserved tissue homeostasis, enhanced epithelial regeneration, and remodeling of the intestinal microenvironment. Recent multi-omics and functional studies suggest coordinated interactions among epithelial, immune, stromal, and microbial components, although no single mechanism fully explains the phenotype. In selected tumor-bearing models, intestinal protection has been observed alongside maintained tumor growth inhibition. Nevertheless, intestinal FLASH sparing remains a context-dependent preclinical phenotype, and a clinically meaningful gastrointestinal benefit has yet to be established.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/43173951/) · [DOI](https://doi.org/10.3390/cancers18233902) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13857788/)
+
+
+---
+
+### Before the CAR arrives: how neuro-oncological treatment history shapes CAR-T cell therapy in brain tumors.
+
+*Del Baldo G, Carai A, Mastronuzzi A* — Frontiers in immunology (2026)  
+
+<span class="badge oa">Open access</span> <span class="badge tag">Reviews &amp; Consensus</span> <span class="badge tag">Radiobiology</span>
+
+
+**TL;DR.** Chimeric antigen receptor (CAR) T-cell therapy has shown clear biological activity in brain tumors, yet durable responses remain uncommon. Most studies have focused on CAR design, target selection and route of delivery, whereas the biological consequences of treatments administered before CAR-T infusion have received less attention.
+
+
+??? note "Abstract"
+    Chimeric antigen receptor (CAR) T-cell therapy has shown clear biological activity in brain tumors, yet durable responses remain uncommon. Most studies have focused on CAR design, target selection and route of delivery, whereas the biological consequences of treatments administered before CAR-T infusion have received less attention. In neuro-oncology, however, CAR-T cells rarely encounter an untreated tumor. Surgery, radiotherapy, temozolomide, corticosteroids, anti-VEGF therapy and disease progression can reshape antigen expression, vascular access, myeloid composition, lymphocyte fitness and systemic immune competence. These effects may either create transient therapeutic opportunities or generate additional barriers to cellular therapy. Evidence from glioblastoma illustrates how surgery, chemoradiotherapy and recurrence progressively remodel the tumor-host ecosystem, while emerging pediatric data extend this concept beyond glioma. In diffuse midline glioma, early-phase trials have positioned CAR-T therapy after upfront radiotherapy and before or around progression. In medulloblastoma, craniospinal irradiation can produce profound lymphopenia, FLASH radiotherapy can modify macrophage states and sensitize tumors to GD2-directed CAR-T cells, and pharmacological modulation of GD2 expression can alter CAR susceptibility. Preclinical and early clinical studies in medulloblastoma and ependymoma further support locoregional delivery and histology-specific target selection. We therefore propose that treatment history should be considered a biological variable in CAR-T trial design rather than a descriptive baseline characteristic. Prospective studies should reconstruct prior treatment exposure, reassess target expression, measure immune recovery and define histology-specific windows in which tumor burden, antigen availability, tissue access and T-cell fitness are most favorable for CAR-T activity. This framework may help explain heterogeneous outcomes across current brain-tumor trials.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/43129422/) · [DOI](https://doi.org/10.3389/fimmu.2026.1980506) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13824775/)
+
+
+---
+
+### FLASH radiotherapy: A paradigm shift in radiation oncology from physical to biological precision.
 
 *Yuan R, Li H, Lv S, Xu Z, Yang W, Zhang Y et al.* — Cancer letters (2026)  
 
@@ -192,6 +268,25 @@ Review articles, roadmaps, consensus statements and guidance documents.
 
 
 [PubMed](https://pubmed.ncbi.nlm.nih.gov/42870507/) · [DOI](https://doi.org/10.1002/cncr.70622) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13662491/)
+
+
+---
+
+### FLASH radiotherapy for electrons and protons: roadmap towards the clinical introduction.
+
+*Petoukhova AL, Penninckx S, Schuemann J, Martino FD, Paiar F, Sesink A et al.* — Physics in medicine and biology (2026)  
+
+<span class="badge tag">Reviews &amp; Consensus</span> <span class="badge tag">Radiobiology</span> <span class="badge tag">Clinical &amp; Translational</span> <span class="badge tag">Physics &amp; Dosimetry</span>
+
+
+**TL;DR.** Radiation therapy (RT) is a crucial component of cancer management, with most patients receiving RT at some point, often in combination with surgery or systemic treatments. Cell sparing at ultrahigh dose rates was found inin vitrocell survival fraction experiments dating back to the 1960s.
+
+
+??? note "Abstract"
+    Radiation therapy (RT) is a crucial component of cancer management, with most patients receiving RT at some point, often in combination with surgery or systemic treatments. Cell sparing at ultrahigh dose rates was found inin vitrocell survival fraction experiments dating back to the 1960s. In the 1970s, studies revealed an unexpected dose-rate (DR) effect on radiation-induced mortality in mice and a DR-dependent response in rat skin. This effect was assumed to be affecting healthy and tumour tissue equally and was not pursued further. Decades later, this modality of RT was rediscovered using ultra-high DR irradiation (average dose rate &gt;40 Gy s-1) and it was demonstrated that this improves the therapeutic ratio, sparing healthy tissue while being isoeffective for tumours. This effect is referred to as the FLASH effect. Currently, the first human trials using electron and proton beams are ongoing, although significant challenges remain in fully understanding the radiobiological and chemical mechanisms behind this phenomenon. This roadmap provides an overview of the current and future challenges of FLASH RT and outlines research directions to optimally advance the field and design future clinical trials: radiobiology of the FLASH effect, opportunities and beam parameters for the future in FLASH with electrons, intraoperative FLASH radiotherapy with electrons, ultra-high DR dosimetry, opportunities for the future in FLASH with protons, FLASH treatment planning and machine QA with protons, clinical translation of FLASH with electrons and first experiences and challenges of initial proton FLASH trials.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/42854716/) · [DOI](https://doi.org/10.1088/1361-6560/aeb29d)
 
 
 ---

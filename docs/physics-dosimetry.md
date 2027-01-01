@@ -2,7 +2,122 @@
 
 Detectors, reference dosimetry, beam monitoring and dose measurement under ultra-high dose-rate conditions.
 
-*252 records. Newest first.*
+*257 records. Newest first.*
+
+---
+
+### Characterization and ex vivo application of flexible 2D scintillating coatings in ultra-high dose rate electron beams for FLASH radiotherapy.
+
+*Vanreusel V, Brown SL, Ali S, De Kerf T, Doemer AJ, Leblans P et al.* — Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB) (2026)  
+
+<span class="badge tag">Physics &amp; Dosimetry</span> <span class="badge tag">Radiobiology</span> <span class="badge tag">Beam Delivery &amp; Technology</span>
+
+
+**TL;DR.** The increasing interest in the FLASH effect resulted in the conversion of clinical linacs to obtain ultra-high dose rates (UHDR). This work shows the challenges for real-time 2D UHDR dosimetry, and presents the first step towards a solution for preclinical irradiations in non-homogeneous UHDR electron beams.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    This work characterizes flexible 2D scintillating coatings for real-time dosimetry in ultra-high dose rate electron beams from a converted Varian Trilogy linac (16 MeV, 25×25 cm²). The coating demonstrated linear response with pulse number (R² &gt;0.998 without bolus, R² &gt;0.995 with up to 3 cm bolus) and inverse-squared source-to-surface distance (R² &gt;0.963). Ex vivo applications in rat brain, mouse hindlimb, and whole-body mouse irradiations revealed challenges in preclinical 2D real-time dosimetry, including ambient light sensitivity (6-fold signal-background reduction) and beam inhomogeneity effects. Radiochromic EBT XD film served as passive reference.
+
+
+??? note "Abstract"
+    The increasing interest in the FLASH effect resulted in the conversion of clinical linacs to obtain ultra-high dose rates (UHDR). This work shows the challenges for real-time 2D UHDR dosimetry, and presents the first step towards a solution for preclinical irradiations in non-homogeneous UHDR electron beams. An experimental camera-scintillation sheet combination investigated the spatial dose distribution of a converted UHDR Varian Trilogy™ (16 MeV; 25x25 cm2). Its dose and dose per pulse linearity, and its application was investigated. The challenges of preclinical real-time 2D dosimetry with scintillating coatings were assessed by ex vivo irradiations of a 1) rat brain, 2) mouse hindlimb and 3) whole body mouse. Radiochromic EBT XD film was used as passive reference dosimeter. The coating showed a linear response with the number of pulses in the absence (R2 &gt;0.998) and presence (R2 &gt;0.995) of transparent bolus, up to 3 cm thick, and with the inverse squared source to surface distance (R2 &gt;0.963). The presence of ambient light decreases the signal-background ratio by a factor of 6. The sheet had sufficient flexibility to follow the surface. Linearity with number of pulses was preserved in a preclinical setting. The use of a single camera resulted in blind spots and calibration was complicated due to set up variations in combination with the inhomogeneity of the beam. We showed the need for 2D real-time dosimetry to determine beam characteristics in non-homogeneous UHDR beams using a preclinical FLASH radiotherapy setting. We presented a first step towards a solution to meet this need with scintillating based dosimetry.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216354/) · [DOI](https://doi.org/10.1016/j.ejmp.2026.107250)
+
+
+---
+
+### Simultaneous dose and intra-pulse monitoring with off-field diamond detectors in ultra-high dose rate electron beams.
+
+*Kemper A, Kranzer R, Lapp M, Psoroulas S, Tanadini-Lang S, Dal Bello R* — Physics and imaging in radiation oncology (2026)  
+
+<span class="badge oa">Open access</span> <span class="badge tag">Physics &amp; Dosimetry</span> <span class="badge tag">Beam Delivery &amp; Technology</span> <span class="badge tag">Radiobiology</span>
+
+
+**TL;DR.** Ultra-high dose rate (UHDR) radiotherapy utilizes the Flash effect to spare healthy tissue while maintaining tumor control. Therapeutic doses are delivered in few microsecond-scale pulses, challenging real-time dosimetry.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    Two diamond detector designs were evaluated for simultaneous intra-pulse temporal resolution and dose measurement in a 9 MeV ultra-high dose rate electron beam with nominal pulse lengths of 1.0–4.5 µs. Off-field dose per pulse agreed with reference within −1.4% and −2.5%, while the flash-optimized detector resolved sub-microsecond pulse structure with pulse-width accuracy within ~1%, whereas the conventional detector exhibited broadened rise times masking fine temporal detail.
+
+
+??? note "Abstract"
+    BACKGROUND AND PURPOSE: Ultra-high dose rate (UHDR) radiotherapy utilizes the Flash effect to spare healthy tissue while maintaining tumor control. Therapeutic doses are delivered in few microsecond-scale pulses, challenging real-time dosimetry. This study investigated whether two diamond detectors simultaneously resolved intra-pulse structure and dose in a 9 MeV UHDR electron beam. MATERIALS AND METHODS: A flash-optimized diamond detector and a diamond detector established in conventional dosimetry were evaluated off-field on a modified clinical linear accelerator. Off-field response was cross-calibrated to dose at isocenter. Calibration stability and dose-per-pulse linearity were assessed for nominal pulse lengths of 1.0-4.5 µs. Detector signal traces were pre-amplified and digitized on an oscilloscope. Intra-pulse signals were benchmarked against destructive tungsten target measurements. RESULTS: Both detectors showed near-linear off-field response, consistent with ideal linearity within the combined uncertainty. Mean off-field dose per pulse deviated from the reference by -1.4 % and -2.5 %, well within that uncertainty. The flash-optimized detector reproduced the temporal pulse structure of the target reference, with differences in pulse width at half maximum within ≈ 1  %  , and resolved deviations from an ideal rectangular pulse profile. In contrast, the conventional detector exhibited broadened rise times and pulse lengths, reducing visibility of sub-microsecond structure. CONCLUSIONS: Both detectors supported off-field dose determination in the investigated geometry, whereas only the flash-optimized detector resolved intra-pulse structure. Either detector may therefore serve as secondary dose monitor during patient treatment, the conventional type only where per-sample linearity is verified, and the flash-optimized detector wherever intra-pulse structure must be resolved.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/43214428/) · [DOI](https://doi.org/10.1016/j.phro.2026.101138) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13883030/)
+
+
+---
+
+### Luminescent detectors for spatially resolved dosimetry in radiotherapy and beyond.
+
+*Martinez Turtos R, Christensen JB, Balling P, Jensen ML, Bossin L, Yukihara EG et al.* — Physics in medicine and biology (2026)  
+
+<span class="badge tag">Physics &amp; Dosimetry</span>
+
+
+**TL;DR.** Luminescent detectors are materials that are able to emit light upon the passage of ionizing radiation, and they have been used in medical dosimetry for decades, particularly for point measurements. Advances in detector materials and readout techniques have recently enabled spatially resolved measurements of absorbed dose and, increasingly, radiation quality.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    A comprehensive review of luminescent detector technologies for spatially and temporally resolved dosimetry in radiotherapy. The roadmap covers passive systems (thermoluminescent, optically stimulated luminescent, radiophotoluminescent) and active approaches (scintillation, Cherenkov emission), with emphasis on applications in ion-beam therapy, ultra-high dose-rate irradiation, and real-time beam monitoring. The review identifies detector performance limitations, recent advances in two- and three-dimensional dosimetry, combined absorbed dose and linear energy transfer measurements, and unmet clinical needs for next-generation radiotherapy modalities.
+
+
+??? note "Abstract"
+    Luminescent detectors are materials that are able to emit light upon the passage of ionizing radiation, and they have been used in medical dosimetry for decades, particularly for point measurements. Advances in detector materials and readout techniques have recently enabled spatially resolved measurements of absorbed dose and, increasingly, radiation quality. As clinical practice moves toward more complex treatment modalities, such as ion-beam therapy, ultra-high dose-rate irradiation, and adaptive delivery, there is a growing demand for detector technologies that can provide spatially resolved, time-resolved, and radiation-quality information. &amp;#xD;This roadmap reviews the current status of passive, time-integrated luminescent detectors, e.g. thermoluminescent, optically stimulated luminescent and radiophotoluminescent systems, and active, time-resolved approaches based primarily on scintillation and Cherenkov emission. The underlying physical mechanisms governing prompt and delayed luminescence are outlined to establish a common framework for understanding detector performance and limitations. &amp;#xD;Recent developments enabling two- and three-dimensional dosimetry, real-time beam monitoring and combined absorbed dose and linear energy transfer (LET) measurements are highlighted, with a particular focus on applications in ion-beam therapy. Beyond conventional dosimetry, newer luminescence-based methods for radiation quality assessment and track-resolved measurements are discussed. By identifying key technical challenges and unmet clinical needs, this work highlights where further research and development of luminescent-detector technologies is most needed to support next-generation radiotherapy.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/43186384/) · [DOI](https://doi.org/10.1088/1361-6560/aece56)
+
+
+---
+
+### Correcting ion saturation in UHDP electron beams: an empirical approach with the Advanced Markus ionization chamber.
+
+*Masturzo L, Capaccioli S, Cavalieri A, Celentano M, Felici G, Milluzzo G et al.* — Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB) (2026)  
+
+<span class="badge tag">Physics &amp; Dosimetry</span> <span class="badge tag">Radiobiology</span>
+
+
+**TL;DR.** UHDP beams have attracted increasing interest because of their potential to induce the so-called FLASH effect, a radiobiological phenomenon that may reduce normal tissue toxicity while preserving tumor control. However, dosimetry under UHDP conditions remains challenging as conventional ionization chambers show significant limitations.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    This study develops and validates an empirical correction method for ionization chamber dosimetry in ultra-high dose-per-pulse electron beams up to 5.5 Gy per pulse. The method models generated charge as a function of both measured charge and applied voltage to account for electric-field distortion caused by high charge density in the chamber cavity. Corrected measurements agreed with independent absolute dosimetry within 5% for dose-per-pulse values up to 0.8 Gy, within 10% for 2.179 Gy, and within 21% for higher dose-per-pulse values up to 5.5 Gy.
+
+
+??? note "Abstract"
+    BACKGROUND: UHDP beams have attracted increasing interest because of their potential to induce the so-called FLASH effect, a radiobiological phenomenon that may reduce normal tissue toxicity while preserving tumor control. However, dosimetry under UHDP conditions remains challenging as conventional ionization chambers show significant limitations. The high charge density generated in the chamber air cavity during irradiation distorts the electric field, resulting in collecting efficiency that is not adequately accounted for by conventional correction models. PURPOSE: This study aimed to develop and validate an empirical correction method to allow the use of ionization chamber dosimetry in UHDP beams, enabling dose measurements under conditions where standard approaches are inadequate. METHODS: A novel empirical correction method was developed based on the relationship between collected charge and applied voltage. By analyzing the ionization chamber response over a range of voltages, the method models the generated charge as a function of both the measured charge and the applied voltage. The approach was tested in UHDP electron beams with dose-per-pulse (DPP) values up to 5.5 Gy. Its performance was evaluated by comparing corrected ionization chamber measurements with DP-independent absolute dosimetry. RESULTS: The proposed method showed good accuracy across the investigated UHDP range. Corrected ionization chamber measurements agreed within 5% for DP values up to 0.8 Gy, within 10% for DP of 2.179 Gy, and 21% for higher DP values (up to 5.5 Gy). CONCLUSIONS: The proposed empirical correction model provides a practical solution for ionization chamber dosimetry in UHDP electron beams in absence of dedicated UHDP dosimeters.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/43142842/) · [DOI](https://doi.org/10.1016/j.ejmp.2026.107253)
+
+
+---
+
+### Multi-institutional evaluation of ultra-high dose rate electron dosimetry systems.
+
+*Oh K, Byrne K, Palmiero A, Cetnar A, Jiang K, Gallagher K et al.* — Physics and imaging in radiation oncology (2026)  
+
+<span class="badge oa">Open access</span> <span class="badge tag">Physics &amp; Dosimetry</span>
+
+
+**TL;DR.** Ultra-high dose rate (UHDR) electron beams present challenges for conventional dosimetry because detector response and readout systems may not be reliable at a high dose per pulse or instantaneous dose rate. This study evaluated real-time and passive dosimetry technologies used under UHDR conditions.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    A multi-institutional comparative study evaluated real-time and passive dosimetry systems under ultra-high dose rate electron irradiation conditions. Real-time detectors including ionization chambers, diamond detectors, plastic scintillators, and beam current transformers were assessed for accuracy and reproducibility. Conventional real-time detectors exhibited under-responses under UHDR conditions due to ion recombination or detector saturation, while passive dosimeters remained dose-rate independent. FLASH-specific systems and plastic scintillators demonstrated extended measurable UHDR ranges with complementary capabilities for dosimetry, quality assurance, and beam monitoring.
+
+
+??? note "Abstract"
+    BACKGROUND AND PURPOSE: Ultra-high dose rate (UHDR) electron beams present challenges for conventional dosimetry because detector response and readout systems may not be reliable at a high dose per pulse or instantaneous dose rate. This study evaluated real-time and passive dosimetry technologies used under UHDR conditions. MATERIALS AND METHODS: Multiple institutions compared experiences and results across a broad range of FLASH dosimetry options. Real-time dosimetry systems assessed included ionization chambers (ICs), diamond detectors, plastic scintillators, and beam current transformers. The evaluated passive dosimeters included radiochromic film, thermoluminescent dosimeters, optically stimulated luminescent dosimeters, and alanine pellets. Performance under UHDR conditions was examined, focusing on accuracy, reproducibility, and limitations. RESULTS: Conventional real-time detectors exhibited under-responses under some UHDR conditions because of ion recombination or detector saturation. Passive dosimeters were generally dose rate independent and useful for quality assurance but did not provide real-time feedback. Plastic scintillators and FLASH-specific ionization and diamond detectors extended the measurable UHDR range, whereas beam current transformers enabled real-time monitoring of beam delivery. CONCLUSIONS: Under the evaluated UHDR electron irradiation conditions, detector response varied with detector type and dose per pulse. Conventional real-time detectors showed limitations under some tested conditions, whereas passive dosimeters and FLASH-specific real-time systems demonstrated complementary capabilities for dosimetry, quality assurance, and beam monitoring. Because system performance was evaluated within defined experimental ranges, these findings should not be generalized beyond the tested conditions. Detector-specific validation within the intended operating range is warranted before routine use.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/43141202/) · [DOI](https://doi.org/10.1016/j.phro.2026.101131) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13834702/)
+
 
 ---
 
@@ -1089,7 +1204,7 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 
 ### Pulse-by-pulse ultra-high resolution scintillation imaging of proton FLASH beams produced by a gantry-mounted synchrocyclotron.
 
-*Goddu SM, Holloingsworth S, Green W, Goddu M, Mazur TR, Owen D et al.* — Physics in medicine and biology (2025)  
+*Goddu SM, Hollingsworth S, Green W, Goddu M, Mazur TR, Owen D et al.* — Physics in medicine and biology (2025)  
 
 <span class="badge oa">Open access</span> <span class="badge tag">Physics &amp; Dosimetry</span> <span class="badge tag">Beam Delivery &amp; Technology</span> <span class="badge tag">Radiobiology</span>
 
@@ -4182,25 +4297,6 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 
 ---
 
-### Validation of a High-Throughput Dicentric Chromosome Assay Using Complex Radiation Exposures.
-
-*Royba E, Repin M, Balajee AS, Shuryak I, Pampou S, Karan C et al.* — Radiation research (2023)  
-
-<span class="badge oa">Open access</span> <span class="badge tag">Physics &amp; Dosimetry</span>
-
-
-**TL;DR.** Validation of biodosimetry assays is routinely performed using primarily orthovoltage irradiators at a conventional dose rate of approximately 1 Gy/min. However, incidental/ accidental exposures caused by nuclear weapons can be more complex.
-
-
-??? note "Abstract"
-    Validation of biodosimetry assays is routinely performed using primarily orthovoltage irradiators at a conventional dose rate of approximately 1 Gy/min. However, incidental/ accidental exposures caused by nuclear weapons can be more complex. The aim of this work was to simulate the DNA damage effects mimicking those caused by the detonation of a several kilotons improvised nuclear device (IND). For this, we modeled complex exposures to: 1. a mixed (photons + IND-neutrons) field and 2. different dose rates that may come from the blast, nuclear fallout, or ground deposition of radionuclides (ground shine). Additionally, we assessed whether myeloid cytokines affect the precision of radiation dose estimation by modulating the frequency of dicentric chromosomes. To mimic different exposure scenarios, several irradiation systems were used. In a mixed field study, human blood samples were exposed to a photon field enriched with neutrons (ranging from 10% to 37%) from a source that mimics Hiroshima&#x27;s A-bomb&#x27;s energy spectrum (0.2-9 MeV). Using statistical analysis, we assessed whether photons and neutrons act in an additive or synergistic way to form dicentrics. For the dose rates study, human blood was exposed to photons or electrons at dose rates ranging from low (where the dose was spread over 32 h) to extremely high (where the dose was delivered in a fraction of a microsecond). Potential effects of cytokine treatment on biodosimetry dose predictions were analyzed in irradiated blood subjected to Neupogen or Neulasta for 24 or 48 h at the concentration recommended to forestall manifestation of an acute radiation syndrome in bomb survivors. All measurements were performed using a robotic station, the Rapid Automated Biodosimetry Tool II, programmed to culture lymphocytes and score dicentrics in multiwell plates (the RABiT-II DCA). In agreement with classical concepts of radiation biology, the RABiT-II DCA calibration curves suggested that the frequency of dicentrics depends on the type of radiation and is modulated by changes in the dose rate. The resulting dose-response curves suggested an intermediate dicentric yields and additive effects of photons and IND-neutrons in the mixed field. At ultra-high dose rate (600 Gy/s), affected lymphocytes exhibited significantly fewer dicentrics (P &lt; 0.004, t test). In contrast, we did not find the dose-response modification effects of radiomitigators on the yields of dicentrics (Bonferroni corrected P &gt; 0.006, ANOVA test). This result suggests no bias in the dose predictions should be expected after emergency cytokine treatment initiated up to 48 h prior to blood collection for dicentric analysis.
-
-
-[PubMed](https://pubmed.ncbi.nlm.nih.gov/35994701/) · [DOI](https://doi.org/10.1667/RADE-22-00007.1) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9947868/)
-
-
----
-
 ### Reduction of recombination effects in large plane parallel beam monitors for FLASH radiotherapy with scanned ion beams.
 
 *Baack L, Schuy C, Brons S, Horst F, Voss B, Zink K et al.* — Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB) (2022)  
@@ -4209,6 +4305,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 
 
 **TL;DR.** Radiotherapy escalating dose rates above 50Gys-1, might offer a great potential in treating tumours while further sparing healthy tissue. However, these ultra-high intensities of FLASH-RT lead to new challenges with regard to dosimetry and beam monitoring.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    This work investigates recombination losses in plane-parallel ionization chambers used for beam monitoring in scanned ion-beam radiotherapy at ultra-high dose rates exceeding 50 Gy/s. Saturation curves were measured for Ar/CO₂ (80/20), pure He, and He/CO₂ mixtures as fill gases; breakdown voltages and ion mobilities were characterized. A numerical model for volume recombination was developed incorporating space-charge effects. He/CO₂ mixtures permit operation at ≥2 kV/cm electric field strength, reducing recombination to negligible levels above 3×10¹² C-ions per second.
 
 
 ??? note "Abstract"
@@ -4230,6 +4330,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 **TL;DR.** To characterize an experimental setup for ultra-high dose rate (UHDR) proton irradiations, and to address the challenges of dosimetry in millimetre-small pencil proton beams. METHODS: At the PSI Gantry 1, high-energy transmission pencil beams can be delivered to biological samples and detectors up to a maximum local dose rate of ∼9000 Gy/s.
 
 
+??? abstract "Summary — AI-generated, curator-reviewed"
+    Experimental characterization of dosimetry for ultra-high dose rate proton irradiations at the PSI Gantry 1, delivering mm-scale pencil beams at dose rates up to ~9000 Gy/s. A Faraday cup served as reference standard to measure delivered proton charge with &gt;99% reproducibility and to characterize detector response across the dose-rate range. Transmission ionization chambers exhibited volume recombination exceeding 30% under these conditions, parametrizable as a function of proton current density. EBT3 films, inorganic scintillator screens, and PTW microDiamond detector all demonstrated dose-rate independence within ±1–3%, with the microDiamond performing best at real-time measurement up to 2.2 kGy/s.
+
+
 ??? note "Abstract"
     PURPOSE: To characterize an experimental setup for ultra-high dose rate (UHDR) proton irradiations, and to address the challenges of dosimetry in millimetre-small pencil proton beams. METHODS: At the PSI Gantry 1, high-energy transmission pencil beams can be delivered to biological samples and detectors up to a maximum local dose rate of ∼9000 Gy/s. In the presented setup, a Faraday cup is used to measure the delivered number of protons up to ultra-high dose rates. The response of transmission ion-chambers, as well as of different field detectors, was characterized over a wide range of dose rates using the Faraday cup as reference. RESULTS: The reproducibility of the delivered proton charge was better than 1 % in the proposed experimental setup. EBT3 films, Al2O3:C optically stimulated luminescence detectors and a PTW microDiamond were used to validate the predicted dose. Transmission ionization chambers showed significant volume ion-recombination (&gt;30 % in the tested conditions) which can be parametrized as a function of the maximum proton current density. Over the considered range, EBT3 films, inorganic scintillator-based screens and the PTW microDiamond were demonstrated to be dose rate independent within ±3 %, ±1.8 % and ±1 %, respectively. CONCLUSIONS: Faraday cups are versatile dosimetry instruments that can be used for dose estimation, field detector characterization and on-line dose verification for pre-clinical experiments in UHDR proton pencil beams. Among the tested detectors, the commercial PTW microDiamond was found to be a suitable option to measure real time the dosimetric properties of narrow pencil proton beams for dose rates up to 2.2 kGy/s.
 
@@ -4247,6 +4351,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 
 
 **TL;DR.** The free electron fraction is the fraction of electrons, produced inside the cavity of an ionization chamber after irradiation, which does not bind to gas molecules and thereby reaches the electrode as free electrons. It is a fundamental quantity to describe the recombination processes of an ionization chamber, as it generates a gap of positive charges compared to negative ones, which certainly wi…
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    The authors propose a new method to determine the free electron fraction in ionization chambers under ultra-high-dose-per-pulse conditions by modeling electron capture processes and measuring collected charge at varying applied voltages. The method is validated using an Advanced Markus chamber irradiated with an ElectronFlash dedicated research linear accelerator. The approach enables conventional ionization chambers to be used for measurements in UHDP regimens up to dose-per-pulse values where charge-induced electric field perturbation remains negligible.
 
 
 ??? note "Abstract"
@@ -4268,6 +4376,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 **TL;DR.** Investigating and understanding of the underlying mechanisms affecting the charge collection efficiency (CCE) of vented ionization chambers under ultra-high dose rate pulsed electron radiation. This is an important step towards real-time dosimetry with ionization chambers in FLASH radiotherapy.
 
 
+??? abstract "Summary — AI-generated, curator-reviewed"
+    This study investigates charge collection efficiency (CCE) and recombination mechanisms in vented parallel-plate ionization chambers under ultra-high dose-per-pulse electron irradiation, with dose-per-pulse up to 5.4 Gy. Experimental measurements were compared with numerical simulations solving coupled partial differential equations accounting for charge creation, transport, and recombination. Ultra-thin chambers with 0.25 mm electrode distance achieved &gt;99% CCE under these conditions, and the work demonstrates applicability for real-time dosimetry traceable to primary standards in FLASH radiotherapy.
+
+
 ??? note "Abstract"
     PURPOSE: Investigating and understanding of the underlying mechanisms affecting the charge collection efficiency (CCE) of vented ionization chambers under ultra-high dose rate pulsed electron radiation. This is an important step towards real-time dosimetry with ionization chambers in FLASH radiotherapy. METHODS: Parallel-plate ionization chambers (PPIC) with three different electrode distances were build and investigated with electron beams with ultra-high dose-per-pulse (DPP) up to 5.4 Gy. The measurements were compared with simulations. The experimental determination of the CCE was done by comparison against the reference dose based on alanine dosimetry. The numerical solution of a system of partial differential equations taking into account charge creations by the radiation, their transport and reaction in an applied electric field was used for the simulations of the CCE and the underlying effects. RESULTS: A good agreement between the experimental results and the simulated CCE could be achieved. The recombination losses found under ultra-high DPP could be attributed to a temporal and spatial charge carrier imbalance and the associated electric field distortion. With ultra-thin electrode distances down to 0.25 mm and a suitable chamber voltage, a CCE greater than 99 % could be achieved under the ultra-high DPP conditions investigated. CONCLUSIONS: Well-guarded ultra-thin PPIC are suited for real-time dosimetry under ultra-high DPP conditions. This allows dosimetry also for FLASH RT according to common codes of practice, traceable to primary standards. The numerical approach used allows the determination of appropriate correction factors beyond the DPP ranges where established theories are applicable to account for remaining recombination losses.
 
@@ -4285,6 +4397,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 
 
 **TL;DR.** Air-vented ionization chambers have been the secondary standard for radiation dosimetry since the origins of radiation metrology. However, the feasibility of their use in ultra-high dose rate pulsed beams has been a matter of discussion, as large losses are caused by ion recombinations and no suitable theoretical model is available for their correction.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    Numerical modeling of charge carrier transport in parallel plate ionization chambers under ultra-high dose rate pulsed beams. The model solves transport equations to evaluate ion recombination correction factors and predict chamber performance at UHDR. Experimental validation using a Roos chamber with time-resolved current measurement during and after irradiation pulses showed agreement within 5% between simulated and measured effective free electron fraction, revealing dose-per-pulse-dependent effects not explained by Boag&#x27;s classical theory.
 
 
 ??? note "Abstract"
@@ -4306,6 +4422,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 **TL;DR.** FLASH radiation therapy is a novel technique combining ultra-high dose rates (UHDR) with very short treatment times to strongly decrease normal tissue toxicity while preserving the anti-tumoral effect. However, the radiobiological mechanisms and exact conditions for obtaining the FLASH-effect are still under investigation.
 
 
+??? abstract "Summary — AI-generated, curator-reviewed"
+    First characterization of six real-time point scintillating dosimeters with five different phosphor materials (Al2O3:C,Mg; Y2O3:Eu; Al2O3:C; and two organic compounds) in an ultra-high dose rate pulsed electron beam. Dose-rate-dependent calibration effects were observed, linearity with dose exceeded R² &gt; 0.9989 up to 200 Gy, saturation effects and instantaneous dose-rate dependence were confirmed across all detectors, and pulse-repetition-frequency dependence was noted for the Al2O3-based scintillators due to luminescence decay time exceeding inter-pulse intervals.
+
+
 ??? note "Abstract"
     FLASH radiation therapy is a novel technique combining ultra-high dose rates (UHDR) with very short treatment times to strongly decrease normal tissue toxicity while preserving the anti-tumoral effect. However, the radiobiological mechanisms and exact conditions for obtaining the FLASH-effect are still under investigation. There are strong indications that parameters defining the beam structure, such as dose per pulse, instantaneous dose rate and pulse repetition frequency (PRF) are of importance. UHDR irradiations therefore come with dosimetric challenges, including both dose assessment and temporal ones. In this work, a first characterization of 6 real-time point scintillating dosimeters with 5 phosphors (Al2O3:C,Mg; Y2O3:Eu; Al2O3:C; (C38H34P2)MnBr4 and (C38H34P2)MnCl4, was performed in an UHDR pulsed electron beam. The dose rate independence of the calibration was tested by calibrating the detector at conventional and UHDR. Dose rate dependence was observed, however, further investigation, including intermediate dose rates, is needed. Linearity of the response with dose was tested by varying the number of pulses and a linearity with R2&gt; 0.9989 was observed up to at least 200 Gy. Dose per pulse linearity was investigated by variation of the pulse length and SSD. All point scintillators showed saturation effects up to some extent and the instantaneous dose rate dependence was confirmed. A PRF dependence was observed for the Al2O3:C,Mg and Al2O3:C- based point scintillators. This was expected as the luminescence decay time of these materials exceeds the inter-pulse time.
 
@@ -4323,6 +4443,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 
 
 **TL;DR.** We describe a multicenter cross validation of ultra-high dose rate (UHDR) (&gt;= 40 Gy/s) irradiation in order to bring a dosimetric consensus in absorbed dose to water. UHDR refers to dose rates over 100-1000 times those of conventional clinical beams.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    A multicenter cross-validation study of dosimetry for ultra-high dose rate (≥40 Gy/s) electron beams conducted at CHUV Lausanne and Stanford University. Electrons at various energies delivered 7.5–16 Gy at UHDR or conventional dose rates using a custom phantom containing thermoluminescent dosimeters, alanine pellets, and Gafchromic films. Replicate measurements across sites agreed to within ±3%; alanine showed closest agreement with expected dose. The work establishes dosimetric consensus protocols to reduce uncertainty between institutions investigating the FLASH effect.
 
 
 ??? note "Abstract"
@@ -4344,6 +4468,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 **TL;DR.** Ultra-High dose-per-pulse regimens (UHDP), necessary to trigger the &quot;FLASH&quot; effect, still pose serious challenges to dosimetry. Dosimetry plays a crucial role, both to significantly improve the accuracy of the radiobiological experiments necessary to fully understand the mechanisms underlying the effect and its dependencies on the beam parameters, and to be able to translate such effect into clini…
 
 
+??? abstract "Summary — AI-generated, curator-reviewed"
+    The paper presents theoretical analysis and conceptual design of a new gas-filled ionization chamber (ALLS chamber) intended to overcome dosimetric challenges specific to ultra-high dose-per-pulse regimens. Standard ionization chambers are significantly affected by electric fields generated by the high charge density produced during UHDR pulses. The proposed design aims to improve dosimetric accuracy for both radiobiological experiments investigating FLASH mechanisms and eventual clinical translation.
+
+
 ??? note "Abstract"
     Ultra-High dose-per-pulse regimens (UHDP), necessary to trigger the &quot;FLASH&quot; effect, still pose serious challenges to dosimetry. Dosimetry plays a crucial role, both to significantly improve the accuracy of the radiobiological experiments necessary to fully understand the mechanisms underlying the effect and its dependencies on the beam parameters, and to be able to translate such effect into clinical practice. The standard ionization chamber in UHDP region is significantly affected by the effects of the electric field generated by the enormous density of charges produced by the dose pulse. This work describes the theory and the conceptual design of a gas chamber (the ALLS chamber) which overcomes the above-mentioned problems.
 
@@ -4361,6 +4489,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 
 
 **TL;DR.** The Microtron MT25 is a cyclic electron accelerator with a Kapitza resonator, maximum beam energy of 25 MeV, standard repetition frequency of 423 Hz, pulse length of 3.5 μs and mean current of 30 μA. Studies at conventional particle accelerators allow to understand the response of dosemeters in known and controllable radiation fields.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    Thermally and optically stimulated luminescence detectors, GAFChromic films, and track detectors were evaluated for their response in the radiation field of the MT25 cyclic electron accelerator (25 MeV, 423 Hz repetition frequency, 3.5 μs pulse length, 30 μA mean current). Measurements were performed with detectors shielded in a lead and iron bunker, both with and without an 8 cm polyethylene moderator, to characterize detector behavior in known fields as a basis for predicting performance in complex radiation environments such as FLASH facilities.
 
 
 ??? note "Abstract"
@@ -4382,6 +4514,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 **TL;DR.** The purpose of this investigation is to evaluate the use of a probe-format graphite calorimeter, Aerrow, as an absolute and relative dosimeter of high-energy pulse dose rate (UHPDR) electron beams for in-water reference and depth-dose-type measurements, respectively. METHODS: In this paper, the calorimeter system is used to investigate the potential influence of dose per pulses delivered up to 5.6…
 
 
+??? abstract "Summary — AI-generated, curator-reviewed"
+    The paper evaluates the Aerrow probe-format graphite calorimeter for absolute and relative dosimetry in ultra-high pulse dose rate (UHPDR) electron beams up to 5.6 Gy per pulse. The calorimeter is compared against an Advanced Markus ion chamber (with saturation correction applied) for in-water reference and depth-dose measurements in a 20-MeV electron beam. Results show consistent dose-to-water determination and a measured reference depth within 0.5 mm of Monte Carlo prediction, with relative standard uncertainty of 1.06%, and demonstrate the first reported use of an absorbed dose calorimeter for in-water percentage depth-dose curve measurement at UHPDR.
+
+
 ??? note "Abstract"
     PURPOSE: The purpose of this investigation is to evaluate the use of a probe-format graphite calorimeter, Aerrow, as an absolute and relative dosimeter of high-energy pulse dose rate (UHPDR) electron beams for in-water reference and depth-dose-type measurements, respectively. METHODS: In this paper, the calorimeter system is used to investigate the potential influence of dose per pulses delivered up to 5.6 Gy, the number of pulses delivered per measurement, and its potential for relative measurement (depth-dose curve measurement). The calorimeter system is directly compared against an Advanced Markus ion chamber. The finite element method was used to calculate heat transfer corrections along the percentage depth dose of a 20-MeV electron beam. Monte Carlo-calculated dose conversion factors necessary to calculate absorbed dose-to-water at a point from the measured dose-to-graphite are also presented. RESULTS: The comparison of Aerrow against a fully calibrated Advanced Markus chamber, corrected for the saturation effect, has shown consistent results in terms of dose-to-water determination. The measured reference depth is within 0.5 mm from the expected value from Monte Carlo simulation. The relative standard uncertainty estimated for Aerrow was 1.06%, which is larger compared to alanine dosimetry (McEwen et al. https://doi.org/10.1088/0026-1394/52/2/272) but has the advantage of being a real-time detector. CONCLUSION: In this investigation, it was demonstrated that the Aerrow probe-type graphite calorimeter can be used for relative and absolute dosimetries in water in an UHPDR electron beam. To the author&#x27;s knowledge, this is the first reported use of an absorbed dose calorimeter for an in-water percentage depth-dose curve measurement. The use of the Aerrow in quasi-adiabatic mode has greatly simplified the signal readout, compared to isothermal mode, as the resistance was directly measured with a high-stability digital multimeter.
 
@@ -4399,6 +4535,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 
 
 **TL;DR.** Objective. Irradiation with ultra-high dose rates (&gt;40 Gy s-1), also known as FLASH irradiation, has the potential to shift the paradigm of radiation therapy because of its reduced toxicity to normal tissues compared to that of conventional irradiations.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    This paper describes adaptation and dosimetric commissioning of a synchrotron-based proton beamline to achieve ultra-high dose rate conditions suitable for preclinical biology experiments. The authors modified the accelerator to deliver average dose rates up to 375 Gy/s and performed comprehensive dosimetric characterization using an Advanced Markus ionization chamber and EBT-XD films, supplemented by Monte Carlo simulations. The Advanced Markus chamber showed recombination factors of 1.002–1.006 under their continuous-spill delivery conditions, and chamber and film dosimetry agreed to within 0.32% average difference.
 
 
 ??? note "Abstract"
@@ -4432,6 +4572,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 **TL;DR.** To provide ultrahigh dose rate (UHDR) pencil beam scanning (PBS) proton dosimetry comparison of clinically used plane-parallel ion chambers, PTW (Physikalisch-Technische Werkstaetten) Advanced Markus and IBA (Ion Beam Application) PPC05, with a proton graphite calorimeter in a support of first in-human proton FLASH clinical trial. METHODS: Absolute dose measurement intercomparison of the plane-par…
 
 
+??? abstract "Summary — AI-generated, curator-reviewed"
+    Absolute dose measurement intercomparison of two clinically used plane-parallel ion chambers (PTW Advanced Markus and IBA PPC05) with a proton graphite calorimeter at ultra-high dose rate in pencil beam scanning proton therapy. Measurements were performed at 5-cm water-equivalent depth using 250-MeV single-layer treatment plans designed for a first-in-human FLASH clinical trial, with dose rates maintained above 60 Gy/s. Ion recombination correction factors were investigated across dose rates from 5 to 60 Gy/s using multiple model-based extrapolation methods and the two-voltage technique.
+
+
 ??? note "Abstract"
     PURPOSE: To provide ultrahigh dose rate (UHDR) pencil beam scanning (PBS) proton dosimetry comparison of clinically used plane-parallel ion chambers, PTW (Physikalisch-Technische Werkstaetten) Advanced Markus and IBA (Ion Beam Application) PPC05, with a proton graphite calorimeter in a support of first in-human proton FLASH clinical trial. METHODS: Absolute dose measurement intercomparison of the plane-parallel plate ion chambers and the proton graphite calorimeter was performed at 5-cm water-equivalent depth using rectangular 250-MeV single-layer treatment plans designed for the first in-human FLASH clinical trial. The dose rate for each field was designed to remain above 60 Gy/s. The ion recombination effects of the plane-parallel plate ion chambers at various bias voltages were also investigated in the range of dose rates between 5 and 60 Gy/s. Two independent model-based extrapolation methods were used to calculate the ion recombination correction factors ks to compare with the two-voltage technique from most widely used clinical protocols. RESULTS: The mean measured dose to water with the proton graphite calorimeter across all the predefined fields is 7.702 ± 0.037 Gy. The average ratio over the predefined fields of the PTW Advanced Markus chamber dose to the calorimeter reference dose is 1.002 ± 0.007, whereas the IBA PPC05 chamber shows ∼3% higher reading of 1.033 ± 0.007. The relative differences in the ks values determined from between the linear and quadratic extrapolation methods and the two-voltage technique for the PTW Advanced Markus chamber are not statistically significant, and the trends of dose rate dependence are similar. The IBA PPC05 shows a flat response in terms of ion recombination effects based on the ks values calculated using the two-voltage technique. Differences in ks values for the PPC05 between the two-voltage technique and other model-based extrapolation methods are not statistically significant at FLASH dose rates. Some of the ks values for the PPC05 that were extrapolated from the three-voltage linear method and the semiempirical model were reported less than unity possibly due to the charge multiplication effect, which was negligible compared to the volume recombination effect in FLASH dose rates. CONCLUSIONS: The absolute dose measurements of both PTW Advanced Markus and IBA PPC05 chambers are in a good agreement with the National Physical Laboratory graphite calorimeter reference dose considering overall uncertainties. Both ion chambers also demonstrate good reproducibility as well as stability as reference dosimeters in UHDR PBS proton radiotherapy. The dose rate dependency of the ion recombination effects of both ion chambers in cyclotron generated PBS proton beams is acceptable and therefore, both chambers are suitable to use in clinical practice for the range of dose rates between 5 and 60 Gy/s.
 
@@ -4449,6 +4593,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 
 
 **TL;DR.** In clinical radiotherapy, the most important aspects are the dose distribution in the target volume and healthy organs, including out-of-field doses in the body. Compared to photon beam radiation, dose distribution in electron beam radiotherapy has received much less attention, mainly due to the limited range of electrons in tissues.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    This study measured out-of-field doses from electron beams at 6, 9, and 12 MeV in phantom using a diode and Farmer-type ionization chamber. Out-of-field doses decreased with distance from field edge and depth. Diode measurements were systematically lower than ionization chamber measurements at all depths and energies. The work addresses dose deposition outside the primary electron beam and notes application to intraoperative radiotherapy and FLASH contexts.
 
 
 ??? note "Abstract"
@@ -4470,6 +4618,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 **TL;DR.** A diamond detector prototype was recently proposed by Marinelli et al. (Medical Physics 2022, https://doi.org/10.1002/mp.15473) for applications in ultrahigh-dose-per-pulse (UH-DPP) and ultrahigh-dose-rate (UH-DR) beams, as used in FLASH radiotherapy (FLASH-RT).
 
 
+??? abstract "Summary — AI-generated, curator-reviewed"
+    Marinelli et al. developed and characterized a diamond detector prototype (flashDiamond, fD) for dosimetry in ultra-high-dose-per-pulse and ultra-high-dose-rate electron beams used in FLASH radiotherapy. The detector was calibrated in conventional 60Co and electron beams, then tested for response linearity across dose-per-pulse values from 1.2 to 11.9 Gy by varying applicator and pulse duration (1–4 μs). Dosimetric validation in conventional modality included percentage depth dose curves, beam profiles, and output factors measured in water phantom, compared against microDiamond, ionization chamber, silicon diode, and EBT-XD film. The fD detector demonstrated linear response across the ultra-high-dose-per-pulse range, energy-independent calibration, and excellent agreement with reference detectors. It was then used to fully characterize 7 and 9 MeV ultra-high-dose-per-pulse electron beams from an ElectronFlash linac, with measurements compared to EBT-XD film. The authors conclude the prototype is suitable for real-time commissioning of ultra-high-dose-rate linac beams in motorized water phantom setups for preclinical FLASH applications.
+
+
 ??? note "Abstract"
     PURPOSE: A diamond detector prototype was recently proposed by Marinelli et al. (Medical Physics 2022, https://doi.org/10.1002/mp.15473) for applications in ultrahigh-dose-per-pulse (UH-DPP) and ultrahigh-dose-rate (UH-DR) beams, as used in FLASH radiotherapy (FLASH-RT). In the present study, such so-called flashDiamond (fD) was investigated from the dosimetric point of view, under pulsed electron beam irradiation. It was then used for the commissioning of an ElectronFlash linac (SIT S.p.A., Italy) both in conventional and UH-DPP modalities. METHODS: Detector calibration was performed in reference conditions, under 60 Co and electron beam irradiation. Its response linearity was investigated in UH-DPP conditions. For this purpose, the DPP was varied in the 1.2-11.9 Gy range, by changing either the beam applicator or the pulse duration from 1 to 4 μs. Dosimetric validation of the fD detector prototype was then performed in conventional modality, by measuring percentage depth dose (PDD) curves, beam profiles, and output factors (OFs). All such measurements were carried out in a motorized water phantom. The obtained results were compared with the ones from commercially available dosimeters, namely, a microDiamond, an Advanced Markus ionization chamber, a silicon diode detector, and EBT-XD GAFchromic films. Finally, the fD detector was used to fully characterize the 7 and 9 MeV UH-DPP electron beams delivered by the ElectronFlash linac. In particular, PDDs, beam profiles, and OFs were measured, for both energies and all the applicators, and compared with the ones from EBT-XD films irradiated in the same experimental conditions. RESULTS: The fD calibration coefficient resulted to be independent from the investigated beam qualities. The detector response was found to be linear in the whole investigated DPP range. A very good agreement was observed among PDDs, beam profiles, and OFs measured by the fD prototype and reference detectors, both in conventional and UH-DPP irradiation modalities. CONCLUSIONS: The fD detector prototype was validated from the dosimetric point of view against several commercial dosimeters in conventional beams. It was proved to be suitable in UH-DPP and UH-DR conditions, for which no other commercial real-time active detector is available to date. It was shown to be a very useful tool to perform fast and reproducible beam characterizations in standard clinical motorized water phantom setups. All of the previously mentioned demonstrate the suitability of the proposed detector for the commissioning of UH-DR linac beams for preclinical FLASH-RT applications.
 
@@ -4487,6 +4639,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 
 
 **TL;DR.** Experimental measurements of two-dimensional (2D) dose rate distributions in proton pencil beam scanning (PBS) FLASH radiation therapy (RT) are currently lacking. In this study, we characterize a newly designed 2D strip-segmented ionization chamber array (SICA) with high spatial and temporal resolution and demonstrate its applications in a modern proton PBS delivery system at both conventional and…
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    A newly designed 2D strip-segmented ionization chamber array (SICA) with high spatial and temporal resolution was characterized for measurements in proton pencil beam scanning at both conventional and ultra-high dose rates up to 215 nA beam current. The detector demonstrated position accuracy of 0.12 ± 0.02 mm at 20-kHz sampling, linearity R² &gt; 0.99 for dose and dose rate across nozzle currents of 1–215 nA, and 99.8% gamma agreement (2 mm/2%) with film dosimetry. Measurement-based 2D FLASH dose rate distributions showed 97.3% gamma agreement with simulations.
 
 
 ??? note "Abstract"
@@ -4508,6 +4664,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 **TL;DR.** We exploited the potential of radiation-induced emissions (RIEs) in the visible domain of a nitrogen-doped, silica-based, multimode optical fiber to monitor the very high dose rates associated with experiments at different pulsed X-ray facilities. We also tested this sensor at lower dose rates associated with steady-state X-ray irradiation machines (up to 100 keV photon energy, mean energy of 40 k…
 
 
+??? abstract "Summary — AI-generated, curator-reviewed"
+    Nitrogen-doped optical fibers with radiation-induced visible-domain emissions were evaluated as beam monitors at pulsed X-ray facilities operating at ultra-high dose rates. Testing at ELSA (up to MGy(SiO₂)/s, 19 MeV photons) and ASTERIX (GGy(SiO₂)/s, 1 MeV photons) facilities, with microsecond and nanosecond pulse durations, showed that radioluminescence intensity depends linearly on dose rate over a range from 10⁻² to 10⁹ Gy(SiO₂)/s and photon energies from 40 keV to 19 MeV. The fiber-based sensor demonstrates potential for beam monitoring in future FLASH therapy facilities.
+
+
 ??? note "Abstract"
     We exploited the potential of radiation-induced emissions (RIEs) in the visible domain of a nitrogen-doped, silica-based, multimode optical fiber to monitor the very high dose rates associated with experiments at different pulsed X-ray facilities. We also tested this sensor at lower dose rates associated with steady-state X-ray irradiation machines (up to 100 keV photon energy, mean energy of 40 keV). For transient exposures, dedicated experimental campaigns were performed at ELSA (Electron et Laser, Source X et Applications) and ASTERIX facilities from CEA (Commissariat à l&#x27;Energie Atomique-France) to characterize the RIE of this fiber when exposed to X-ray pulses with durations of a few µs or ns. These facilities provide very large dose rates: in the order of MGy(SiO2)/s for the ELSA facility (up to 19 MeV photon energy) and GGy(SiO2)/s for the ASTERIX facility (up to 1 MeV). In both cases, the RIE intensities, mostly explained by the fiber radioluminescence (RIL) around 550 nm, with a contribution from Cerenkov at higher fluxes, linearly depend on the dose rates normalized to the pulse duration delivered by the facilities. By comparing these high dose rate results and those acquired under low-dose rate steady-state X-rays (only RIL was present), we showed that the RIE of this multimode optical fiber linearly depends on the dose rate over an ultra-wide dose rate range from 10-2 Gy(SiO2)/s to a few 109 Gy(SiO2)/s and photons with energy in the range from 40 keV to 19 MeV. These results demonstrate the high potential of this class of radiation monitors for beam monitoring at very high dose rates in a very large variety of facilities as future FLASH therapy facilities.
 
@@ -4525,6 +4685,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 
 
 **TL;DR.** Although flash radiation therapy (FLASH-RT) is a promising novel technique that has the potential to achieve a better therapeutic ratio between tumor control and normal tissue complications, the ultrahigh pulsed dose rates (UHPDR) mean that experimental dosimetry is very challenging. There is a need for real-time dosimeters in the development and implementation of FLASH-RT.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    Characterization of a novel plastic scintillator dosimeter for real-time measurement at ultra-high dose rate, tested with 16-MeV electrons at 100-Gy/s average dose rate with 2.5-ms temporal resolution. The scintillator response was linear within ≤1% over 4–20 Gy and 18–180 Hz pulse frequencies when compared to pinpoint ionization chamber measurements. Under reference conditions with NIST traceability, the scintillator agreed with EBT-XD radiochromic film within 4% at reference conditions and 6% for online experimental dosimetry, demonstrating accurate dose measurement in real time at UHDR.
 
 
 ??? note "Abstract"
@@ -4546,6 +4710,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 **TL;DR.** Objective.Lead-doped scintillator dosimeters may be well suited for the dosimetry of FLASH-capable x-ray radiotherapy beams. Our study explores the dose rate dependence and temporal resolution of scintillators that makes them promising in the accurate detection of ultrahigh dose-rate (UHDR) x-rays.Approach.We investigated the response of scintillators with four material compositions to UHDR x-rays…
 
 
+??? abstract "Summary — AI-generated, curator-reviewed"
+    Lead-doped scintillator dosimeters were evaluated for detection of ultra-high dose-rate x-rays using a conventional x-ray tube. Four scintillator compositions were measured using high-frame-rate imaging (400 fps) at dose rates from 1.1 to 40.1 Gy/s and conventional rates (0.1 Gy/s), with exposure times from 1 to 100 ms. Lead-doped scintillators demonstrated dose-rate independence across the ultra-high dose-rate range, and dose-to-water measurements agreed with Monte Carlo simulations within 0.6%.
+
+
 ??? note "Abstract"
     Objective.Lead-doped scintillator dosimeters may be well suited for the dosimetry of FLASH-capable x-ray radiotherapy beams. Our study explores the dose rate dependence and temporal resolution of scintillators that makes them promising in the accurate detection of ultrahigh dose-rate (UHDR) x-rays.Approach.We investigated the response of scintillators with four material compositions to UHDR x-rays produced by a conventional x-ray tube. Scintillator output was measured using the HYPERSCINT-RP100 dosimetry research platform. Measurements were acquired at high frame rates (400 fps) which allowed for accurate dose measurements of sub-second radiation exposures from 1 to 100 ms. Dose-rate dependence was assessed by scaling tube current of the x-ray tube. Scintillator measurements were validated against Monte Carlo simulations of the probe geometries and UHDR x-ray system. Calibration factors converting dose-to-medium to dose-to-water were obtained from simulation data of plastic and lead-doped scintillator materials.Main Results.The results of this work suggest that lead-doped scintillators were dose-rate independent for UHDR x-rays from 1.1 to 40.1 Gy s-1and capable of measuring conventional radiotherapy dose-rates (0.1 Gy s-1) at extended distance from the x-ray focal spot. Dose-to-water measured with a 5% lead-doped scintillator detector agreed with simulations within 0.6%.Significance.Lead-doped scintillators may be a valuable tool for the accurate real-time dosimetry of FLASH-capable UHDR x-ray beams.
 
@@ -4563,6 +4731,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 
 
 **TL;DR.** Ultra-high dose-rate (UHDR) irradiations (&gt;40 Gy/s) have recently garnered interest in radiotherapy (RT) as they can trigger the so-called &quot;FLASH&quot; effect, namely a higher tolerance of normal tissues in comparison with conventional dose rates when a sufficiently high dose is delivered to the tissue. To transfer this to clinical RT treatments, adapted methods and practical tools for online dosimetry…
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    The study investigates ion collection efficiency (ICE) of the IBA Razor Nano Chamber for ultra-high dose-rate electron beams using Gafchromic EBT3 film as a dose-rate-independent reference standard. Dose-per-pulse ranged from 0.01 to 30 Gy across varying pulse durations (1 and 3 μs) and LINAC parameters. The Razor Nano Chamber showed higher ICE than the Advanced Markus chamber (&gt;85% and 55% at 1 and 10 Gy/pulse respectively, versus 60% and 25% for Markus), but demonstrated dose-per-pulse-dependent recombination effects and unexpected sensitivity to intra-pulse dose rate, with ICE declining to 40% at 30 Gy/pulse.
 
 
 ??? note "Abstract"
@@ -4584,6 +4756,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 **TL;DR.** Conventional air ionization chambers (ICs) exhibit ion recombination correction factors that deviate substantially from unity when irradiated with dose per pulse magnitudes higher than those used in conventional radiotherapy. This fact makes these devices unsuitable for the dosimetric characterization of beams in ultra-high dose per pulse as used for FLASH radiotherapy.
 
 
+??? abstract "Summary — AI-generated, curator-reviewed"
+    The authors developed and characterized ultra-thin parallel plate ionization chambers (UTICs) designed to operate at ultra-high dose per pulse with minimal ion recombination. Using numerical modeling of charge collection efficiency, they optimized electrode spacing to 0.25 mm, enabling linear response (deviation &lt;1%) up to 10 Gy per pulse at 4 μs pulse duration. Two prototypes were tested on electron beams: one measured up to 10 Gy per pulse at 300 V with linearity within uncertainties; the other achieved &gt;98.6% charge collection efficiency up to 5.4 Gy per pulse at 250 V.
+
+
 ??? note "Abstract"
     BACKGROUND: Conventional air ionization chambers (ICs) exhibit ion recombination correction factors that deviate substantially from unity when irradiated with dose per pulse magnitudes higher than those used in conventional radiotherapy. This fact makes these devices unsuitable for the dosimetric characterization of beams in ultra-high dose per pulse as used for FLASH radiotherapy. PURPOSE: We present the design, development, and characterization of an ultra-thin parallel plate IC that can be used in ultra-high dose rate (UHDR) deliveries with minimal recombination. METHODS: The charge collection efficiency (CCE) of parallel plate ICs was modeled through a numerical solution of the coupled differential equations governing the transport of charged carriers produced by ionizing radiation. It was used to find out the optimal parameters for the purpose of designing an IC capable of exhibiting a linear response with dose (deviation less than 1%) up to 10 Gy per pulse at 4 μ $\umu$  s pulse duration. As a proof of concept, two vented parallel plate IC prototypes have been built and tested in different ultra-high pulse dose rate electron beams. RESULTS: It has been found that by reducing the distance between electrodes to a value of 0.25 mm it is possible to extend the dose rate operating range of parallel plate ICs to ultra-high dose per pulse range, at standard voltage of clinical grade electrometers, well into several Gy per pulse. The two IC prototypes exhibit behavior as predicted by the numerical simulation. One of the so-called ultra-thin parallel plate ionization chamber (UTIC) prototypes was able to measure up to 10 Gy per pulse, 4 μ $\umu$  s pulse duration, operated at 300 V with no significant deviation from linearity within the uncertainties (ElectronFlash Linac, SIT). The other prototype was tested up to 5.4 Gy per pulse, 2.5 μ $\umu$  s pulse duration, operated at 250 V with CCE higher than 98.6% (Metrological Electron Accelerator Facility, MELAF at Physikalisch-Technische Bundesanstalt, PTB). CONCLUSIONS: This work demonstrates the ability to extend the dose rate operating range of ICs to ultra-high dose per pulse range by reducing the spacing between electrodes. The results show that UTICs are suitable for measurement in UHDR electron beams.
 
@@ -4601,6 +4777,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 
 
 **TL;DR.** The clinical translation of FLASH radiotherapy (RT) requires challenges related to dosimetry and beam monitoring of ultra-high dose rate (UHDR) beams to be addressed. Detectors currently in use suffer from saturation effects under UHDR regimes, requiring the introduction of correction factors.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    A comprehensive review of dosimetric challenges and detector performance in ultra-high dose rate radiation environments for FLASH radiotherapy. The paper discusses saturation effects and recombination correction requirements for detectors operating under UHDR regimes, examines how beam parameters and dose-per-pulse structure affect detector response, and surveys current and emerging dosimetry technologies and methods. The authors note the absence of simple recommendations for detector selection and highlight the need for validated protocols and standardized dosimetric procedures to support clinical translation.
 
 
 ??? note "Abstract"
@@ -4622,6 +4802,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 **TL;DR.** Objective.Existing ultra-high dose rate (UHDR) electron sources lack dose rate independent dosimeters and a calibrated dose control system for accurate delivery. In this study, we aim to develop a custom single-pulse dose monitoring and a real-time dose-based control system for a FLASH enabled clinical linear accelerator (Linac).Approach.A commercially available point scintillator detector was cou…
 
 
+??? abstract "Summary — AI-generated, curator-reviewed"
+    A commercially available plastic scintillator detector coupled to a gated integrating amplifier was developed for real-time pulse-by-pulse dose monitoring and feedback control on a FLASH-enabled clinical linac operating at mean dose rates from 40–380 Gy/s and dose-per-pulse values of 0.3–1.3 Gy/pulse. The scintillator exhibited linearity within ±3% across this dose-rate and dose-per-pulse range but suffered significant radiation damage (16%/kGy) requiring frequent recalibration. Pulse-counting control achieved one-to-one correspondence between intended and delivered pulses, and in vivo dosimetry in mice revealed dose-per-pulse stabilization after an initial 4–5 pulse ramp-up period.
+
+
 ??? note "Abstract"
     Objective.Existing ultra-high dose rate (UHDR) electron sources lack dose rate independent dosimeters and a calibrated dose control system for accurate delivery. In this study, we aim to develop a custom single-pulse dose monitoring and a real-time dose-based control system for a FLASH enabled clinical linear accelerator (Linac).Approach.A commercially available point scintillator detector was coupled to a gated integrating amplifier and a real-time controller for dose monitoring and feedback control loop. The controller was programmed to integrate dose for each radiation pulse and stop the radiation beam when the prescribed dose was delivered. Additionally, the scintillator was mounted in a solid water phantom and placed underneath mice skin forin vivodose monitoring. The scintillator was characterized in terms of its radiation stability, mean dose-rate (Ḋm), and dose per pulse (Dp) dependence.Main results.TheDpexhibited a consistent ramp-up period across ∼4-5 pulse. The plastic scintillator was shown to be linear withḊm(40-380 Gy s-1) andDp(0.3-1.3 Gy Pulse-1) to within +/- 3%. However, the plastic scintillator was subject to significant radiation damage (16%/kGy) for the initial 1 kGy and would need to be calibrated frequently. Pulse-counting control was accurately implemented with one-to-one correspondence between the intended and the actual delivered pulses. The dose-based control was sufficient to gate on any pulse of the Linac.In vivodosimetry monitoring with a 1 cm circular cut-out revealed that during the ramp-up period, the averageDpwas ∼0.045 ± 0.004 Gy Pulse-1, whereas after the ramp-up it stabilized at 0.65 ± 0.01 Gy Pulse-1.Significance.The tools presented in this study can be used to determine the beam parameter space pertinent to the FLASH effect. Additionally, this study is the first instance of real-time dose-based control for a modified Linac at ultra-high dose rates, which provides insight into the tool required for future clinical translation of FLASH-RT.
 
@@ -4639,6 +4823,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 
 
 **TL;DR.** Purpose. This investigation aims to present the characterisation and optimisation of an ultra-high pulse dose rate (UHPDR) electron beam at the PTB facility in Germany.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    PTB characterized a 20 MeV ultra-high pulse dose rate electron beam and developed a Monte Carlo model for dosimetry support. Two beam setups were optimized to deliver dose-per-pulse ranges from 0.13 to 6.7 Gy across different geometries (SSD 70 cm and 90 cm with 2 mm aluminium scattering). The Monte Carlo predictions agreed with measurements within 0.5 mm for R₅₀, 2 mm for beam size, and 1% for flatness. A diamond detector prototype showed promise for relative dosimetry in ultra-high dose rate electron beams.
 
 
 ??? note "Abstract"
@@ -4660,6 +4848,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 **TL;DR.** Detailed characterisation of the Roos secondary standard plane-parallel ionisation chamber has been conducted in a novel 200 MeV Very High Energy Electron (VHEE) beam with reference to the standard 12 MeV electron calibration beam used in our experimental work. Stopping-power-ratios and perturbation factors have been determined for both beams and used to calculated the beam quality correction fact…
 
 
+??? abstract "Summary — AI-generated, curator-reviewed"
+    This work characterizes the Roos plane-parallel ionization chamber in a 200 MeV very high energy electron (VHEE) beam using Geant4 Monte Carlo simulations, determining beam quality correction factors by comparison with a standard 12 MeV calibration beam. Stopping-power ratios and perturbation factors were computed across multiple charged-particle transport parameters. Beam quality corrections account for approximately 10% lower dose than uncorrected calculations, and the results resolve measurement artifacts such as collection efficiencies exceeding 100%, thereby improving accuracy in absorbed-dose determination and ion recombination assessment in secondary standard chambers.
+
+
 ??? note "Abstract"
     Detailed characterisation of the Roos secondary standard plane-parallel ionisation chamber has been conducted in a novel 200 MeV Very High Energy Electron (VHEE) beam with reference to the standard 12 MeV electron calibration beam used in our experimental work. Stopping-power-ratios and perturbation factors have been determined for both beams and used to calculated the beam quality correction factor using the Geant4 general purpose MC code. These factors have been calculated for a variety of charged particle transport parameters available in Geant4 which were found to pass the Fano cavity test. Stopping-power-ratios for the 12 MeV electron calibration beam quality were found to agree within uncertainties to that quoted by current dosimetry protocols. Perturbation factors were found to vary by up-to 4% for the calibration beam depending on the parameter configuration, compared with only 0.8% for the VHEE beam. Beam quality correction factors were found to describe an approximately 10% lower dose than would be originally calculated if a beam quality correction were not accounted for. Moreover, results presented here largely resolve unphysical chamber measurements, such as collection efficiencies greater than 100%, and assist in the accurate determination of absorbed dose and ion recombination in secondary standard ionisation chambers.
 
@@ -4677,6 +4869,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 
 
 **TL;DR.** Objective.With increasing investigation of the so-called FLASH effect, the need for accurate real time dosimetry for ultra-high dose rates is also growing. Considering the ultra-high dose-per-pulse (DPP) necessary to produce the ultra-high dose rates for investigations of the FLASH effect, real time dosimetry is a major challenge.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    The study investigates the response of synthetic single-crystal diamond detectors (microDiamond and prototypes) exposed to ultra-high dose-per-pulse electron beams with dose-per-pulse up to 6.5 Gy and 2.5 μs pulse duration, comparing against alanine dosimeters as dose-rate-independent reference. Commercial microDiamond detectors showed non-linearity at ultra-high DPP, but the work demonstrates this limitation is not intrinsic to the detector principle; linearity can be extended by reducing sensitivity and minimizing series resistance. The findings support suitability of diamond Schottky photodiodes for FLASH radiotherapy dosimetry at electron linear accelerators.
 
 
 ??? note "Abstract"
@@ -4698,6 +4894,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 **TL;DR.** The ARRONAX cyclotron facility offers the possibility to deliver proton beams from low to ultra-high dose rates (UHDR). As a good control of the dosimetry is a prerequisite of UHDR experimentations, we evaluated in different conditions the usability and the dose rate dependency of several radiochromic films commonly used for dosimetry in radiotherapy.
 
 
+??? abstract "Summary — AI-generated, curator-reviewed"
+    Evaluation of radiochromic film dose-rate dependency for proton beam dosimetry at ultra-high dose rates using the ARRONAX cyclotron. Three film types (GAFchromic EBT3, EBT-XD, and OrthoChromic OC-1) were irradiated at mean dose rates from 0.25 to 7500 Gy/s across doses of 2–130 Gy. EBT3 and EBT-XD showed dose-rate-dependent overresponse above 10 Gy that increased with both dose rate and dose; OC-1 films demonstrated dose-rate independence up to 7500 Gy/s above 3 Gy. Beam structure (single vs. multiple pulses) did not affect film response.
+
+
 ??? note "Abstract"
     PURPOSE: The ARRONAX cyclotron facility offers the possibility to deliver proton beams from low to ultra-high dose rates (UHDR). As a good control of the dosimetry is a prerequisite of UHDR experimentations, we evaluated in different conditions the usability and the dose rate dependency of several radiochromic films commonly used for dosimetry in radiotherapy. METHODS: We compared the dose rate dependency of three types of radiochromic films: GAFchromic™ EBT3 and GAFchromic™ EBT-XD (Ashland Inc., Wayne, NJ, USA), and OrthoChromic OC-1 (OrthoChrome Inc., Hillsborough, NJ, USA), after proton irradiations at various mean dose rates (0.25, 40, 1500, and 7500 Gy/s) and for 10 doses (2-130 Gy). We also evaluated the dose rate dependency of each film considering beam structures, from single pulse to multiple pulses with various frequencies. RESULTS: EBT3 and EBT-XD films showed differences of response between conventional (0.25 Gy/s) and UHDR (7500 Gy/s) conditions, above 10 Gy. On the contrary, OC-1 films did not present overall difference of response for doses except below 3 Gy. We observed an increase of the netOD with the mean dose rate for EBT3 and EBT-XD films. OC-1 films did not show any impact of the mean dose rate up to 7500 Gy/s, above 3 Gy. No difference was found based on the beam structure, for all three types of films. CONCLUSIONS: EBT3 and EBT-XD radiochromic films should be used with caution for the dosimetry of UHDR proton beams over 10 Gy. Their overresponse, which increases with mean dose rate and dose, could lead to non-negligible overestimations of the absolute dose. OC-1 films are dose rate independent up to 7500 Gy/s in proton beams. Films response is not impacted by the beam structure. A broader investigation of the usability of OC-1 films in UHDR conditions should be conducted at intermediate and higher mean dose rates and other beam energies.
 
@@ -4717,11 +4917,38 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 **TL;DR.** Key factors in FLASH treatments are the ultra-high dose rate (UHDR) and the time structure of the beam delivery. Measurement of the time structure in pencil beam scanning (PBS) proton FLASH treatments is challenging for many types of detectors since high temporal resolution is needed.
 
 
+??? abstract "Summary — AI-generated, curator-reviewed"
+    A fiber-coupled scintillator detector system with 50 kHz sampling rate was developed to measure spot duration and beam-transition timing during pencil beam scanning proton ultra-high dose rate delivery at 250 MeV and 215 nA beam current. Phantom experiments with 305 scan sequences (1–35 spots each) and preclinical mouse irradiations (30.5–44.2 Gy, 35 spots, 84.1–92.5 Gy/s mean dose rate) showed that logged spot durations agreed with measurements to within −0.39 to +0.13 ms for individual spots, with systematic errors in first and last spots of a sequence; measured field dose rates agreed with log files to ±0.02 Gy/s root mean square difference.
+
+
 ??? note "Abstract"
     PURPOSE: Key factors in FLASH treatments are the ultra-high dose rate (UHDR) and the time structure of the beam delivery. Measurement of the time structure in pencil beam scanning (PBS) proton FLASH treatments is challenging for many types of detectors since high temporal resolution is needed. In this study, a fast scintillator detector system was developed and used to measure the individual spot durations as well as the time when the beam moves between two positions (transition duration) during PBS proton FLASH and UHDR treatments. The spot durations were compared with machine log-file recordings. METHODS: A detector system based on inorganic scintillating crystals was developed. The system consisted of four detector probes made of a sub-millimeter ZnSe:O crystal that was coupled via an optical fiber to an optical reader with 50 kHz sampling rate. The detector system was used in two experiments, both performed with a PBS proton beam with 250 MeV beam energy and 215 nA requested nozzle beam current. The sampling rate enabled multiple measurements during each spot delivery and during the beam transition between spots. First, the detector was tested in a phantom experiment, where a total of 305 scan sequences were delivered to the four detectors. The number of spots delivered without beam interruption in a single scan sequence ranged from one to 35. The spot duration and transition duration were measured for each individual spot. Secondly, the detector system was used in vivo in preclinical experiments with FLASH irradiation of mouse legs placed in the entrance plateau of the beam. A single detector was placed 1 cm downstream of the irradiated mouse leg. The mouse dose ranged from 30.5 to 44.2 Gy and the field consisted of 35 spots. The spot durations as well as the mean dose rate (field dose divided by the measured field duration) for each mouse were determined using the detector and then compared with the corresponding log files. RESULTS: The phantom experiment showed that the logged total duration of an uninterrupted spot sequence was consistently shorter than the measured duration with a difference of -0.252 ms (95% confidence interval: \[-0.255, -0.249 ms\]). This corresponded to 0.05%-0.07% of the spot sequence duration in the mice experiments. For individual spots, the mean ± 1SD difference between logged and measured spot duration was -0.39 ± 0.05 ms for the first spot in a sequence, 0.13 ± 0.04 ms for the last spot in a sequence, and -0.0017 ± 0.09 ms for the intermediate spots in a sequence. The measured spot transition durations were 0.20 ± 0.04 ms (5.1 mm horizontal steps) and 0.50 ± 0.04 ms (5.0 mm vertical steps). For the mouse experiments, the mean dose rate calculated from the measured field duration was 84.1-92.5 Gy/s. It agreed with log files with a root mean square difference of 0.02 Gy/s. CONCLUSIONS: Fiber-coupled scintillator detectors were designed with sufficient temporal resolution to measure the spot and transition duration during PBS proton UHDR deliveries. Their small volume makes them feasible for in vivo use in preclinical FLASH studies. The logged spot durations were in excellent agreement with measurements but showed small systematic errors in the logged duration for the first and last spot in a sequence.
 
 
 [PubMed](https://pubmed.ncbi.nlm.nih.gov/35076947/) · [DOI](https://doi.org/10.1002/mp.15486)
+
+
+---
+
+### Technical note: Validation of an ultrahigh dose rate pulsed electron beam monitoring system using a current transformer for FLASH preclinical studies.
+
+*Gonçalves Jorge P, Grilj V, Bourhis J, Vozenin MC, Germond JF, Bochud F et al.* — Medical physics (2022)  
+
+<span class="badge oa">Open access</span> <span class="badge tag">Beam Delivery &amp; Technology</span> <span class="badge tag">Physics &amp; Dosimetry</span> <span class="badge tag">Clinical &amp; Translational</span>
+
+
+**TL;DR.** The Oriatron eRT6 is a linear accelerator (linac) used in FLASH preclinical studies able to reach dose rates ranging from conventional (CONV) up to ultrahigh (UHDR). This work describes the implementation of commercially available beam current transformers (BCTs) as online monitoring tools compatible with CONV and UHDR irradiations for preclinical FLASH studies.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    This work describes implementation and validation of commercially available beam current transformers (BCTs) as online beam monitoring systems for the Oriatron eRT6 linear accelerator operating at both conventional and ultra-high dose rates in preclinical FLASH studies with pulsed electrons. Linear relationships between exit charge measured by BCTs and absorbed dose to water were established with uncertainties of 0.5% in conventional mode and 3% in ultra-high dose rate mode. Short- and long-term stabilities of the dose-to-charge ratio were below 1.6% across both operational modes, demonstrating suitability for dosimetric monitoring and physics parameter verification.
+
+
+??? note "Abstract"
+    PURPOSE: The Oriatron eRT6 is a linear accelerator (linac) used in FLASH preclinical studies able to reach dose rates ranging from conventional (CONV) up to ultrahigh (UHDR). This work describes the implementation of commercially available beam current transformers (BCTs) as online monitoring tools compatible with CONV and UHDR irradiations for preclinical FLASH studies. METHODS: Two BCTs were used to measure the output of the Oriatron eRT6 linac. First, the correspondence between the set nominal beam parameters and those measured by the BCTs was checked. Then, we established the relationship between the total exit charge (measured by BCTs) and the absorbed dose to water. The influence of the pulse width (PW) and the pulse repetition frequency (PRF) at UHDR was characterized, as well as the short- and long-term stabilities of the relationship between the exit charge and the dose at CONV and UHDR. RESULTS: The BCTs were able to determine consistently the number of pulses, PW, and PRF. For fixed PW and pulse height, the exit charge measured from BCTs was correlated with the dose, and linear relationships were found with uncertainties of 0.5 % and 3 % in CONV and UHDR mode, respectively. Short- and long-term stabilities of the dose-to-charge ratio were below 1.6 %. CONCLUSIONS: We implemented commercially available BCTs and demonstrated their ability to act as online beam monitoring systems to support FLASH preclinical studies with CONV and UHDR irradiations. The implemented BCTs support dosimetric measurements, highlight variations among multiple measurements in a row, enable monitoring of the physics parameters used for irradiation, and are an important step for the safety of the clinical translation of FLASH radiation therapy.
+
+
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/35066878/) · [DOI](https://doi.org/10.1002/mp.15474) · [Full text (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9303205/)
 
 
 ---
@@ -4734,6 +4961,10 @@ Detectors, reference dosimetry, beam monitoring and dose measurement under ultra
 
 
 **TL;DR.** FLASH radiotherapy (RT) is an emerging technique in which beams with ultra-high dose rates (UH-DR) and dose per pulse (UH-DPP) are used. Commercially available active real-time dosimeters have been shown to be unsuitable in such conditions, due to severe response nonlinearities.
+
+
+??? abstract "Summary — AI-generated, curator-reviewed"
+    A novel diamond Schottky diode detector was designed, fabricated, and characterized for dosimetry at ultra-high dose rate and dose-per-pulse conditions. The detector response linearity was systematically investigated using electron beams up to approximately 26 Gy/pulse and 1 kGy/s dose rate. By optimizing active volume size and series resistance, the prototype achieved linear response to at least 20 Gy/pulse. Percentage depth dose measurements at three different applicators (3.5, 17.2, and 20.6 Gy/pulse) showed excellent superimposition, confirming dose-rate-independent detector linearity. The work addresses practical challenges including high instantaneous currents requiring electrometer compatibility.
 
 
 ??? note "Abstract"

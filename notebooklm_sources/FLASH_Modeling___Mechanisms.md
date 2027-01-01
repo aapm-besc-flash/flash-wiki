@@ -1,11 +1,55 @@
 # FLASH Radiotherapy Literature — Modeling & Mechanisms
-AAPM BESC FLASH Working Group. Corpus generated 2026-12-02. 170 papers.
+AAPM BESC FLASH Working Group. Corpus generated 2027-01-01. 172 papers.
 
 Each entry below is one peer-reviewed publication: title, authors, journal/year, identifiers, and the authors' abstract.
 
 ---
 
-## 1. Monte Carlo simulations as the cornerstone of next-generation patient-specific quality assurance in particle therapy.
+## 1. Intra-pulse and inter-pulse reactions of FLASH radiation with different pulse structures.
+Authors: Chen J, Zhang W, Lv J, Luo Y, Wang H, Zhao Z, Yan X, Wang B et al.
+Journal: International journal of radiation oncology, biology, physics (2026)
+Identifiers: PMID 43234352; DOI 10.1016/j.ijrobp.2026.12.018
+URL: https://pubmed.ncbi.nlm.nih.gov/43234352/
+Category: Modeling & Mechanisms | Tags: Modeling & Mechanisms, Beam Delivery & Technology, Physics & Dosimetry
+
+Abstract: PURPOSE: The chemical mechanism underlying the biological FLASH responses remains elusive, particularly regarding the distinct roles of pulse parameters. This study aimed to clarify how pulse structure modulates radical reaction kinetics in pure water under pulsed ultra-high-dose-rate radiation and to resolve debates concerning dose per pulse (DPP) versus mean dose rate metrics. METHODS AND MATERIALS: Pure water was irradiated using a 6 MeV linear accelerator under varying pulse conditions (DPP: 0.74-4.00 Gy; pulse repetition frequency (PRF): 1-100 Hz; pulse width: 2-4 μs). Hydrogen peroxide (H2O2) and hydroxyl radical (·OH) yields were quantified using Amplex Red and terephthalic acid assays, respectively. A hybrid computational approach was employed, combining TOPAS-nBio Monte Carlo simulations for the heterogeneous phase (<1 μs) with a custom-developed kinetic model for the homogeneous phase (>1 μs) to simulate inter-pulse radical interactions. RESULTS: Experiments and simulations revealed two distinct mechanisms together: high DPP shifted ·OH consumption from self-recombination to reactions with other radicals (intra-pulse effect), dominating ·OH half-life modulation; conversely, high PRF promoted the accumulation of long-lived superoxide radicals across consecutive pulses (inter-pulse effect), significantly influencing H2O2 yields. CONCLUSIONS: Inter-track radical recombination under FLASH irradiation occurs primarily during the homogeneous phase. These findings suggest a possible chemical contribution to pulse-structure-dependent radical kinetics under FLASH-like irradiation conditions.
+
+---
+
+## 2. Direct capture of the electron cycle in water under extreme proton dose-rates.
+Authors: Praßelsperger A, Kennedy JP, Bachhammer M, Liese J, Schmidt AK, Schweiger F, Chen X, Pohle T et al.
+Journal: Nature communications (2026)
+Identifiers: PMID 43212314; DOI 10.1038/s41467-026-80052-3; PMC PMC13886286 (open access)
+URL: https://pubmed.ncbi.nlm.nih.gov/43212314/
+Category: Modeling & Mechanisms | Tags: Physics & Dosimetry, Beam Delivery & Technology, Modeling & Mechanisms
+
+Abstract: The polar nature of the H2O molecule defines the properties of liquid water. Similarly, the nanoscopic action of ionizing species in water seeds a picosecond-scale (10-12 s) polarization response that drives the radiolytic cascades which eventually lead to, for example, radiation triggered DNA damage. To date, however, the correlation between these multiscale processes remains unclear, especially at ultra-high dose-rates. Here, we directly capture the full life-cycle of hydrated electrons in liquid water irradiated by laser-accelerated protons at dose-rates up to 1013Gy s-1. Our measurements reveal that secondary electron hydration is delayed by up to 173 ± 4 ps, while the lifetime of these electrons collapses, when compared to observations at lower dose-rates, to 21 ± 3 ns. This modified temporal evolution is shown to be driven by inter-track interactions which also feature enhanced recombination. Enabled by high-precision laser-based accelerator mapping on picosecond time-frames, this work reveals a regime of ultra-high dose-rate interaction, dominated by nano-dosimetric picosecond-scale material dynamics. These insights could be crucial for tuning radio-chemical triggers via dose-rate effects with particularly high precision and contribute to transformative advances in the understanding of radiation damage.
+
+---
+
+## 3. Corrigendum: A generalized phenomenological model of oxygen depletion for FLASH particle radiotherapy: evidence fromin vitrodata (2026Phys. Med. Biol. 71 205031).
+Authors: Fu K, Gan JK, Yagi M, Chua CGA, Lee KH, Lew KS, Koh CWY, Minami K et al.
+Journal: Physics in medicine and biology (2026)
+Identifiers: PMID 43146571; DOI 10.1088/1361-6560/aec496
+URL: https://pubmed.ncbi.nlm.nih.gov/43146571/
+Category: Modeling & Mechanisms | Tags: Modeling & Mechanisms, Radiobiology
+
+Abstract: (no abstract available)
+
+---
+
+## 4. Temporal delivery, biological context and predictive modelling of normal tissue sparing in FLASH radiotherapy.
+Authors: Whitmore L, Corvino A, Mutahar AZI, Thakur B, Dai X, Loo BW, Dirbas FM
+Journal: ArXiv (2026)
+Identifiers: PMID 43134770; PMC PMC13826752 (open access)
+URL: https://pubmed.ncbi.nlm.nih.gov/43134770/
+Category: Modeling & Mechanisms | Tags: Radiobiology, Physics & Dosimetry, Modeling & Mechanisms
+
+Abstract: APPROACH: We identified 101 preclinical in vivo publications comparing FLASH and conventional irradiation through October 2026. Dose-modifying factors (DMFs) and adverse event rates quantified sparing and residual injury. Regularised logistic regression with leave-one-publication-out validation assessed electron delivery parameters. Thresholds were evaluated using publication-grouped five-fold cross-validation. Sensitivity analyses examined outcome definition and documented conventional injury. MAIN RESULTS: NTS was reported in 254/383 conditions (66.3%) across 79 publications: 68.5% of single-exposure and 42.4% of multi-day conditions. Publication-balanced mean DMFs for single exposures were 1.38 for skin and 1.09 for gastrointestinal injury. Adding dose per pulse (DPP) to models including dose and tissue increased AUROC from 0.421 to 0.583 for single exposures and from 0.511 to 0.683 with multi-day treatments included. Restriction to conditions with documented conventional injury reduced the respective AUROC gains from 0.162 to 0.086 and from 0.172 to 0.098; both 95% confidence intervals included zero. Candidate DPP thresholds varied with schedule inclusion and discriminated poorly across publications. SIGNIFICANCE: DPP improved prediction of reported NTS beyond dose and tissue, highlighting the relevance of temporal beam structure. These findings inform experimental design and the refinement of FLASH delivery criteria accounting for biological response and treatment schedule.
+
+---
+
+## 5. Monte Carlo simulations as the cornerstone of next-generation patient-specific quality assurance in particle therapy.
 Authors: Grevillot L
 Journal: Frontiers in oncology (2026)
 Identifiers: PMID 43100638; DOI 10.3389/fonc.2026.2007889; PMC PMC13808824 (open access)
@@ -16,18 +60,18 @@ Abstract: Phantom-based Patient-Specific QA (PSQA) methods are resource-intensiv
 
 ---
 
-## 2. A multi-scale extension of the oxygen effect-incorporated stochastic microdosimetric kinetic model for FLASH radiotherapy: unifying radiochemical pathways and macroscopic inter-track saturation.
-Authors: Yagi M, Minami K, Gan JK, Fu K, Lim W, Chua CGA, Lew KS, Koh CWY et al.
+## 6. A multi-scale extension of the oxygen effect-incorporated stochastic microdosimetric kinetic model for FLASH radiotherapy: unifying radiochemical pathways and macroscopic inter-track saturation.
+Authors: Yagi M, Minami K, Gan JK, Fu K, Lim Han Yi W, Chua CGA, Lew KS, Koh WYC et al.
 Journal: Physics in medicine and biology (2026)
 Identifiers: PMID 43097727; DOI 10.1088/1361-6560/aec757
 URL: https://pubmed.ncbi.nlm.nih.gov/43097727/
 Category: Modeling & Mechanisms | Tags: Modeling & Mechanisms, Physics & Dosimetry, Radiobiology, Clinical & Translational
 
-Abstract: Objective This study aims to develop a unified biophysical framework to resolve prevailing paradoxes in FLASH radiotherapy, including normoxic protection, high-LET sparing, and phenotypic variability, which macroscopic radiochemical models cannot consistently explain.&#xD;Approach We established the Multi-Scale Oxygen effect-incorporated Stochastic Microdosimetric Kinetic (MS-OSMK) model utilizing an Event-by-Event formalism. This framework integrates radiolytic oxygen depletion (ROD, characterized by depletion rate g), radical recombination (RR), and introduces a novel macroscopic inter-track saturation mechanism (threshold D_"sat" ). Model parameters were optimized via global simultaneous fitting to clonogenic survival datasets. A rigorous ablation study employing the Akaike Information Criterion (AIC) and newly developed phase-space visualizations, namely sparing advantage and mechanistic contribution maps, was conducted to isolate specific drivers.&#xD;Main results The comprehensive MS-OSMK model achieved the lowest AIC, statistically validating the necessity of integrating physical and chemical pathways. Contribution maps revealed profound phenotypic dependence: protection in low-metabolic HDF cells (g=0.00 "mmHg\/Gy" ) was strictly governed by oxygen-independent physical saturation (D_"sat" =8.2 "Gy" ), whereas highly oxidative HSG cells (g=2.00 "mmHg\/Gy" ) were driven by a robust ROD-saturation synergy (D_"sat" =1.7 "Gy" ). Furthermore, advantage maps visually quantified that significant normoxic sparing mathematically necessitates dual thresholds: ultra-high dose rates and large fractional doses (≧10 "Gy" ). By decoupling intra-track overkill from macroscopic saturation, the model successfully resolved the high-LET paradox.&#xD;Significance The MS-OSMK model provides a robust computational foundation that resolves major FLASH paradoxes without non-physical parameterization. It reveals that the FLASH effect is not a universal "normal-tissue advantage" but a highly dynamic, phenotype-dependent synergy of physical and chemical mechanisms, thereby establishing a rigorous theoretical basis for future clinical translation.
+Abstract: Objective.This study aims to develop a unified biophysical framework to resolve prevailing paradoxes in FLASH radiotherapy, including normoxic protection, high-linear energy transfer (LET) sparing, and phenotypic variability, which macroscopic radiochemical models cannot consistently explain.Approach.We established the multi-scale oxygen effect-incorporated stochastic microdosimetric kinetic (MS-OSMK) model incorporating a second-order event-based stochastic approximation based on an Event-by-Event representation. This framework integrates radiolytic oxygen depletion (ROD, characterized by depletion rate), radical recombination, and introduces a novel macroscopic inter-track saturation mechanism (threshold). Model parameters were optimized via global simultaneous fitting to clonogenic survival datasets. A rigorous ablation study employing the Akaike Information Criterion (AIC) and newly developed phase-space visualizations, namely sparing advantage and mechanistic contribution maps, was conducted to isolate specific drivers.Main results.The comprehensive MS-OSMK model achieved the lowest AIC, indicating that the comprehensive model provided the best relative fit among the tested models. Contribution maps revealed profound phenotypic dependence: protection in low-metabolic Human dermal fibroblast cells () was strictly governed by oxygen-independent physical saturation (), whereas highly oxidative HSG cells () were driven by a robust ROD-saturation synergy (). Furthermore, advantage maps visually quantified that significant normoxic sparing mathematically necessitates dual thresholds: ultra-high dose rates and large fractional doses (). By decoupling intra-track overkill from macroscopic saturation, the model successfully resolved the high-LET paradox.Significance.The MS-OSMK model provides a robust computational foundation that resolves major FLASH paradoxes without non-physical parameterization. It reveals that the FLASH effect is not a universal 'normal-tissue advantage' but a highly dynamic, phenotype-dependent synergy of physical and chemical mechanisms, thereby establishing a rigorous theoretical basis for future clinical translation.
 
 ---
 
-## 3. A condensed matter inspired framework for the FLASH effect in radiotherapy.
+## 7. A condensed matter inspired framework for the FLASH effect in radiotherapy.
 Authors: Shvydka D, Karpov V, Gupta N
 Journal: Medical physics (2026)
 Identifiers: PMID 43040609; DOI 10.1002/mp.70764
@@ -38,18 +82,18 @@ Abstract: BACKGROUND: The FLASH radiation treatment utilizes ultra-high dose rat
 
 ---
 
-## 4. Data-driven evaluation of quantitative metrics and models for normal-tissue sparing in FLASH radiotherapy.
-Authors: Hecker Á, Fix MK, Manser P, Poulsen PR, Moeckli R, Böhlen TT
+## 8. Data-driven evaluation of quantitative metrics and models for normal-tissue sparing in FLASH radiotherapy.
+Authors: Hecker Á, K Fix M, Manser P, Poulsen P, Moeckli R, T Böhlen T
 Journal: Physics in medicine and biology (2026)
 Identifiers: PMID 43024961; DOI 10.1088/1361-6560/aec215
 URL: https://pubmed.ncbi.nlm.nih.gov/43024961/
 Category: Modeling & Mechanisms | Tags: Radiobiology, Treatment Planning & Optimization, Beam Delivery & Technology, Clinical & Translational
 
-Abstract: OBJECTIVE: Preclinical studies demonstrated that ultrahigh dose rate (UHDR) irradiation can spare normal tissue compared to conventional dose rate (CDR) irradiation while maintaining tumor control. However, the conditions and magnitude of that FLASH sparing remain uncertain, limiting clinical translation. Most proposed metrics and models for predicting FLASH sparing lack rigorous experimental validation. This study systematically benchmarks them against extensive in vivo data. APPROACH: Normal tissue toxicity electron and proton data comparing CDR and UHDR irradiations were compiled from murine skin, gut, and zebrafish studies. The dataset encompassed single-fraction, fractionated, dose-rate scan, and split-dose experiments.Isoeffective dose ratios were derived, referred to as FLASH-modifying factors (FMF).Metrics exhibiting the strongest correlations with experimental data were identified and used to model FMF via empirical transition functions. Model performance was compared for two metric-based models established in this work and proposed models from literature, including the FLASH effectiveness and equilibrium state dynamics (ESD) models. MAIN RESULTS: FMF correlated stronger with fractional dose (Spearman's ρ ≈ -0.64) than with total dose (ρ ≈ -0.11), following a piecewise-linear dependence in terms of FMF-weighted dose versus dose. Among the investigated temporal dose delivery metrics, mean and pencil beam scanning (PBS) dose rates showed the strongest correlations (ρ ≈ -0.75 to -0.80) and the associated FMF values were well captured by exponential relationships. Metrics such as dose-averaged dose rate and UHDR-contribution did not account for loss of FLASH sparing due to delivery pauses. The ESD model provided a more accurate description of FMF than metric-based models or the FLASH-effectiveness model. SIGNIFICANCE: Among the assessed metrics, fractional dose combined with mean or PBS dose rate best captured FLASH-induced normal-tissue sparing, while ESD models provided the highest descriptive accuracy across all evaluated datasets. Validating FLASH metrics and models is essential to standardize FLASH treatment planning, inform delivery system design, and enable optimized clinical translation.
+Abstract: Objective.Preclinical studies demonstrated that ultra-high dose rate (UHDR) irradiation can spare normal tissue compared to conventional dose rate (CDR) irradiation while maintaining tumor control. However, the conditions under which FLASH sparing occurs and the magnitude of this effect remain uncertain, limiting clinical translation. Most proposed metrics and models for predicting FLASH sparing lack rigorous experimental validation. This study systematically benchmarks them against extensivein vivodata.Approach.Normal tissue toxicity electron and proton data comparing CDR and UHDR irradiations were compiled from murine skin, gut, and zebrafish studies. The dataset encompassed single-fraction, fractionated, dose-rate scan, and split-dose experiments. Isoeffective dose ratios were derived, referred to as FLASH-modifying factors (FMF). Metrics exhibiting the strongest correlations with experimental data were identified and used to model FMF via empirical transition functions. Model performance was compared for two metric-based models established in this work and proposed models from literature, including the FLASH effectiveness and equilibrium state dynamics (ESD) models.Main results.FMF correlated stronger with dose per fraction (Spearman's) than with total dose (), following a piecewise-linear dependence in terms of FMF-weighted dose versus dose. Among the investigated temporal dose delivery metrics, mean and pencil beam scanning (PBS) dose rates showed the strongest correlations (to) and the associated FMF values were well captured by exponential relationships. Metrics such as dose-averaged dose rate and UHDR-contribution did not account for loss of FLASH sparing due to delivery pauses. The ESD model provided a more accurate description of FMF than metric-based models or the FLASH-effectiveness model.Significance.Fractional dose, combined with mean or PBS dose rate, and the ESD model best captured FLASH-induced normal-tissue sparing across the evaluated datasets. Validating FLASH metrics and models, including against human tissue, is essential to standardize FLASH treatment planning, inform delivery system design, and enable optimized clinical translation.
 
 ---
 
-## 5. An evaluation of Geant4-DNA early radiochemical yields.
+## 9. An evaluation of Geant4-DNA early radiochemical yields.
 Authors: Paillet A, Tran HN, Zein S, Fattori S, Okada S, Ramos-Méndez JR, Anh LT, Ivantchenko V et al.
 Journal: Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB) (2026)
 Identifiers: PMID 43019649; DOI 10.1016/j.ejmp.2026.107214
@@ -60,7 +104,7 @@ Abstract: PURPOSE: To evaluate Geant4-DNA for the simulation of radiochemical yi
 
 ---
 
-## 6. Geant4-DNA Simulation of the Oxygen Depletion Coefficient and the Relative Change in OER in Proton-Irradiated Oxygenated Water.
+## 10. Geant4-DNA Simulation of the Oxygen Depletion Coefficient and the Relative Change in OER in Proton-Irradiated Oxygenated Water.
 Authors: Wu C, Han Y, Zhou F, Zhou Y, Tang Q
 Journal: International journal of molecular sciences (2026)
 Identifiers: PMID 42883961; DOI 10.3390/ijms27198716; PMC PMC13664797 (open access)
@@ -71,7 +115,7 @@ Abstract: FLASH radiotherapy delivers therapeutic doses at ultra-high dose rates
 
 ---
 
-## 7. Metrology, Standards, and Mission: Synopsis of the 2026 Annual Meeting of the Council on Ionizing Radiation Measurements and Standards (CIRMS).
+## 11. Metrology, Standards, and Mission: Synopsis of the 2026 Annual Meeting of the Council on Ionizing Radiation Measurements and Standards (CIRMS).
 Authors: Culberson WS, Mickum S, Walter-Denzin A, Becker SJ, Morató S, Lambeck J, Mate-Kole E, Fifield LS et al.
 Journal: Health physics (2026)
 Identifiers: PMID 42841774; DOI 10.1097/HP.0000000000002218; PMC PMC13674516 (open access)
@@ -82,7 +126,7 @@ Abstract: The Council on Ionizing Radiation Measurements and Standards (CIRMS) i
 
 ---
 
-## 8. A generalized phenomenological model of oxygen depletion for FLASH particle radiotherapy: evidence fromin vitrodata.
+## 12. A generalized phenomenological model of oxygen depletion for FLASH particle radiotherapy: evidence fromin vitrodata.
 Authors: Fu K, Gan JK, Yagi M, Chua CGA, Lee KH, Lew KS, Koh CWY, Minami K et al.
 Journal: Physics in medicine and biology (2026)
 Identifiers: PMID 42833250; DOI 10.1088/1361-6560/aeb05e
@@ -93,7 +137,7 @@ Abstract: Objective.Ultra-high dose rate (uHDR: FLASH) radiotherapy reduces norm
 
 ---
 
-## 9. Radiolytic yields and peroxyl-radical kinetics predict the LET and oxygenation dependence of FLASH radiotherapy normal-tissue sparing.
+## 13. Radiolytic yields and peroxyl-radical kinetics predict the LET and oxygenation dependence of FLASH radiotherapy normal-tissue sparing.
 Authors: Younous K, Sebihi R, Kafhali ME, Allah AW
 Journal: Physics in medicine and biology (2026)
 Identifiers: PMID 42826755; DOI 10.1088/1361-6560/aeafa6
@@ -104,7 +148,7 @@ Abstract: Objective.FLASH radiotherapy spares normal tissue at ultra-high dose r
 
 ---
 
-## 10. Physicochemical modeling of electron FLASH to identify the roles of oxygen, aqueous electrons and causal radical recombination effects underlying them.
+## 14. Physicochemical modeling of electron FLASH to identify the roles of oxygen, aqueous electrons and causal radical recombination effects underlying them.
 Authors: Thomas WS, Cao X, Gladstone DJ, Swartz HM, Pogue BW
 Journal: Physics in medicine and biology (2026)
 Identifiers: PMID 42777776; DOI 10.1088/1361-6560/aeabe5; PMC PMC13673125 (open access)
@@ -115,7 +159,7 @@ Abstract: Objective.Ultra-high dose-rate (UHDR) irradiation reduces normal-tissu
 
 ---
 
-## 11. Fractal geometry-governed oxygen diffusion: tumors vs. normal tissues.
+## 15. Fractal geometry-governed oxygen diffusion: tumors vs. normal tissues.
 Authors: Valizadeh N, Rahimi R, Abolfath R
 Journal: Physics in medicine and biology (2026)
 Identifiers: PMID 42777768; DOI 10.1088/1361-6560/aeabe7
@@ -126,7 +170,7 @@ Abstract: Objective.To develop a geometry-governed diffusion framework that expl
 
 ---
 
-## 12. Pulse width-dependent Monte Carlo source modeling for ultra-high dose rate electron beams.
+## 16. Pulse width-dependent Monte Carlo source modeling for ultra-high dose rate electron beams.
 Authors: Henao Isaza Á, López Paz I, Guardiola C, Sebastián Moreno J, Heinrich S
 Journal: Physics in medicine and biology (2026)
 Identifiers: PMID 42748957; DOI 10.1088/1361-6560/aea8c4
@@ -137,7 +181,7 @@ Abstract: Objective.The emergence of ultra-high dose rate (UHDR) electron beams 
 
 ---
 
-## 13. Gold Nanoparticle-Mediated DNA Damage Under FLASH Electron-Beam Irradiation: A Monte Carlo Study.
+## 17. Gold Nanoparticle-Mediated DNA Damage Under FLASH Electron-Beam Irradiation: A Monte Carlo Study.
 Authors: Kim CD, Chow JCL
 Journal: Nanomaterials (Basel, Switzerland) (2026)
 Identifiers: PMID 42726591; DOI 10.3390/nano16171116; PMC PMC13567625 (open access)
@@ -148,7 +192,7 @@ Abstract: FLASH radiotherapy, which delivers radiation at ultrahigh dose rates (
 
 ---
 
-## 14. TOPAS-nBio simulation of the impact of ultrahigh dose rate and oxygen concentration on the Fenton reaction using the Fricke solution.
+## 18. TOPAS-nBio simulation of the impact of ultrahigh dose rate and oxygen concentration on the Fenton reaction using the Fricke solution.
 Authors: Chaoui M, Shin WG, Bouhali O, Schuemann J, Ramos-Méndez J, Tayalati Y
 Journal: Medical physics (2026)
 Identifiers: PMID 42563395; DOI 10.1002/mp.70576; PMC PMC13447943 (open access)
@@ -159,7 +203,7 @@ Abstract: BACKGROUND: Preclinical studies have shown that FLASH radiotherapy (FL
 
 ---
 
-## 15. Pulse-resolved tumor control probability modeling for FLASH radiotherapy using a variable-time treatment-course framework.
+## 19. Pulse-resolved tumor control probability modeling for FLASH radiotherapy using a variable-time treatment-course framework.
 Authors: Lee TK
 Journal: Physics in medicine and biology (2026)
 Identifiers: PMID 42546758; DOI 10.1088/1361-6560/ae944e
@@ -170,7 +214,7 @@ Abstract: Objective.FLASH radiotherapy introduces beam temporal structure at the
 
 ---
 
-## 16. Review of oxygen measurement and relevance to the mechanisms of FLASH radiotherapy.
+## 20. Review of oxygen measurement and relevance to the mechanisms of FLASH radiotherapy.
 Authors: Pogue BW, Hunter DI, Narita C, Thomas WS, Cao X, Swartz HM
 Journal: ArXiv (2026)
 Identifiers: PMID 42539085; PMC PMC13419626 (open access)
@@ -181,7 +225,7 @@ Abstract: FLASH radiotherapy (FLASH-RT) is the phenomenon of relative sparing of
 
 ---
 
-## 17. Modeling and detection of acoustic waves induced by ultra-high-dose-rate electron beams from a radiotherapy linear accelerator.
+## 21. Modeling and detection of acoustic waves induced by ultra-high-dose-rate electron beams from a radiotherapy linear accelerator.
 Authors: Hu X, Yang Q, Zhou L, Wang J, Wu D
 Journal: Biomedical physics & engineering express (2026)
 Identifiers: PMID 42480592; DOI 10.1088/2057-1976/ae8dd6
@@ -192,7 +236,7 @@ Abstract: FLASH radiotherapy (FLASH-RT), as a burgeoning and promising cancer tr
 
 ---
 
-## 18. Influence of Fractionation and Beam Sequencing on Absorbed Dose to Circulating Lymphocytes During Ultra-High Dose Rate and Conventional Radiotherapy: An In Silico Study.
+## 22. Influence of Fractionation and Beam Sequencing on Absorbed Dose to Circulating Lymphocytes During Ultra-High Dose Rate and Conventional Radiotherapy: An In Silico Study.
 Authors: de Kermenguy F, Satragno C, El-Aichi M, Diallo I, Veres C, Talebi F, Schott C, Deutsch E et al.
 Journal: JCO clinical cancer informatics (2026)
 Identifiers: PMID 42467876; DOI 10.1200/CCI-26-00091; PMC PMC13399734 (open access)
@@ -203,7 +247,7 @@ Abstract: PURPOSE: Several in silico models concluded that ultra-high dose rate 
 
 ---
 
-## 19. FLASH effect tissue sparing comparison for X-ray, hadron, and VHEE irradiation modalities.
+## 23. FLASH effect tissue sparing comparison for X-ray, hadron, and VHEE irradiation modalities.
 Authors: Ibrahimi A, Both S, van Goethem MJ, Romano F, Gerbershagen A
 Journal: Scientific reports (2026)
 Identifiers: PMID 42443232; DOI 10.1038/s41598-026-46934-8; PMC PMC13365477 (open access)
@@ -214,7 +258,7 @@ Abstract: FLASH-RT is an irradiation modality using Ultra-High-Dose-Rates, where
 
 ---
 
-## 20. Experimental and simulated   H 2 O 2  ${{{\mathrm{H}}}_2}{{{\mathrm{O}}}_2}$  in pure water under conventional and ultra-high dose rates for single pulse proton irradiation.
+## 24. Experimental and simulated   H 2 O 2  ${{{\mathrm{H}}}_2}{{{\mathrm{O}}}_2}$  in pure water under conventional and ultra-high dose rates for single pulse proton irradiation.
 Authors: Kwon D, Fiegel V, Blain G, Chiavassa S, Anh LT, Tran HN, Terfas S, Evin M et al.
 Journal: Medical physics (2026)
 Identifiers: PMID 42347839; DOI 10.1002/mp.70531
@@ -225,7 +269,7 @@ Abstract: BACKGROUND: Despite the remarkable sparing of normal tissue by FLASH r
 
 ---
 
-## 21. Macro Monte Carlo dose calculation for very high energy electron (VHEE) radiotherapy.
+## 25. Macro Monte Carlo dose calculation for very high energy electron (VHEE) radiotherapy.
 Authors: Zhu C, Amstutz F, Costantini CM, Volken W, Stampanoni MFM, Manser P, Fix MK
 Journal: Medical physics (2026)
 Identifiers: PMID 42329660; DOI 10.1002/mp.70539; PMC PMC13285896 (open access)
@@ -236,7 +280,7 @@ Abstract: BACKGROUND: Very high energy electron (VHEE) radiotherapy has gained g
 
 ---
 
-## 22. Impact of mean and instantaneous dose rates on hydrogen peroxide (H2O2) production in water radiolysis under varying pH and initial oxygen: A modelling study.
+## 26. Impact of mean and instantaneous dose rates on hydrogen peroxide (H2O2) production in water radiolysis under varying pH and initial oxygen: A modelling study.
 Authors: Chaoui M, Bouhali O, Tayalati Y
 Journal: Physics in medicine and biology (2026)
 Identifiers: PMID 42248183; DOI 10.1088/1361-6560/ae7956
@@ -247,7 +291,7 @@ Abstract: Objective.Hydrogen peroxide (H2O2), a long-lived product of water radi
 
 ---
 
-## 23. Simulation study on the dosimetric characteristics of focused electron beams with different energies for FLASH radiotherapy.
+## 27. Simulation study on the dosimetric characteristics of focused electron beams with different energies for FLASH radiotherapy.
 Authors: Tan X, An C, Qin R, Dai Z, Li J, Chen Y, Wang J, Jiang D et al.
 Journal: Physics in medicine and biology (2026)
 Identifiers: PMID 42214429; DOI 10.1088/1361-6560/ae752f
@@ -258,7 +302,7 @@ Abstract: Objective.Focused high-energy electron beams are a promising option fo
 
 ---
 
-## 24. The radical-mediated linear-exponential (RMLE) model: integrating radical recombination and oxygen depletion for FLASH radiotherapy.
+## 28. The radical-mediated linear-exponential (RMLE) model: integrating radical recombination and oxygen depletion for FLASH radiotherapy.
 Authors: Kim IJ, Park JI, Jung S, Yi CY, Kim Y, Seong YM
 Journal: Physics in medicine and biology (2026)
 Identifiers: PMID 42119592; DOI 10.1088/1361-6560/ae6c92
@@ -269,7 +313,7 @@ Abstract: Objective.The conventional linear-quadratic (LQ) model is the standard
 
 ---
 
-## 25. A modified lethal-potentially lethal model for oxygen-mediated FLASH sparing in stem cell niches.
+## 29. A modified lethal-potentially lethal model for oxygen-mediated FLASH sparing in stem cell niches.
 Authors: Zhou S
 Journal: Medical physics (2026)
 Identifiers: PMID 42108222; DOI 10.1002/mp.70469; PMC PMC13158172 (open access)
@@ -280,7 +324,7 @@ Abstract: BACKGROUND: Ultra-high dose rate (FLASH) irradiation can reduce normal
 
 ---
 
-## 26. Ultra-high dose rate dependent modeling of plasmid DNA damage with TOPAS-nBio.
+## 30. Ultra-high dose rate dependent modeling of plasmid DNA damage with TOPAS-nBio.
 Authors: Masilela TAM, D-Kondo JN, Shin WG, Rezaee M, LaVerne JA, Paganetti H, Faddegon B, Schuemann J et al.
 Journal: Physics in medicine and biology (2026)
 Identifiers: PMID 42013902; DOI 10.1088/1361-6560/ae62c6; PMC PMC13348512 (open access)
@@ -291,7 +335,7 @@ Abstract: Objective.FLASH radiotherapy (FLASH-RT) delivers radiation at ultra-hi
 
 ---
 
-## 27. Oxygen Depletion in FLASH Particle Therapy: Effects of Linear Energy Transfer and Ion Track Structure.
+## 31. Oxygen Depletion in FLASH Particle Therapy: Effects of Linear Energy Transfer and Ion Track Structure.
 Authors: Meesungnoen J, Jay-Gerin JP
 Journal: Antioxidants (Basel, Switzerland) (2026)
 Identifiers: PMID 41897477; DOI 10.3390/antiox15030331; PMC PMC13024185 (open access)
@@ -302,7 +346,7 @@ Abstract: Ultra-high dose-rate (FLASH) irradiation can transiently deplete oxyge
 
 ---
 
-## 28. Kinetic model of radiochemical oxygen depletion (ROD) in FLASH radiotherapy.
+## 32. Kinetic model of radiochemical oxygen depletion (ROD) in FLASH radiotherapy.
 Authors: Seco J, Freitas H
 Journal: Medical physics (2026)
 Identifiers: PMID 41881566; DOI 10.1002/mp.70383; PMC PMC13017082 (open access)
@@ -313,7 +357,7 @@ Abstract: BACKGROUND: The role of oxygen in "Ultra-High Dose Rate" (UHDR) radiot
 
 ---
 
-## 29. How Important Is the FLASH Effect in a Nuclear Explosion?
+## 33. How Important Is the FLASH Effect in a Nuclear Explosion?
 Authors: Dutil Y, Gagnon IMB
 Journal: Health physics (2026)
 Identifiers: PMID 41801040; DOI 10.1097/HP.0000000000002139
@@ -324,7 +368,7 @@ Abstract: A very high dose rate of ionizing radiation (> 40 Gy s -1 , "FLASH" ra
 
 ---
 
-## 30. Commentary: the oxygen effect as a possible contributing factor to the mechanism for FLASH protection of normal tissue.
+## 34. Commentary: the oxygen effect as a possible contributing factor to the mechanism for FLASH protection of normal tissue.
 Authors: Koch CJ
 Journal: International journal of radiation biology (2026)
 Identifiers: PMID 41730077; DOI 10.1080/09553002.2026.2630997
@@ -335,7 +379,7 @@ Abstract: PURPOSE: Despite seven decades of research on radiation protection by 
 
 ---
 
-## 31. Ultra-intense pulsed source of ionizing radiation based on direct laser acceleration of electrons for studying the FLASH effect.
+## 35. Ultra-intense pulsed source of ionizing radiation based on direct laser acceleration of electrons for studying the FLASH effect.
 Authors: Gyrdymov M, Bukharskii N, Fabian V, Häfner M, Karoon P, Borisenko NG, Cikhardt J, Zähter S et al.
 Journal: Scientific reports (2026)
 Identifiers: PMID 41703005; DOI 10.1038/s41598-026-40281-4; PMC PMC12921297 (open access)
@@ -346,7 +390,7 @@ Abstract: Results of the pilot experiment on the ultra-intense irradiation of a 
 
 ---
 
-## 32. Feasibility of FLASH radiobiology with proton and carbon ion beams using LINAC4 and Nuclotron accelerators.
+## 36. Feasibility of FLASH radiobiology with proton and carbon ion beams using LINAC4 and Nuclotron accelerators.
 Authors: Tsanev I, Markova V, Pavlov B, Petkov P, Litov L
 Journal: Physics in medicine and biology (2026)
 Identifiers: PMID 41678958; DOI 10.1088/1361-6560/ae4570
@@ -357,7 +401,7 @@ Abstract: Objective.This study evaluates the feasibility of using the high-energ
 
 ---
 
-## 33. Dependence of the radical dynamics on the beam temporal profile in FLASH radiotherapy.
+## 37. Dependence of the radical dynamics on the beam temporal profile in FLASH radiotherapy.
 Authors: Sun J, Kong X, Lv J, Liu X, Wang J, Lin C, Li T, Zhang Y et al.
 Journal: Physics in medicine and biology (2026)
 Identifiers: PMID 41529408; DOI 10.1088/1361-6560/ae37c3
@@ -368,7 +412,7 @@ Abstract: Objective.This study aims to investigate the impact of the beam tempor
 
 ---
 
-## 34. Converging small-field electron therapy using 20-25 MeV electrons: a Monte Carlo feasibility study for deep-seated tumors.
+## 38. Converging small-field electron therapy using 20-25 MeV electrons: a Monte Carlo feasibility study for deep-seated tumors.
 Authors: Garnica-Garza HM
 Journal: Biomedical physics & engineering express (2026)
 Identifiers: PMID 41529296; DOI 10.1088/2057-1976/ae3764
@@ -379,7 +423,7 @@ Abstract: Objective. In photon beam radiotherapy, modern delivery techniques hav
 
 ---
 
-## 35. A Passive Biomolecular Oxygen Diffusion Mechanism that Removes Oxygen from the Cell Nucleus as a Proposed Mechanism for the FLASH Effect by Radiochemical Oxygen Depletion and Transient Hypoxia of the Cell Nucleus.
+## 39. A Passive Biomolecular Oxygen Diffusion Mechanism that Removes Oxygen from the Cell Nucleus as a Proposed Mechanism for the FLASH Effect by Radiochemical Oxygen Depletion and Transient Hypoxia of the Cell Nucleus.
 Authors: Litzenberg DW
 Journal: Radiation research (2026)
 Identifiers: PMID 41526003; DOI 10.1667/RADE-25-00163.1
@@ -390,7 +434,7 @@ Abstract: Many mechanisms have been proposed to explain the normal tissue-sparin
 
 ---
 
-## 36. Impact of dose rate and its definition on the production of hydrogen peroxide in pure water.
+## 40. Impact of dose rate and its definition on the production of hydrogen peroxide in pure water.
 Authors: Weishaar D, Derksen L, Erdmann R, Hornik N, Theiss U, Keil B, Zink K, Baumann KS
 Journal: Physics in medicine and biology (2026)
 Identifiers: PMID 41397377; DOI 10.1088/1361-6560/ae2cde
@@ -401,7 +445,7 @@ Abstract: Introduction.The clinical interest in particle therapy continues to gr
 
 ---
 
-## 37. Equivalent constant dose rate as a unifying dose rate concept for FLASH across all beam time structures.
+## 41. Equivalent constant dose rate as a unifying dose rate concept for FLASH across all beam time structures.
 Authors: Poulsen PR, Sørensen BS, Kristensen L, Johansen JG
 Journal: Medical physics (2025)
 Identifiers: PMID 41395701; DOI 10.1002/mp.70205
@@ -412,7 +456,7 @@ Abstract: BACKGROUND: The FLASH effect has been investigated experimentally usin
 
 ---
 
-## 38. Including medium effects and longer temporal scales in TRAX-CHEMxt.
+## 42. Including medium effects and longer temporal scales in TRAX-CHEMxt.
 Authors: Camazzola G, Boscolo D, Abram V, Scifoni E, Dorn A, Durante M, Krämer M, Fuss MC
 Journal: Physics in medicine and biology (2025)
 Identifiers: PMID 41360066; DOI 10.1088/1361-6560/ae29e1
@@ -423,7 +467,7 @@ Abstract: Objective. Radiation biophysical modelling of the spatio-temporal even
 
 ---
 
-## 39. Dosimetry and chemical yield analysis of metal nanoparticles in FLASH radiotherapy: a Monte Carlo study.
+## 43. Dosimetry and chemical yield analysis of metal nanoparticles in FLASH radiotherapy: a Monte Carlo study.
 Authors: Fardirad S, Ghasemizad A, Abolfath R
 Journal: Physics in medicine and biology (2025)
 Identifiers: PMID 41344028; DOI 10.1088/1361-6560/ae281d
@@ -434,7 +478,7 @@ Abstract: Objective.To investigate the influence of high-Zmetallic nanoparticles
 
 ---
 
-## 40. VHEE-SSB grid: spot-scanning beam enabled spatially fractionated and FLASH radiotherapy with very high energy electron beams.
+## 44. VHEE-SSB grid: spot-scanning beam enabled spatially fractionated and FLASH radiotherapy with very high energy electron beams.
 Authors: An C, Dai Z, Dai Z, Li J, Tan X, Jia Y, Jiang D, Liu H et al.
 Journal: Physics in medicine and biology (2025)
 Identifiers: PMID 41313815; DOI 10.1088/1361-6560/ae25b1
@@ -445,7 +489,7 @@ Abstract: Objectives.This study aims to demonstrate the feasibility of combining
 
 ---
 
-## 41. Equilibrium state dynamics-based modeling of temporal dose delivery dependencies of FLASH skin sparing.
+## 45. Equilibrium state dynamics-based modeling of temporal dose delivery dependencies of FLASH skin sparing.
 Authors: Böhlen TT, Grilj V, Sesink A, Devanand P, Sørensen BS, Poulsen P, Soutter L, Germond JF et al.
 Journal: Medical physics (2025)
 Identifiers: PMID 41272383; DOI 10.1002/mp.70143; PMC PMC12638282 (open access)
@@ -456,7 +500,7 @@ Abstract: BACKGROUND: FLASH radiotherapy shows promise in sparing normal tissues
 
 ---
 
-## 42. Stable electron-irradiated [1-13C]alanine radicals for metabolic imaging with dynamic nuclear polarization.
+## 46. Stable electron-irradiated [1-13C]alanine radicals for metabolic imaging with dynamic nuclear polarization.
 Authors: Rooney CHE, Lau JYC, Hansen ESS, Christensen NV, Dang DA, Petersson K, Tullis IDC, Vojnovic B et al.
 Journal: Science advances (2025)
 Identifiers: PMID 41270160; DOI 10.1126/sciadv.adz4334; PMC PMC12637281 (open access)
@@ -467,7 +511,7 @@ Abstract: Dissolution dynamic nuclear polarization (dDNP) increases the sensitiv
 
 ---
 
-## 43. No specific impact of ultra-high dose rates on radiation-induced chromosome rearrangements.
+## 47. No specific impact of ultra-high dose rates on radiation-induced chromosome rearrangements.
 Authors: Pobiega S, Drevet Mulard E, Ménard V, Ristic Y, Trompier F, Gruel G, Marcand S
 Journal: Scientific reports (2025)
 Identifiers: PMID 41258197; DOI 10.1038/s41598-025-24485-8; PMC PMC12630771 (open access)
@@ -478,7 +522,7 @@ Abstract: Ionizing radiation generates DNA double-strand breaks (DSBs) that chal
 
 ---
 
-## 44. Decoding the chemistry of the FLASH effect: a physicochemical model of dose-rate, pH and oxygen-dependent H₂O₂ production.
+## 48. Decoding the chemistry of the FLASH effect: a physicochemical model of dose-rate, pH and oxygen-dependent H₂O₂ production.
 Authors: Tonneau R, Rudi L, Lucas S, Heuskin AC
 Journal: Physics in medicine and biology (2025)
 Identifiers: PMID 41237426; DOI 10.1088/1361-6560/ae1fcc
@@ -489,7 +533,7 @@ Abstract: Objective.To elucidate the initial chemical mechanisms that may underl
 
 ---
 
-## 45. A GPU-based Monte Carlo model for water radiolysis under ultra-high dose rate irradiation: Development and validation with MPEXS2.1-DNA.
+## 49. A GPU-based Monte Carlo model for water radiolysis under ultra-high dose rate irradiation: Development and validation with MPEXS2.1-DNA.
 Authors: Okada S, Murakami K, Kusumoto T, Amako K, Sasaki T
 Journal: Medical physics (2025)
 Identifiers: PMID 41134609; DOI 10.1002/mp.70071; PMC PMC12551771 (open access)
@@ -500,7 +544,7 @@ Abstract: BACKGROUND: FLASH radiotherapy using ultra-high dose rates (UHDR, > 
 
 ---
 
-## 46. Advancements in Monte Carlo simulations with gMicroMC: reactive species build-up promotes radical-radical reactions at Flash dose rates.
+## 50. Advancements in Monte Carlo simulations with gMicroMC: reactive species build-up promotes radical-radical reactions at Flash dose rates.
 Authors: Molina-Hernández M, Gonçalves P, Chi Y, Seco J
 Journal: ArXiv (2025)
 Identifiers: PMID 40949757; PMC PMC12425020 (open access)
@@ -511,7 +555,7 @@ Abstract: Ultra-high dose rate irradiations to water indicate an enhancement of 
 
 ---
 
-## 47. Reactive Oxygen Species Yield near Gold Nanoparticles Under Ultrahigh-Dose-Rate Electron Beams: A Monte Carlo Study.
+## 51. Reactive Oxygen Species Yield near Gold Nanoparticles Under Ultrahigh-Dose-Rate Electron Beams: A Monte Carlo Study.
 Authors: Kim CD, Chow JCL
 Journal: Nanomaterials (Basel, Switzerland) (2025)
 Identifiers: PMID 40937982; DOI 10.3390/nano15171303; PMC PMC12430105 (open access)
@@ -522,7 +566,7 @@ Abstract: Ultrahigh dose rate (UHDR) radiotherapy, also known as FLASH radiother
 
 ---
 
-## 48. Ultra-high dose rate protons in clinical irradiation suppress DNA single-strand breaks induction in the below nano-second time scale of physicochemical stages.
+## 52. Ultra-high dose rate protons in clinical irradiation suppress DNA single-strand breaks induction in the below nano-second time scale of physicochemical stages.
 Authors: Mamiya T, Kusumoto T, Sasai K, Kamiguchi N, Amano D, Kurita K, Kodaira S, Konishi T
 Journal: International journal of radiation biology (2025)
 Identifiers: PMID 40892458; DOI 10.1080/09553002.2025.2548470
@@ -533,7 +577,7 @@ Abstract: PURPOSE: This study investigated the impact of ultra-high dose rate (U
 
 ---
 
-## 49. Physicochemical indication of the FLASH effect from shoot-through proton pencil beam scanning parameters delivered under ultra-high dose rates.
+## 53. Physicochemical indication of the FLASH effect from shoot-through proton pencil beam scanning parameters delivered under ultra-high dose rates.
 Authors: Friberg AM, Tan HS, Diffenderfer ES, Verginadis I, Kim MM, Cengel K, Wiersma R, Dong L et al.
 Journal: Physics in medicine and biology (2025)
 Identifiers: PMID 40730207; DOI 10.1088/1361-6560/adf58e; PMC PMC12362236 (open access)
@@ -544,7 +588,7 @@ Abstract: Objective.Ultra-high dose rate (UHDR) proton pencil beam scanning (PBS
 
 ---
 
-## 50. Quantitative Method for Monitoring Tumor Evolution During and After Therapy.
+## 54. Quantitative Method for Monitoring Tumor Evolution During and After Therapy.
 Authors: Castorina P, Castiglione F, Ferini G, Forte S, Martorana E
 Journal: Journal of personalized medicine (2025)
 Identifiers: PMID 40710392; DOI 10.3390/jpm15070275; PMC PMC12299402 (open access)
@@ -555,7 +599,7 @@ Abstract: Objectives: The quantitative analysis of tumor progression-monitored d
 
 ---
 
-## 51. A Monte Carlo simulation framework for investigating the effect of inter-track coupling on   H 2 O 2  ${\rm H}_{2}{\rm O}_{2}$  productions at ultra-high dose rates.
+## 55. A Monte Carlo simulation framework for investigating the effect of inter-track coupling on   H 2 O 2  ${\rm H}_{2}{\rm O}_{2}$  productions at ultra-high dose rates.
 Authors: Abolfath R, Fardirad S, Kacem H, Vozenin MC, Ghasemizad A
 Journal: Medical physics (2025)
 Identifiers: PMID 40665586; DOI 10.1002/mp.17972
@@ -566,7 +610,7 @@ Abstract: BACKGROUND: Lower production of   H 2 O 2  ${\rm H}_{2}{\rm O}_{2}$  i
 
 ---
 
-## 52. Hydrated electron yield dependence on instantaneous dose rates with electron ultra-high dose rate (UHDR) irradiation.
+## 56. Hydrated electron yield dependence on instantaneous dose rates with electron ultra-high dose rate (UHDR) irradiation.
 Authors: Cao X, Parks A, Thomas W, Reed MS, Culberson WS, Pogue BW
 Journal: Physics in medicine and biology (2025)
 Identifiers: PMID 40480251; DOI 10.1088/1361-6560/ade223; PMC PMC12662644 (open access)
@@ -577,7 +621,7 @@ Abstract: Objective.The aim of this study was to quantify the characteristic tra
 
 ---
 
-## 53. Monte Carlo track-structure simulation of the impact of Ultra-Hight Dose Rate and oxygen concentration on the Fenton reaction.
+## 57. Monte Carlo track-structure simulation of the impact of Ultra-Hight Dose Rate and oxygen concentration on the Fenton reaction.
 Authors: Chaoui M, Tayalati Y, Bouhali O, Ramos-Méndez J
 Journal: bioRxiv : the preprint server for biology (2025)
 Identifiers: PMID 40463020; DOI 10.1101/2025.05.13.652705; PMC PMC12132385 (open access)
@@ -588,7 +632,7 @@ Abstract: BACKGROUND: Preclinical investigations studies have shown that FLASH r
 
 ---
 
-## 54. Oxygen Dependence on Hydrated Electron Yields: Pulsed Radiolysis Studies Using Proton Beams.
+## 58. Oxygen Dependence on Hydrated Electron Yields: Pulsed Radiolysis Studies Using Proton Beams.
 Authors: Terfas S, Blain G, Craff E, Koumeir C, Haddad F, Poirier F, Delpon G, Vandenborre J
 Journal: The journal of physical chemistry. A (2025)
 Identifiers: PMID 40402021; DOI 10.1021/acs.jpca.5c00629
@@ -599,7 +643,7 @@ Abstract: Understanding the yield and kinetics of the hydrated electron (e-aq) i
 
 ---
 
-## 55. A semiclassical model of the immediate temperature distribution surrounding the track of heavy ions with therapeutic energies.
+## 59. A semiclassical model of the immediate temperature distribution surrounding the track of heavy ions with therapeutic energies.
 Authors: Rädler M, Afshordi N, Taleei R, Parodi K, Abolfath R, Lascaud J
 Journal: Physics in medicine and biology (2025)
 Identifiers: PMID 40359968; DOI 10.1088/1361-6560/add83b
@@ -610,7 +654,7 @@ Abstract: Objective.Spikes of high temperature and pressure are created in the v
 
 ---
 
-## 56. FLASH-induced DNA damage reduction measured in vitro correlates with effective oxygen depletion determined in silico: further support for oxygen depletion contributing to FLASH's reduced damage burden in vitro.
+## 60. FLASH-induced DNA damage reduction measured in vitro correlates with effective oxygen depletion determined in silico: further support for oxygen depletion contributing to FLASH's reduced damage burden in vitro.
 Authors: Rothwell B, Cooper CR, Jones DJL, Merchant MJ, Kirkby NF, Kirkby KJ, Petersson K, Schuemann J et al.
 Journal: The British journal of radiology (2025)
 Identifiers: PMID 40326707; DOI 10.1093/bjr/tqaf097; PMC PMC12202011 (open access)
@@ -621,7 +665,7 @@ Abstract: OBJECTIVES: FLASH irradiation demonstrates notable normal-tissue prote
 
 ---
 
-## 57. Oxygen Depletion and the Role of Cellular Antioxidants in FLASH Radiotherapy: Mechanistic Insights from Monte Carlo Radiation-Chemical Modeling.
+## 61. Oxygen Depletion and the Role of Cellular Antioxidants in FLASH Radiotherapy: Mechanistic Insights from Monte Carlo Radiation-Chemical Modeling.
 Authors: Rabeya I, Meesungnoen J, Jay-Gerin JP
 Journal: Antioxidants (Basel, Switzerland) (2025)
 Identifiers: PMID 40298624; DOI 10.3390/antiox14040406; PMC PMC12024430 (open access)
@@ -632,7 +676,7 @@ Abstract: FLASH radiotherapy is a novel irradiation modality that employs ultra-
 
 ---
 
-## 58. Investigating radical yield variations in FLASH and conventional proton irradiation via microscopic Monte Carlo simulations.
+## 62. Investigating radical yield variations in FLASH and conventional proton irradiation via microscopic Monte Carlo simulations.
 Authors: Peng Y, Lai Y, Yin L, Chi Y, Li H, Jia X
 Journal: Physics in medicine and biology (2025)
 Identifiers: PMID 40273938; DOI 10.1088/1361-6560/add07b; PMC PMC12067973 (open access)
@@ -643,7 +687,7 @@ Abstract: Objective.Ultra-high-dose rate (UHDR) FLASH radiation therapy has show
 
 ---
 
-## 59. A multiscale radiation biophysical stochastic model describing the cell survival response at ultra-high dose rate under different oxygenations and radiation qualities.
+## 63. A multiscale radiation biophysical stochastic model describing the cell survival response at ultra-high dose rate under different oxygenations and radiation qualities.
 Authors: Battestini M, Missiaggia M, Bolzoni S, Cordoni FG, Scifoni E
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2025)
 Identifiers: PMID 40233874; DOI 10.1016/j.radonc.2025.110895
@@ -654,7 +698,7 @@ Abstract: BACKGROUND AND PURPOSE: While the advantages of ultra-high dose-rate (
 
 ---
 
-## 60. Towards improved prescription metrics in novel radiotherapy techniques: a machine learning study.
+## 64. Towards improved prescription metrics in novel radiotherapy techniques: a machine learning study.
 Authors: Fernandez-Rodriguez A, Prezado Y
 Journal: Physics in medicine and biology (2025)
 Identifiers: PMID 40185123; DOI 10.1088/1361-6560/adc96c
@@ -665,7 +709,7 @@ Abstract: Objective.FLASH radiotherapy (RT), microbeam RT (MRT) and minibeam RT 
 
 ---
 
-## 61. Symbolic Regression: A Versatile Approach for Constructing Phenomenological Models of Radiobiological Effects.
+## 65. Symbolic Regression: A Versatile Approach for Constructing Phenomenological Models of Radiobiological Effects.
 Authors: Hu A, Zhou W, Qiu R, Li J
 Journal: Radiation research (2025)
 Identifiers: PMID 40165616; DOI 10.1667/RADE-24-00213.1
@@ -676,7 +720,7 @@ Abstract: The development of quantitative models that correlate physical, chemic
 
 ---
 
-## 62. Results of a Geant4 benchmarking study for bio-medical applications, performed with the G4-Med system.
+## 66. Results of a Geant4 benchmarking study for bio-medical applications, performed with the G4-Med system.
 Authors: Arce P, Archer JW, Arsini L, Bagulya A, Bolst D, Brown JMC, Caccia B, Chacon A et al.
 Journal: Medical physics (2025)
 Identifiers: PMID 39981742; DOI 10.1002/mp.17678; PMC PMC12059550 (open access)
@@ -687,7 +731,7 @@ Abstract: BACKGROUND: Geant4, a Monte Carlo Simulation Toolkit extensively used 
 
 ---
 
-## 63. Probing Spatiotemporal Effects of Intertrack Recombination with a New Implementation of Simultaneous Multiple Tracks in TRAX-CHEM.
+## 67. Probing Spatiotemporal Effects of Intertrack Recombination with a New Implementation of Simultaneous Multiple Tracks in TRAX-CHEM.
 Authors: Castelli L, Camazzola G, Fuss MC, Boscolo D, Krämer M, Tozzini V, Durante M, Scifoni E
 Journal: International journal of molecular sciences (2025)
 Identifiers: PMID 39859287; DOI 10.3390/ijms26020571; PMC PMC11765274 (open access)
@@ -698,7 +742,7 @@ Abstract: Among the most investigated hypotheses for a radiobiological explanati
 
 ---
 
-## 64. Effect of FLASH dose-rate and oxygen concentration in the production of H2O2in cellular-like media versus water: a Monte Carlo track-structure study.
+## 68. Effect of FLASH dose-rate and oxygen concentration in the production of H2O2in cellular-like media versus water: a Monte Carlo track-structure study.
 Authors: D-Kondo JN, Borys D, Ruciński A, Brzozowska B, Masilela TAM, Grochowska-Tatarczak M, Węgrzyn M, Ramos-Mendez J
 Journal: Physics in medicine and biology (2025)
 Identifiers: PMID 39746310; DOI 10.1088/1361-6560/ada517; PMC PMC12172242 (open access)
@@ -709,7 +753,7 @@ Abstract: Objective. To study the effect of dose-rate in the time evolution of c
 
 ---
 
-## 65. Oxygen consumption measurements at ultra-high dose rate over a wide LET range.
+## 69. Oxygen consumption measurements at ultra-high dose rate over a wide LET range.
 Authors: Karle C, Liew H, Tessonnier T, Mein S, Petersson K, Schömers C, Scheloske S, Brons S et al.
 Journal: Medical physics (2025)
 Identifiers: PMID 39504410; DOI 10.1002/mp.17496; PMC PMC11788059 (open access)
@@ -720,7 +764,7 @@ Abstract: BACKGROUND: The role of radiolytic oxygen consumption for the in-vitro
 
 ---
 
-## 66. Monte Carlo modeling of a commercial machine and experimental setup for FLASH-minibeam irradiations with electrons.
+## 70. Monte Carlo modeling of a commercial machine and experimental setup for FLASH-minibeam irradiations with electrons.
 Authors: Bonfrate A, Ronga MG, Patriarca A, Heinrich S, De Marzi L
 Journal: Medical physics (2025)
 Identifiers: PMID 39504384; DOI 10.1002/mp.17492; PMC PMC11788234 (open access)
@@ -731,7 +775,7 @@ Abstract: BACKGROUND: Ultra-high dose rate (UHDR/FLASH) irradiations, along with
 
 ---
 
-## 67. Reply to Comments on 'Modeling for predicting survival fraction of cells after ultra-high dose rate irradiation'.
+## 71. Reply to Comments on 'Modeling for predicting survival fraction of cells after ultra-high dose rate irradiation'.
 Authors: Shiraishi Y, Matsuya Y, Fukunaga H
 Journal: Physics in medicine and biology (2024)
 Identifiers: PMID 39665484; DOI 10.1088/1361-6560/ad997d
@@ -742,7 +786,7 @@ Abstract: Liew and Mairani (2024Phys. Med. Biol.69248001) commented on our previ
 
 ---
 
-## 68. Second Comment on 'Modeling for predicting survival fraction of cells after ultra-high dose rate irradiation'.
+## 72. Second Comment on 'Modeling for predicting survival fraction of cells after ultra-high dose rate irradiation'.
 Authors: Liew H, Mairani A
 Journal: Physics in medicine and biology (2024)
 Identifiers: PMID 39665483; DOI 10.1088/1361-6560/ad997c
@@ -753,7 +797,7 @@ Abstract: We comment on the reply by Shiraishiet alto our comments regarding the
 
 ---
 
-## 69. Investigation of hydrogen peroxide yields and oxygen consumption in high dose rate irradiation: a TOPAS-nBio Monte Carlo study.
+## 73. Investigation of hydrogen peroxide yields and oxygen consumption in high dose rate irradiation: a TOPAS-nBio Monte Carlo study.
 Authors: Shin WG, D-Kondo JN, Ramos-Méndez J, LaVerne JA, Rothwell B, Bertolet A, McNamara A, Faddegon B et al.
 Journal: Physics in medicine and biology (2024)
 Identifiers: PMID 39657326; DOI 10.1088/1361-6560/ad9ce2; PMC PMC12184618 (open access)
@@ -764,7 +808,7 @@ Abstract: Objective.TOPAS-nBio enables users to simulate dose rate-dependent rad
 
 ---
 
-## 70. Investigating ultra-high dose rate water radiolysis using the Geant4-DNA toolkit and a Geant4 model of the Oriatron eRT6 electron linac.
+## 74. Investigating ultra-high dose rate water radiolysis using the Geant4-DNA toolkit and a Geant4 model of the Oriatron eRT6 electron linac.
 Authors: Chappuis F, Tran HN, Jorge PG, Zein SA, Kyriakou I, Emfietzoglou D, Bailat C, Bochud F et al.
 Journal: Scientific reports (2024)
 Identifiers: PMID 39496703; DOI 10.1038/s41598-024-76769-0; PMC PMC11535405 (open access)
@@ -775,7 +819,7 @@ Abstract: Ultra-high dose rate FLASH radiotherapy, a promising cancer treatment 
 
 ---
 
-## 71. Comparative Analysis of Cystamine and Cysteamine as Radioprotectors and Antioxidants: Insights from Monte Carlo Chemical Modeling under High Linear Energy Transfer Radiation and High Dose Rates.
+## 75. Comparative Analysis of Cystamine and Cysteamine as Radioprotectors and Antioxidants: Insights from Monte Carlo Chemical Modeling under High Linear Energy Transfer Radiation and High Dose Rates.
 Authors: Penabeï S, Meesungnoen J, Jay-Gerin JP
 Journal: International journal of molecular sciences (2024)
 Identifiers: PMID 39408820; DOI 10.3390/ijms251910490; PMC PMC11477154 (open access)
@@ -786,7 +830,7 @@ Abstract: This study conducts a comparative analysis of cystamine (RSSR), a disu
 
 ---
 
-## 72. Effect of Ultrahigh Dose Rate on Biomolecular Radiation Damage.
+## 76. Effect of Ultrahigh Dose Rate on Biomolecular Radiation Damage.
 Authors: Sforza D, Bunz F, Wong J, Miles D, Adhikary A, Rezaee M
 Journal: Radiation research (2024)
 Identifiers: PMID 39405451; DOI 10.1667/RADE-24-00100.1; PMC PMC11624112 (open access)
@@ -797,7 +841,7 @@ Abstract: Dose rate is one of the important parameters in radiation-induced biom
 
 ---
 
-## 73. An in-silico study of conventional and FLASH radiotherapy iso-effectiveness: potential impact of radiolytic oxygen depletion on tumor growth curves and tumor control probability.
+## 77. An in-silico study of conventional and FLASH radiotherapy iso-effectiveness: potential impact of radiolytic oxygen depletion on tumor growth curves and tumor control probability.
 Authors: González-Crespo I, Gómez F, López Pouso Ó, Pardo-Montero J
 Journal: Physics in medicine and biology (2024)
 Identifiers: PMID 39357538; DOI 10.1088/1361-6560/ad8291
@@ -808,7 +852,7 @@ Abstract: Objective. This work aims to investigate the iso-effectiveness of conv
 
 ---
 
-## 74. A microscopic oxygen transport model for ultra-high dose rate radiotherapy in vivo: The impact of physiological conditions on FLASH effect.
+## 78. A microscopic oxygen transport model for ultra-high dose rate radiotherapy in vivo: The impact of physiological conditions on FLASH effect.
 Authors: Guo L, Medin PM, Wang KK
 Journal: Medical physics (2024)
 Identifiers: PMID 39284344; DOI 10.1002/mp.17398
@@ -819,7 +863,7 @@ Abstract: BACKGROUND: Ultra-high dose rate irradiation (≥40 Gy/s, FLASH) has 
 
 ---
 
-## 75. Prediction of the treatment effect of FLASH radiotherapy with synchrotron radiation from the Circular Electron-Positron Collider (CEPC).
+## 79. Prediction of the treatment effect of FLASH radiotherapy with synchrotron radiation from the Circular Electron-Positron Collider (CEPC).
 Authors: Zhang J, Wu X, Qi P, Wang J
 Journal: Journal of synchrotron radiation (2024)
 Identifiers: PMID 39172092; DOI 10.1107/S1600577524006878; PMC PMC11371022 (open access)
@@ -830,7 +874,7 @@ Abstract: The Circular Electron-Positron Collider (CEPC) in China can also work 
 
 ---
 
-## 76. Correlation between local instantaneous dose rate and oxygen pressure reduction during proton pencil beam scanning irradiation.
+## 80. Correlation between local instantaneous dose rate and oxygen pressure reduction during proton pencil beam scanning irradiation.
 Authors: Kanouta E, Johansen JG, Poulsen S, Kristensen L, Sørensen BS, Grau C, Busk M, Poulsen PR
 Journal: Physics and imaging in radiation oncology (2024)
 Identifiers: PMID 39157294; DOI 10.1016/j.phro.2024.100614; PMC PMC11327481 (open access)
@@ -841,7 +885,7 @@ Abstract: BACKGROUND AND PURPOSE: Oxygen dynamics may be important for the tissu
 
 ---
 
-## 77. Analysis of hydrogen peroxide production in pure water: Ultrahigh versus conventional dose-rate irradiation and mechanistic insights.
+## 81. Analysis of hydrogen peroxide production in pure water: Ultrahigh versus conventional dose-rate irradiation and mechanistic insights.
 Authors: Zhang T, Stengl C, Derksen L, Palskis K, Koritsidis K, Zink K, Adeberg S, Major G et al.
 Journal: Medical physics (2024)
 Identifiers: PMID 39092902; DOI 10.1002/mp.17335
@@ -852,7 +896,7 @@ Abstract: BACKGROUND: Ultrahigh dose-rate radiation (UHDR) produces less hydroge
 
 ---
 
-## 78. Modelling of RBE differences in selected points within similar spread-out Bragg-peaks (SOBP) placed at superficial and deep water phantom locations in passively scattered beams but not in scanned pencil beams: A hypothesis.
+## 82. Modelling of RBE differences in selected points within similar spread-out Bragg-peaks (SOBP) placed at superficial and deep water phantom locations in passively scattered beams but not in scanned pencil beams: A hypothesis.
 Authors: Jones B
 Journal: Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB) (2024)
 Identifiers: PMID 39074409; DOI 10.1016/j.ejmp.2024.104488
@@ -863,7 +907,7 @@ Abstract: PURPOSE: To model relative biological effectiveness (RBE) differences 
 
 ---
 
-## 79. Radiation Chemistry and Radiation Research: A History from the Beginning to the Platinum Edition.
+## 83. Radiation Chemistry and Radiation Research: A History from the Beginning to the Platinum Edition.
 Authors: Zimbrick JD
 Journal: Radiation research (2024)
 Identifiers: PMID 38986530; DOI 10.1667/RADE-24-00053.1
@@ -874,7 +918,7 @@ Abstract: At the dawn of the 20th Century, the underlying chemistry that produce
 
 ---
 
-## 80. Mathematical analysis of FLASH effect models based on theoretical hypotheses.
+## 84. Mathematical analysis of FLASH effect models based on theoretical hypotheses.
 Authors: Hu A, Zhou W, Qiu R, Li J
 Journal: Physics in medicine and biology (2024)
 Identifiers: PMID 38981588; DOI 10.1088/1361-6560/ad612a
@@ -885,7 +929,7 @@ Abstract: Objective.Clinical applications of FLASH radiotherapy require formulas
 
 ---
 
-## 81. Monte Carlo simulations of microdosimetry and radiolytic species production at long time post proton irradiation using GATE and Geant4-DNA.
+## 85. Monte Carlo simulations of microdosimetry and radiolytic species production at long time post proton irradiation using GATE and Geant4-DNA.
 Authors: Fois GR, Tran HN, Fiegel V, Blain G, Chiavassa S, Craff E, Delpon G, Evin M et al.
 Journal: Medical physics (2024)
 Identifiers: PMID 38976841; DOI 10.1002/mp.17281
@@ -896,7 +940,7 @@ Abstract: BACKGROUND: Radiobiological effectiveness of radiation in cancer treat
 
 ---
 
-## 82. Two-dimensional oxygen-diffusion modelling for FLASH proton therapy with pencil beam scanning-Impact of diffusive tissue properties, dose, dose rate and scan patterns.
+## 86. Two-dimensional oxygen-diffusion modelling for FLASH proton therapy with pencil beam scanning-Impact of diffusive tissue properties, dose, dose rate and scan patterns.
 Authors: Diepeveen MH, Lathouwers D, José Santo R, Hoogeman MS, Habraken SJM
 Journal: Physics in medicine and biology (2024)
 Identifiers: PMID 38959905; DOI 10.1088/1361-6560/ad5eee
@@ -907,7 +951,7 @@ Abstract: Objective.Oxygen depletion is generally believed to play an important 
 
 ---
 
-## 83. Comment on 'Modeling for predicting survival fraction of cells after ultra-high dose rate irradiation'.
+## 87. Comment on 'Modeling for predicting survival fraction of cells after ultra-high dose rate irradiation'.
 Authors: Liew H, Mairani A
 Journal: Physics in medicine and biology (2024)
 Identifiers: PMID 38700989; DOI 10.1088/1361-6560/ad3edb
@@ -918,7 +962,7 @@ Abstract: We comment on the recently published study 'Modeling for predicting su
 
 ---
 
-## 84. Reply to comment on 'Modeling for predicting survival fraction of cells after ultra-high dose rate irradiation'.
+## 88. Reply to comment on 'Modeling for predicting survival fraction of cells after ultra-high dose rate irradiation'.
 Authors: Shiraishi Y, Matsuya Y, Fukunaga H
 Journal: Physics in medicine and biology (2024)
 Identifiers: PMID 38700988; DOI 10.1088/1361-6560/ad3edc
@@ -929,7 +973,7 @@ Abstract: Liew and Mairani commented on our paper 'Modeling for predicting survi
 
 ---
 
-## 85. Effects of Partial-Body, Continuous/Pulse Irradiation at Dose Rates from FLASH to Conventional Rates on the Level of Surviving Blood Lymphocytes: Modeling Approach II. Two- and Multiple-Pulse Irradiation.
+## 89. Effects of Partial-Body, Continuous/Pulse Irradiation at Dose Rates from FLASH to Conventional Rates on the Level of Surviving Blood Lymphocytes: Modeling Approach II. Two- and Multiple-Pulse Irradiation.
 Authors: Cucinotta FA, Smirnova OA
 Journal: Radiation research (2024)
 Identifiers: PMID 38623828; DOI 10.1667/RADE-23-00221.1
@@ -940,7 +984,7 @@ Abstract: Mathematical models, which describe effects of partial-body, two- and 
 
 ---
 
-## 86. Effects of Partial-Body, Continuous/Pulse Irradiation at Dose Rates from FLASH to Conventional Rates on the Level of Surviving Blood Lymphocytes: Modeling Approach. I. Continuous Irradiation.
+## 90. Effects of Partial-Body, Continuous/Pulse Irradiation at Dose Rates from FLASH to Conventional Rates on the Level of Surviving Blood Lymphocytes: Modeling Approach. I. Continuous Irradiation.
 Authors: Cucinotta FA, Smirnova OA
 Journal: Radiation research (2024)
 Identifiers: PMID 38616047; DOI 10.1667/RADE-23-00222.1
@@ -951,7 +995,7 @@ Abstract: A mathematical model developed by Cucinotta and Smirnova is extended t
 
 ---
 
-## 87. How quickly does FLASH need to be delivered? A theoretical study of radiolytic oxygen depletion kinetics in tissues.
+## 91. How quickly does FLASH need to be delivered? A theoretical study of radiolytic oxygen depletion kinetics in tissues.
 Authors: Taylor E, Létourneau D
 Journal: Physics in medicine and biology (2024)
 Identifiers: PMID 38608644; DOI 10.1088/1361-6560/ad3e5e
@@ -962,7 +1006,7 @@ Abstract: Purpose. Radiation delivered over ultra-short timescales ('FLASH' radi
 
 ---
 
-## 88. First Monte Carlo beam model for ultra-high dose rate radiotherapy with a compact electron LINAC.
+## 92. First Monte Carlo beam model for ultra-high dose rate radiotherapy with a compact electron LINAC.
 Authors: Dai T, Sloop AM, Rahman MR, Sunnerberg JP, Clark MA, Young R, Adamczyk S, Von Voigts-Rhetz P et al.
 Journal: Medical physics (2024)
 Identifiers: PMID 38493501; DOI 10.1002/mp.17031; PMC PMC11316970 (open access)
@@ -973,7 +1017,7 @@ Abstract: BACKGROUND: FLASH radiotherapy based on ultra-high dose rate (UHDR) is
 
 ---
 
-## 89. Dose Rate Effects on Hydrated Electrons, Hydrogen Peroxide, and a OH Radical Molecular Probe Under Clinical Energy Protons.
+## 93. Dose Rate Effects on Hydrated Electrons, Hydrogen Peroxide, and a OH Radical Molecular Probe Under Clinical Energy Protons.
 Authors: Kusumoto T, Danvin A, Mamiya T, Arnone A, Chefson S, Galindo C, Peaupardin P, Raffy Q et al.
 Journal: Radiation research (2024)
 Identifiers: PMID 38407439; DOI 10.1667/RADE-23-00244.1
@@ -984,7 +1028,7 @@ Abstract: We report the dose rate dependence of radiation chemical yields (G val
 
 ---
 
-## 90. A spatial measure-valued model for radiation-induced DNA damage kinetics and repair under protracted irradiation condition.
+## 94. A spatial measure-valued model for radiation-induced DNA damage kinetics and repair under protracted irradiation condition.
 Authors: Cordoni FG
 Journal: Journal of mathematical biology (2024)
 Identifiers: PMID 38285219; DOI 10.1007/s00285-024-02046-3; PMC PMC10824812 (open access)
@@ -995,7 +1039,7 @@ Abstract: In the present work, we develop a general spatial stochastic model to 
 
 ---
 
-## 91. Exploring Deep Learning for Estimating the Isoeffective Dose of FLASH Irradiation From Mouse Intestinal Histological Images.
+## 95. Exploring Deep Learning for Estimating the Isoeffective Dose of FLASH Irradiation From Mouse Intestinal Histological Images.
 Authors: Fu J, Yang Z, Melemenidis S, Viswanathan V, Dutt S, Manjappa R, Lau B, Soto LA et al.
 Journal: International journal of radiation oncology, biology, physics (2024)
 Identifiers: PMID 38171387; DOI 10.1016/j.ijrobp.2023.12.032; PMC PMC13033354 (open access)
@@ -1006,7 +1050,7 @@ Abstract: PURPOSE: Ultrahigh-dose-rate (FLASH) irradiation has been reported to 
 
 ---
 
-## 92. Radiation-Chemical Perspective of the Radiobiology of Pulsed (High Dose-Rate) Radiation (FLASH): A Postscript.
+## 96. Radiation-Chemical Perspective of the Radiobiology of Pulsed (High Dose-Rate) Radiation (FLASH): A Postscript.
 Authors: Wardman P
 Journal: Radiation research (2024)
 Identifiers: PMID 38050858; DOI 10.1667/RADE-23-00212.1
@@ -1017,7 +1061,7 @@ Abstract: An earlier commentary (Wardman P, Radiat Res. 2020; 194:607-617) discu
 
 ---
 
-## 93. Proton and Electron Ultrahigh-Dose-Rate Isodose Irradiations Produce Differences in Reactive Oxygen Species Yields.
+## 97. Proton and Electron Ultrahigh-Dose-Rate Isodose Irradiations Produce Differences in Reactive Oxygen Species Yields.
 Authors: Thomas W, Sunnerberg J, Reed M, Gladstone DJ, Zhang R, Harms J, Swartz HM, Pogue BW
 Journal: International journal of radiation oncology, biology, physics (2024)
 Identifiers: PMID 37558097; DOI 10.1016/j.ijrobp.2023.07.042; PMC PMC10843497 (open access)
@@ -1028,7 +1072,7 @@ Abstract: PURPOSE:: Investigations into ultra-high dose rate (UHDR) radiotherapy
 
 ---
 
-## 94. Modeling the impact of tissue oxygen profiles and oxygen depletion parameter uncertainties on biological response and therapeutic benefit of FLASH.
+## 98. Modeling the impact of tissue oxygen profiles and oxygen depletion parameter uncertainties on biological response and therapeutic benefit of FLASH.
 Authors: Zhu H, Schuemann J, Zhang Q, Gerweck LE
 Journal: Medical physics (2024)
 Identifiers: PMID 36939370; DOI 10.1002/mp.16366; PMC PMC10509320 (open access)
@@ -1039,7 +1083,7 @@ Abstract: BACKGROUND: Ultra-high dose rate (FLASH) radiation has been reported t
 
 ---
 
-## 95. Modeling for predicting survival fraction of cells after ultra-high dose rate irradiation.
+## 99. Modeling for predicting survival fraction of cells after ultra-high dose rate irradiation.
 Authors: Shiraishi Y, Matsuya Y, Kusumoto T, Fukunaga H
 Journal: Physics in medicine and biology (2023)
 Identifiers: PMID 38056015; DOI 10.1088/1361-6560/ad131b
@@ -1050,7 +1094,7 @@ Abstract: Objective. FLASH radiotherapy (FLASH-RT) with ultra-high dose rate (UH
 
 ---
 
-## 96. A Novel Platform for Evaluating Dose Rate Effects on Oxidative Damage to Peptides: Toward a High-Throughput Method to Characterize the Mechanisms Underlying the FLASH Effect.
+## 100. A Novel Platform for Evaluating Dose Rate Effects on Oxidative Damage to Peptides: Toward a High-Throughput Method to Characterize the Mechanisms Underlying the FLASH Effect.
 Authors: Gupta S, Inman JL, Chant J, Obst-Huebl L, Nakamura K, Costello SM, Marqusee S, Mao JH et al.
 Journal: Radiation research (2023)
 Identifiers: PMID 38014573; DOI 10.1667/RADE-23-00131.1; PMC PMC10754258 (open access)
@@ -1061,7 +1105,7 @@ Abstract: High dose rate radiation has gained considerable interest recently as 
 
 ---
 
-## 97. A FLASH model of radiolytic oxygen depletion and reactive oxygen species for differential tumor and normal-tissue response.
+## 101. A FLASH model of radiolytic oxygen depletion and reactive oxygen species for differential tumor and normal-tissue response.
 Authors: Ma J, Gao H, Shen X, Bai X, Tang M
 Journal: medRxiv : the preprint server for health sciences (2023)
 Identifiers: PMID 37961572; DOI 10.1101/2023.10.20.23297337; PMC PMC10635166 (open access)
@@ -1072,7 +1116,7 @@ Abstract: OBJECTIVE: FLASH-RT can potentially improve the sparing of normal tiss
 
 ---
 
-## 98. Electric Fields in Liquid Water Irradiated with Protons at Ultrahigh Dose Rates.
+## 102. Electric Fields in Liquid Water Irradiated with Protons at Ultrahigh Dose Rates.
 Authors: Gobet F, Barberet P, Delville MH, Devès G, Guérin T, Liénard R, Tran HN, Vecco-Garda C et al.
 Journal: Physical review letters (2023)
 Identifiers: PMID 37955497; DOI 10.1103/PhysRevLett.131.178001
@@ -1083,7 +1127,7 @@ Abstract: We study the effects of irradiating water with 3 MeV protons at high 
 
 ---
 
-## 99. Very high-energy electron dose calculation using the Fermi-Eyges theory of multiple scattering and a simplified pencil beam model.
+## 103. Very high-energy electron dose calculation using the Fermi-Eyges theory of multiple scattering and a simplified pencil beam model.
 Authors: Ronga MG, Deut U, Bonfrate A, De Marzi L
 Journal: Medical physics (2023)
 Identifiers: PMID 37730956; DOI 10.1002/mp.16697
@@ -1094,7 +1138,7 @@ Abstract: BACKGROUND: Very high-energy electrons (VHEE) radiotherapy, in the ene
 
 ---
 
-## 100. The dose-related plateau effect of surviving fraction in normal tissue during the ultra-high-dose-rate radiotherapy.
+## 104. The dose-related plateau effect of surviving fraction in normal tissue during the ultra-high-dose-rate radiotherapy.
 Authors: Hu S, Lan X, Zheng J, Bi Y, Ye Y, Si M, Fang Y, Wang J et al.
 Journal: Physics in medicine and biology (2023)
 Identifiers: PMID 37586385; DOI 10.1088/1361-6560/acf112
@@ -1105,7 +1149,7 @@ Abstract: Objective.Ultra-high-dose-rate radiotherapy, referred to as FLASH ther
 
 ---
 
-## 101. Mean dose rate in ultra-high dose rate electron irradiation is a significant predictor for O2consumption and H2O2yield.
+## 105. Mean dose rate in ultra-high dose rate electron irradiation is a significant predictor for O2consumption and H2O2yield.
 Authors: Sunnerberg JP, Zhang R, Gladstone DJ, Swartz HM, Gui J, Pogue BW
 Journal: Physics in medicine and biology (2023)
 Identifiers: PMID 37463588; DOI 10.1088/1361-6560/ace877; PMC PMC10405361 (open access)
@@ -1116,7 +1160,7 @@ Abstract: Objective. The objective of this study was to investigate the impact o
 
 ---
 
-## 102. Modeling ultra-high dose rate electron and proton FLASH effect with the physicochemical approach.
+## 106. Modeling ultra-high dose rate electron and proton FLASH effect with the physicochemical approach.
 Authors: Tan HS, Teo KBK, Dong L, Friberg A, Koumenis C, Diffenderfer E, Zou JW
 Journal: Physics in medicine and biology (2023)
 Identifiers: PMID 37352867; DOI 10.1088/1361-6560/ace14d; PMC PMC10472835 (open access)
@@ -1127,7 +1171,7 @@ Abstract: Objective. A physicochemical model built on the radiochemical kinetic 
 
 ---
 
-## 103. A method to implement inter-track interactions in Monte Carlo simulations with TOPAS-nBio and their influence on simulated radical yields following water radiolysis.
+## 107. A method to implement inter-track interactions in Monte Carlo simulations with TOPAS-nBio and their influence on simulated radical yields following water radiolysis.
 Authors: Derksen L, Flatten V, Engenhart-Cabillic R, Zink K, Baumann KS
 Journal: Physics in medicine and biology (2023)
 Identifiers: PMID 37285861; DOI 10.1088/1361-6560/acdc7d
@@ -1138,7 +1182,7 @@ Abstract: Objective.In FLASH radiotherapy (dose rates ≥40 Gy s-1), a reduced n
 
 ---
 
-## 104. An integrated Monte Carlo track-structure simulation framework for modeling inter and intra-track effects on homogenous chemistry.
+## 108. An integrated Monte Carlo track-structure simulation framework for modeling inter and intra-track effects on homogenous chemistry.
 Authors: D-Kondo JN, Garcia-Garcia OR, LaVerne JA, Faddegon B, Schuemann J, Shin WG, Ramos-Méndez J
 Journal: Physics in medicine and biology (2023)
 Identifiers: PMID 37201533; DOI 10.1088/1361-6560/acd6d0; PMC PMC10355172 (open access)
@@ -1149,7 +1193,7 @@ Abstract: Objective. The TOPAS-nBio Monte Carlo track structure simulation code,
 
 ---
 
-## 105. Mechanisms of the 'FLASH' effect: Radiation chemistry should not be ignored in developing models.
+## 109. Mechanisms of the 'FLASH' effect: Radiation chemistry should not be ignored in developing models.
 Authors: Wardman P
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2023)
 Identifiers: PMID 37086975; DOI 10.1016/j.radonc.2023.109673
@@ -1160,7 +1204,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 106. Radiation-Chemical Oxygen Depletion Depends on Chemical Environment and Dose Rate: Implications for the FLASH Effect.
+## 110. Radiation-Chemical Oxygen Depletion Depends on Chemical Environment and Dose Rate: Implications for the FLASH Effect.
 Authors: Koch CJ, Kim MM, Wiersma RD
 Journal: International journal of radiation oncology, biology, physics (2023)
 Identifiers: PMID 37059234; DOI 10.1016/j.ijrobp.2023.04.001; PMC PMC11044555 (open access)
@@ -1171,7 +1215,7 @@ Abstract: PURPOSE: FLASH (dose rates >40 Gy/s) radiation therapy protects normal
 
 ---
 
-## 107. Modeling of the FLASH effect for ion beam radiation therapy.
+## 111. Modeling of the FLASH effect for ion beam radiation therapy.
 Authors: Song H, Kim Y, Sung W
 Journal: Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB) (2023)
 Identifiers: PMID 37021608; DOI 10.1016/j.ejmp.2023.102553
@@ -1182,7 +1226,7 @@ Abstract: PURPOSE: Normal tissue sparing has been shown in preclinical studies u
 
 ---
 
-## 108. Do We Preserve Tumor Control Probability (TCP) in FLASH Radiotherapy? A Model-Based Analysis.
+## 112. Do We Preserve Tumor Control Probability (TCP) in FLASH Radiotherapy? A Model-Based Analysis.
 Authors: Liew H, Mein S, Tessonnier T, Abdollahi A, Debus J, Dokic I, Mairani A
 Journal: International journal of molecular sciences (2023)
 Identifiers: PMID 36982185; DOI 10.3390/ijms24065118; PMC PMC10049554 (open access)
@@ -1193,7 +1237,7 @@ Abstract: Reports of concurrent sparing of normal tissue and iso-effective treat
 
 ---
 
-## 109. Assessment of Cystamine's Radioprotective/Antioxidant Ability under High-Dose-Rate Irradiation: A Monte Carlo Multi-Track Chemistry Simulation Study.
+## 113. Assessment of Cystamine's Radioprotective/Antioxidant Ability under High-Dose-Rate Irradiation: A Monte Carlo Multi-Track Chemistry Simulation Study.
 Authors: Penabeï S, Meesungnoen J, Jay-Gerin JP
 Journal: Antioxidants (Basel, Switzerland) (2023)
 Identifiers: PMID 36979024; DOI 10.3390/antiox12030776; PMC PMC10044900 (open access)
@@ -1204,7 +1248,7 @@ Abstract: (1) Background: cystamine and its reduced form cysteamine have radiopr
 
 ---
 
-## 110. On the potential biological impact of radiation-induced acoustic emissions during ultra-high dose rate electron radiotherapy: a preliminary study.
+## 114. On the potential biological impact of radiation-induced acoustic emissions during ultra-high dose rate electron radiotherapy: a preliminary study.
 Authors: Lascaud J, Parodi K
 Journal: Physics in medicine and biology (2023)
 Identifiers: PMID 36749987; DOI 10.1088/1361-6560/acb9ce
@@ -1215,7 +1259,7 @@ Abstract: Ionizing radiation pulses delivered at ultra-high dose rates in emergi
 
 ---
 
-## 111. Investigating the potential contribution of inter-track interactions within ultra-high dose-rate proton therapy.
+## 115. Investigating the potential contribution of inter-track interactions within ultra-high dose-rate proton therapy.
 Authors: Thompson SJ, Prise KM, McMahon SJ
 Journal: Physics in medicine and biology (2023)
 Identifiers: PMID 36731135; DOI 10.1088/1361-6560/acb88a
@@ -1226,7 +1270,7 @@ Abstract: Objective. Laser-accelerated protons offer an alternative delivery mec
 
 ---
 
-## 112. Effects of Flash Radiotherapy on Blood Lymphocytes in Humans and Small Laboratory Animals.
+## 116. Effects of Flash Radiotherapy on Blood Lymphocytes in Humans and Small Laboratory Animals.
 Authors: Cucinotta FA, Smirnova OA
 Journal: Radiation research (2023)
 Identifiers: PMID 36693147; DOI 10.1667/RADE-22-00093.1
@@ -1237,7 +1281,7 @@ Abstract: A mathematical model, which describes the level of surviving lymphocyt
 
 ---
 
-## 113. MRI of radiation chemistry: First images and investigation of potential mechanisms.
+## 117. MRI of radiation chemistry: First images and investigation of potential mechanisms.
 Authors: Wancura J, Egan J, Sajo E, Sudhyadhom A
 Journal: Medical physics (2023)
 Identifiers: PMID 36201151; DOI 10.1002/mp.16011; PMC PMC9930196 (open access)
@@ -1248,7 +1292,7 @@ Abstract: BACKGROUND: Paramagnetic species such as O2 and free radicals can enha
 
 ---
 
-## 114. Radical recombination and antioxidants: a hypothesis on the FLASH effect mechanism.
+## 118. Radical recombination and antioxidants: a hypothesis on the FLASH effect mechanism.
 Authors: Hu A, Qiu R, Li WB, Zhou W, Wu Z, Zhang H, Li J
 Journal: International journal of radiation biology (2023)
 Identifiers: PMID 35938944; DOI 10.1080/09553002.2022.2110307
@@ -1259,7 +1303,7 @@ Abstract: PURPOSE: FLASH (ultra-high dose rate) radiotherapy spares normal tissu
 
 ---
 
-## 115. A Radiation Biological Analysis of the Oxygen Effect as a Possible Mechanism in FLASH.
+## 119. A Radiation Biological Analysis of the Oxygen Effect as a Possible Mechanism in FLASH.
 Authors: Swartz HM, Hoopes PJ, Gladstone DJ, Demidov V, Vaupel P, Flood AB, Williams BB, Zhang R et al.
 Journal: Advances in experimental medicine and biology (2022)
 Identifiers: PMID 36527655; DOI 10.1007/978-3-031-14190-4_51; PMC PMC10653672 (open access)
@@ -1270,7 +1314,7 @@ Abstract: The delivery of radiation at an ultra-high dose rate (FLASH) is an imp
 
 ---
 
-## 116. A phenomenological model of proton FLASH oxygen depletion effects depending on tissue vasculature and oxygen supply.
+## 120. A phenomenological model of proton FLASH oxygen depletion effects depending on tissue vasculature and oxygen supply.
 Authors: Zou W, Kim H, Diffenderfer ES, Carlson DJ, Koch CJ, Xiao Y, Teo BK, Kim MM et al.
 Journal: Frontiers in oncology (2022)
 Identifiers: PMID 36518319; DOI 10.3389/fonc.2022.1004121; PMC PMC9742361 (open access)
@@ -1281,7 +1325,7 @@ Abstract: INTRODUCTION: Radiation-induced oxygen depletion in tissue is assumed 
 
 ---
 
-## 117. Radical Production with Pulsed Beams: Understanding the Transition to FLASH.
+## 121. Radical Production with Pulsed Beams: Understanding the Transition to FLASH.
 Authors: Espinosa-Rodriguez A, Sanchez-Parcerisa D, Ibáñez P, Vera-Sánchez JA, Mazal A, Fraile LM, Manuel Udías J
 Journal: International journal of molecular sciences (2022)
 Identifiers: PMID 36362271; DOI 10.3390/ijms232113484; PMC PMC9656621 (open access)
@@ -1292,7 +1336,7 @@ Abstract: Ultra-high dose rate (UHDR) irradiation regimes have the potential to 
 
 ---
 
-## 118. Sharp dose profiles for high precision proton therapy using strongly focused proton beams.
+## 122. Sharp dose profiles for high precision proton therapy using strongly focused proton beams.
 Authors: Reaz F, Sjobak KN, Malinen E, Edin NFJ, Adli E
 Journal: Scientific reports (2022)
 Identifiers: PMID 36344543; DOI 10.1038/s41598-022-22677-0; PMC PMC9640624 (open access)
@@ -1303,18 +1347,18 @@ Abstract: The main objective of radiotherapy is to exploit the curative potentia
 
 ---
 
-## 119. Universal and dynamic ridge filter for pencil beam scanning particle therapy: a novel concept for ultra-fast treatment delivery.
-Authors: Maradia V, Colizzi I, Meer D, Weber DC, Lomax AJ, Actis O, Psoroulas S
-Journal: Physics in medicine and biology (2022)
-Identifiers: PMID 36279860; DOI 10.1088/1361-6560/ac9d1f
-URL: https://pubmed.ncbi.nlm.nih.gov/36279860/
-Category: Modeling & Mechanisms | Tags: Modeling & Mechanisms, Beam Delivery & Technology
+## 123. Ferroptosis, a key to unravel the enigma of the FLASH effect?
+Authors: Vilaplana-Lopera N, Abu-Halawa A, Walker E, Kim J, Moon EJ
+Journal: The British journal of radiology (2022)
+Identifiers: PMID 36314903; DOI 10.1259/bjr.20220825; PMC PMC9733624 (open access)
+URL: https://pubmed.ncbi.nlm.nih.gov/36314903/
+Category: Modeling & Mechanisms | Tags: Radiobiology, Modeling & Mechanisms
 
-Abstract: Objective.In pencil beam scanning particle therapy, a short treatment delivery time is paramount for the efficient treatment of moving targets with motion mitigation techniques (such as breath-hold, rescanning, and gating). Energy and spot position change time are limiting factors in reducing treatment time. In this study, we designed a universal and dynamic energy modulator (ridge filter, RF) to broaden the Bragg peak, to reduce the number of energies and spots required to cover the target volume, thus lowering the treatment time.Approach. Our RF unit comprises two identical RFs placed just before the isocenter. Both RFs move relative to each other, changing the Bragg peak's characteristics dynamically. We simulated different Bragg peak shapes with the RF in Monte Carlo simulation code (TOPAS) and validated them experimentally. We then delivered single-field plans with 1 Gy/fraction to different geometrical targets in water, to measure the dose delivery time using the RF and compare it with the clinical settings.Main results.Aligning the RFs in different positions produces different broadening in the Bragg peak; we achieved a maximum broadening of 2.5 cm. With RF we reduced the number of energies in a field by more than 60%, and the dose delivery time by 50%, for all geometrical targets investigated, without compromising the dose distribution transverse and distal fall-off.Significance. Our novel universal and dynamic RF allows for the adaptation of the Bragg peak broadening for a spot and/or energy layer based on the requirement of dose shaping in the target volume. It significantly reduces the number of energy layers and spots to cover the target volume, and thus the treatment time. This RF design is ideal for ultra-fast treatment delivery within a single breath-hold (5-10 s), efficient delivery of motion mitigation techniques, and small animal irradiation with ultra-high dose rates (FLASH).
+Abstract: Ferroptosis is a non-apoptotic form of cell death dependent on iron and lipid peroxides. It has been recently described to have a role on cell death after radiation (RT) through a DNA damage independent mechanism. While the modification of ferroptosis pathways is suggested to enhance radiosensitisation, normal tissue toxicity may limit the combined treatment of RT and ferroptosis inducers. FLASH RT is given at ultra-high dose rates to reduce normal tissue toxicities, which contributes to the RT effect on the tumour. Although several hypotheses including oxygen depletion, reduced ROS, and immune responses are suggested to explain the FLASH effect, the underlying mechanisms of normal tissue sparing effects are still not well understood. Previous studies highlighting the inverse effect of RT dose rates and lipid peroxidation, along with the hypothesis by Spitz et al, suggest that oxygen depletion from the chain reaction of lipid peroxidation and differences in labile pool between normal and tumour tissues may be related to the normal tissue sparing effect of FLASH. Therefore, the role of ferroptosis in ultra-high dose rate FLASH RT needs to be investigated further as it might be the key to increase the therapeutic window of FLASH RT.
 
 ---
 
-## 120. Validation of Monte Carlo-based calculations for megavolt electron beams for IORT and FLASH-IORT.
+## 124. Validation of Monte Carlo-based calculations for megavolt electron beams for IORT and FLASH-IORT.
 Authors: Lazarus GL, van Eeden D, du Plessis FC
 Journal: Heliyon (2022)
 Identifiers: PMID 36185136; DOI 10.1016/j.heliyon.2022.e10682; PMC PMC9519483 (open access)
@@ -1325,7 +1369,7 @@ Abstract: In Intra-Operative Radiation Therapy (IORT) the tumour site is surgica
 
 ---
 
-## 121. Changes in Radical Levels as a Cause for the FLASH effect: Impact of beam structure parameters at ultra-high dose rates on oxygen depletion in water.
+## 125. Changes in Radical Levels as a Cause for the FLASH effect: Impact of beam structure parameters at ultra-high dose rates on oxygen depletion in water.
 Authors: Jansen J, Beyreuther E, García-Calderón D, Karsch L, Knoll J, Pawelke J, Schürer M, Seco J
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2022)
 Identifiers: PMID 36030933; DOI 10.1016/j.radonc.2022.08.024
@@ -1336,18 +1380,7 @@ Abstract: The influence of different average and bunch dose rates in electron be
 
 ---
 
-## 122. Monte Carlo optimization of a GRID collimator for preclinical megavoltage ultra-high dose rate spatially-fractionated radiation therapy.
-Authors: Clements N, Bazalova-Carter M, Esplen N
-Journal: Physics in medicine and biology (2022)
-Identifiers: PMID 35998651; DOI 10.1088/1361-6560/ac8c1a
-URL: https://pubmed.ncbi.nlm.nih.gov/35998651/
-Category: Modeling & Mechanisms | Tags: Modeling & Mechanisms, Physics & Dosimetry, Radiobiology, Beam Delivery & Technology
-
-Abstract: Objective. A 2-dimensional pre-clinical SFRT (GRID) collimator was designed for use on the ultra-high dose rate (UHDR) 10 MV ARIEL beamline at TRIUMF. TOPAS Monte Carlo simulations were used to determine optimal collimator geometry with respect to various dosimetric quantities.Approach. The GRID-averaged peak-to-valley dose ratio (PVDR) and mean dose rate of the peaks were investigated with the intent of maximizing both values in a given design. The effects of collimator thickness, focus position, septal width, and hole width on these metrics were found by testing a range of values for each parameter on a cylindrical GRID collimator. For each tested collimator geometry, photon beams with energies of 10, 5, and 1 MV were transported through the collimator and dose rates were calculated at various depths in a water phantom located 1.0 cm from the collimator exit.Main results. In our optimization, hole width proved to be the only collimator parameter which increased both PVDR and peak dose rates. From the optimization results, it was determined that our optimized design would be one which achieves the maximum dose rate for a PVDR≥5at 10 MV. Ultimately, this was achieved using a collimator with a thickness of 75 mm, 0.8 mm septal and hole widths, and a focus position matched to the beam divergence. This optimized collimator maintained the PVDR of 5 in the phantom between water depths of 0-10 cm at 10 MV and had a mean peak dose rate of3.06±0.02Gys-1at 0-1 cm depth.Significance. We have investigated the impact of various GRID-collimator design parameters on the dose rate and spatial fractionation of 10, 5, and 1 MV photon beams. The optimized collimator design for the 10 MV ultra-high dose rate photon beam could become a useful tool for radiobiology studies synergizing the effects of ultra-high dose rate (FLASH) delivery and spatial fractionation.
-
----
-
-## 123. Real-time optical oximetry during FLASH radiotherapy using a phosphorescent nanoprobe.
+## 126. Real-time optical oximetry during FLASH radiotherapy using a phosphorescent nanoprobe.
 Authors: Ha B, Liang K, Liu C, Melemenidis S, Manjappa R, Viswanathan V, Das N, Ashraf R et al.
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2022)
 Identifiers: PMID 35964762; DOI 10.1016/j.radonc.2022.08.011; PMC PMC11277691 (open access)
@@ -1358,51 +1391,7 @@ Abstract: The rapid depletion of oxygen during irradiation at ultra-high dose ra
 
 ---
 
-## 124. Bayesian optimization to design a novel x-ray shaping device.
-Authors: Whelan B, Trovati S, Wang J, Fahrig R, Maxim PG, Hanuka A, Shumail M, Tantawi S et al.
-Journal: Medical physics (2022)
-Identifiers: PMID 35904020; DOI 10.1002/mp.15887
-URL: https://pubmed.ncbi.nlm.nih.gov/35904020/
-Category: Modeling & Mechanisms | Tags: Modeling & Mechanisms, Beam Delivery & Technology, Treatment Planning & Optimization, Radiobiology, Physics & Dosimetry
-
-Abstract: PURPOSE: In radiation therapy, x-ray dose must be precisely sculpted to the tumor, while simultaneously avoiding surrounding organs at risk. This requires modulation of x-ray intensity in space and/or time. Typically, this is achieved using a multi leaf collimator (MLC)-a complex mechatronic device comprising over one hundred individually powered tungsten 'leaves' that move in or out of the radiation field as required. Here, an all-electronic x-ray collimation concept with no moving parts is presented, termed "SPHINX": Scanning Pencil-beam High-speed Intensity-modulated X-ray source. SPHINX utilizes a spatially distributed bremsstrahlung target and collimator array in conjunction with magnetic scanning of a high energy electron beam to generate a plurality of small x-ray "beamlets." METHODS: A simulation framework was developed in Topas Monte Carlo incorporating a phase space electron source, transport through user defined magnetic fields, bremsstrahlung x-ray production, transport through a SPHINX collimator, and dose in water. This framework was completely parametric, meaning a simulation could be built and run for any supplied geometric parameters. This functionality was coupled with Bayesian optimization to find the best parameter set based on an objective function which included terms to maximize dose rate for a user defined beamlet width while constraining inter-channel cross talk and electron contamination. Designs for beamlet widths of 5, 7, and 10 mm2 were generated. Each optimization was run for 300 iterations and took approximately 40 h on a 24-core computer. For the optimized 7-mm model, a simulation of all beamlets in water was carried out including a linear scanning magnet calibration simulation. Finally, a back-of-envelope dose rate formalism was developed and used to estimate dose rate under various conditions. RESULTS: The optimized 5-, 7-, and 10-mm models had beamlet widths of 5.1 , 7.2 , and 10.1 mm2 and dose rates of 3574, 6351, and 10 015 Gy/C, respectively. The reduction in dose rate for smaller beamlet widths is a result of both increased collimation and source occlusion. For the simulation of all beamlets in water, the scanning magnet calibration reduced the offset between the collimator channels and beam centroids from 2.9 ±1.9 mm to 0.01 ±0.03 mm. A slight reduction in dose rate of approximately 2% per degree of scanning angle was observed. Based on a back-of-envelope dose rate formalism, SPHINX in conjunction with next-generation linear accelerators has the potential to achieve substantially higher dose rates than conventional MLC-based delivery, with delivery of an intensity modulated 100 × 100 mm2 field achievable in 0.9 to 10.6 s depending on the beamlet widths used. CONCLUSIONS: Bayesian optimization was coupled with Monte Carlo modeling to generate SPHINX geometries for various beamlet widths. A complete Monte Carlo simulation for one of these designs was developed, including electron beam transport of all beamlets through scanning magnets, x-ray production and collimation, and dose in water. These results demonstrate that SPHINX is a promising candidate for sculpting radiation dose with no moving parts, and has the potential to vastly improve both the speed and robustness of radiotherapy delivery. A multi-beam SPHINX system may be a candidate for delivering magavoltage FLASH RT in humans.
-
----
-
-## 125. Optimization of FLASH proton beams using a track-repeating algorithm.
-Authors: Wang Q, Titt U, Mohan R, Guan F, Zhao Y, Yang M, Yepes P
-Journal: Medical physics (2022)
-Identifiers: PMID 35900902; DOI 10.1002/mp.15849
-URL: https://pubmed.ncbi.nlm.nih.gov/35900902/
-Category: Modeling & Mechanisms | Tags: Modeling & Mechanisms, Radiobiology, Clinical & Translational, Beam Delivery & Technology
-
-Abstract: BACKGROUND: Radiation with high dose rate (FLASH) has shown to reduce toxicities to normal tissues around the target and maintain tumor control with the same amount of dose compared to conventional radiation. This phenomenon has been widely studied in electron therapy, which is often used for shallow tumor treatment. Proton therapy is considered a more suitable treatment modality for deep-seated tumors. The feasibility of FLASH proton therapy has recently been demonstrated by a series of pre- and clinical trials. One of the challenges is to efficiently generate wide enough dose distributions in both lateral and longitudinal directions to cover the entire tumor volume. The goal of this paper is to introduce a set of automatic FLASH proton beam optimization algorithms developed recently. PURPOSE: To develop a fast and efficient optimizer for the design of a passive scattering proton FLASH radiotherapy delivery at The University of Texas MD Anderson Proton Therapy Center, based on the fast dose calculator (FDC). METHODS: A track-repeating algorithm, FDC, was validated versus Geant4 simulations and applied to calculate dose distributions in various beamline setups. The design of the components was optimized to deliver homogeneous fields with well-defined diameters between 11.0 and 20.5 mm, as well as a spread-out Bragg peak (SOBP) with modulations between 8.5 and 39.0 mm. A ridge filter, a high-Z material scatterer, and a collimator with range compensator were inserted in the beam path, and their shapes and sizes were optimized to spread out the Bragg peak, widen the beam, and reduce the penumbra. The optimizer was developed and tested using two proton energies (87.0 and 159.5 MeV) in a variety of beamline arrangements. Dose rates of the optimized beams were estimated by scaling their doses to those of unmodified beams. RESULTS: The optimized 87.0-MeV beams, with a distance from the beam pipe window to the phantom surface (window-to-surface distance [WSD]) of 550 mm, produced an 8.5-mm-wide SOBP (proximal 90% to distal 90% of the maximum dose); 14.5, 12.0, and 11.0-mm lateral widths at the 50%, 80%, and 90% dose location, respectively; and a 2.5-mm penumbra from 80% to 20% in the lateral profile. The 159.5-MeV beam had an SOBP of 39.0 mm and lateral widths of 20.5, 15.0, and 12.5 mm at 50%, 80%, and 90% dose location, respectively, when the WSD was 550 mm. Wider lateral widths were obtained with increased WSD. The SOBP modulations changed when the ridge filters with different characteristics were inserted. Dose rates on the beam central axis for all optimized beams (other than the 87.0-MeV beam with 2000-mm WSD) were above that needed for the FLASH effect threshold (40 Gy/s) except at the very end of the depth dose profile scaling with a dose rate of 1400 Gy/s at the Bragg peak in the unmodified beams. The optimizer was able to instantly design the individual beamline components for each of the beamline setups, without the need of time intensive iterative simulations. CONCLUSION: An efficient system, consisting of an optimizer and an FDC have been developed and validated in a variety of beamline setups, comprising two proton energies, several WSDs, and SOBPs. The set of automatic optimization algorithms produces beam shaping element designs efficiently and with excellent quality.
-
----
-
-## 126. Treatment Planning in Intraoperative Radiation Therapy (IORT): Where Should We Go?
-Authors: Cavedon C, Mazzarotto R
-Journal: Cancers (2022)
-Identifiers: PMID 35884591; DOI 10.3390/cancers14143532; PMC PMC9319593 (open access)
-URL: https://pubmed.ncbi.nlm.nih.gov/35884591/
-Category: Modeling & Mechanisms | Tags: Modeling & Mechanisms, Physics & Dosimetry, Treatment Planning & Optimization, Radiobiology, Clinical & Translational
-
-Abstract: As opposed to external beam radiation therapy (EBRT), treatment planning systems (TPS) dedicated to intraoperative radiation therapy (IORT) were not subject to radical modifications in the last two decades. However, new treatment regimens such as ultrahigh dose rates and combination with multiple treatment modalities, as well as the prospected availability of dedicated in-room imaging, call for important new features in the next generation of treatment planning systems in IORT. Dosimetric accuracy should be guaranteed by means of advanced dose calculation algorithms, capable of modelling complex scattering phenomena and accounting for the non-tissue equivalent materials used to shape and compensate electron beams. Kilovoltage X-ray based IORT also presents special needs, including the correct description of extremely steep dose gradients and the accurate simulation of applicators. TPSs dedicated to IORT should also allow real-time imaging to be used for treatment adaptation at the time of irradiation. Other features implemented in TPSs should include deformable registration and capability of radiobiological planning, especially if unconventional irradiation schemes are used. Finally, patient safety requires that the multiple features be integrated in a comprehensive system in order to facilitate control of the whole process.
-
----
-
-## 127. Comparing radiolytic production of H2O2 and development of Zebrafish embryos after ultra high dose rate exposure with electron and transmission proton beams.
-Authors: Kacem H, Psoroulas S, Boivin G, Folkerts M, Grilj V, Lomax T, Martinotti A, Meer D et al.
-Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2022)
-Identifiers: PMID 35868604; DOI 10.1016/j.radonc.2022.07.011
-URL: https://pubmed.ncbi.nlm.nih.gov/35868604/
-Category: Modeling & Mechanisms | Tags: Modeling & Mechanisms, Radiobiology
-
-Abstract: The physico-chemical and biological response to conventional and UHDR electron and proton beams was investigated, along with conventional photons. The temporal structure and nature of the beam affected both, with electron beam at ≥1400 Gy/s and proton beam at 0.1 and 1260 Gy/s found to be isoefficient at sparing zebrafish embryos.
-
----
-
-## 128. Radiation Chemical Yields of 7-Hydroxy-Coumarin-3-Carboxylic Acid for Proton- and Carbon-Ion Beams at Ultra-High Dose Rates: Potential Roles in FLASH Effects.
+## 127. Radiation Chemical Yields of 7-Hydroxy-Coumarin-3-Carboxylic Acid for Proton- and Carbon-Ion Beams at Ultra-High Dose Rates: Potential Roles in FLASH Effects.
 Authors: Kusumoto T, Inaniwa T, Mizushima K, Sato S, Hojo S, Kitamura H, Konishi T, Kodaira S
 Journal: Radiation research (2022)
 Identifiers: PMID 35738014; DOI 10.1667/RADE-21-00.230.1
@@ -1413,7 +1402,7 @@ Abstract: It has been observed that healthy tissues are spared at ultra-high dos
 
 ---
 
-## 129. Proton Irradiations at Ultra-High Dose Rate vs. Conventional Dose Rate: Strong Impact on Hydrogen Peroxide Yield.
+## 128. Proton Irradiations at Ultra-High Dose Rate vs. Conventional Dose Rate: Strong Impact on Hydrogen Peroxide Yield.
 Authors: Blain G, Vandenborre J, Villoing D, Fiegel V, Fois GR, Haddad F, Koumeir C, Maigne L et al.
 Journal: Radiation research (2022)
 Identifiers: PMID 35675499; DOI 10.1667/RADE-22-00021.1
@@ -1424,7 +1413,29 @@ Abstract: During ultra-high dose rate (UHDR) external radiation therapy, healthy
 
 ---
 
-## 130. The influence of hypoxia on LET and RBE relationships with implications for ultra-high dose rates and FLASH modelling.
+## 129. Using oxygen dose histograms to quantify voxelised ultra-high dose rate (FLASH) effects in multiple radiation modalities.
+Authors: Van den Heuvel F, Vella A, Fiorini F, Brooke M, Hill M, Ryan A, Maughan T, Giaccia A
+Journal: Physics in medicine and biology (2022)
+Identifiers: PMID 35594854; DOI 10.1088/1361-6560/ac71ef; PMC PMC9174700 (open access)
+URL: https://pubmed.ncbi.nlm.nih.gov/35594854/
+Category: Modeling & Mechanisms | Tags: Radiobiology, Modeling & Mechanisms, Treatment Planning & Optimization
+
+Abstract: Purpose.To introduce a methodology to predict tissue sparing effects in pulsed ultra-high dose rate radiation exposures which could be included in a dose-effect prediction system or treatment planning system and to illustrate it by using three published experiments.Methods and materials.The proposed system formalises the variability of oxygen levels as an oxygen dose histogram (ODH), which provides an instantaneous oxygen level at a delivered dose. The histogram concept alleviates the need for a mechanistic approach. At each given oxygen level the oxygen fixation concept is used to calculate the change in DNA-damage induction compared to the fully hypoxic case. Using the ODH concept it is possible to estimate the effect even in the case of multiple pulses, partial oxygen depletion, and spatial oxygen depletion. The system is illustrated by applying it to the seminal results by Town (Nat. 1967) on cell cultures and the pre-clinical experiment on cognitive effects by Montay-Gruelet al(2017Radiother. Oncol.124365-9).Results.The proposed system predicts that a possible FLASH-effect depends on the initial oxygenation level in tissue, the total dose delivered, pulse length and pulse repetition rate. The magnitude of the FLASH-effect is the result of a redundant system, in that it will have the same specific value for a different combination of these dependencies. The cell culture data are well represented, while a correlation between the pre-clinical experiments and the calculated values is highly significant (p < 0.01).Conclusions. A system based only on oxygen related effects is able to quantify most of the effects currently observed in FLASH-radiation.
+
+---
+
+## 130. Modeling the impact of spatial oxygen heterogeneity on radiolytic oxygen depletion during FLASH radiotherapy.
+Authors: Taylor E, Hill RP, Létourneau D
+Journal: Physics in medicine and biology (2022)
+Identifiers: PMID 35576920; DOI 10.1088/1361-6560/ac702c
+URL: https://pubmed.ncbi.nlm.nih.gov/35576920/
+Category: Modeling & Mechanisms | Tags: Radiobiology, Modeling & Mechanisms
+
+Abstract: Purpose.It has been postulated that the delivery of radiotherapy at ultra-high dose rates ('FLASH') reduces normal tissue toxicities by depleting them of oxygen. The fraction of normal tissue and cancer cells surviving radiotherapy depends on dose and oxygen levels in an exponential manner and even a very small fraction of tissue at low oxygen levels can determine radiotherapy response. To quantify the differential impact of FLASH radiotherapy on normal and tumour tissues, the spatial heterogeneity of oxygenation in tissue should thus be accounted for.Methods.The effect of FLASH on radiation-induced normal and tumour tissue cell killing was studied by simulating oxygen diffusion, metabolism, and radiolytic oxygen depletion (ROD) over domains with simulated capillary architectures. To study the impact of heterogeneity, two architectural models were used: (1) randomly distributed capillaries and (2) capillaries forming a regular square lattice array. The resulting oxygen partial pressure distribution histograms were used to simulate normal and tumour tissue cell survival using the linear quadratic model of cell survival, modified to incorporate oxygen-enhancement ratio effects. The ratio ('dose modifying factors') of conventional low-dose-rate dose and FLASH dose at iso-cell survival was computed and compared with empirical iso-toxicity dose ratios.Results.Tumour cell survival was found to be increased by FLASH as compared to conventional radiotherapy, with a 0-1 order of magnitude increase for expected levels of tumour hypoxia, depending on the relative magnitudes of ROD and tissue oxygen metabolism. Interestingly, for the random capillary model, the impact of FLASH on well-oxygenated (normal) tissues was found to be much greater, with an estimated increase in cell survival by up to 10 orders of magnitude, even though reductions in mean tissue partial pressure were modest, less than ∼7 mmHg for the parameter values studied. The dose modifying factor for normal tissues was found to lie in the range 1.2-1.7 for a representative value of normal tissue oxygen metabolic rate, consistent with preclinical iso-toxicity results.Conclusions.The presence of very small nearly hypoxic regions in otherwise well-perfused normal tissues with high mean oxygen levels resulted in a greater proportional sparing of normal tissue than tumour cells during FLASH irradiation, possibly explaining empirical normal tissue sparing and iso-tumour control results.
+
+---
+
+## 131. The influence of hypoxia on LET and RBE relationships with implications for ultra-high dose rates and FLASH modelling.
 Authors: Jones B
 Journal: Physics in medicine and biology (2022)
 Identifiers: PMID 35545062; DOI 10.1088/1361-6560/ac6ebb
@@ -1435,7 +1446,7 @@ Abstract: Objective. To investigate relationships between linear energy transfer
 
 ---
 
-## 131. The effect of non-ionizing excitations on the diffusion of ion species and inter-track correlations in FLASH ultra-high dose rate radiotherapy.
+## 132. The effect of non-ionizing excitations on the diffusion of ion species and inter-track correlations in FLASH ultra-high dose rate radiotherapy.
 Authors: Abolfath R, Baikalov A, Bartzsch S, Afshordi N, Mohan R
 Journal: Physics in medicine and biology (2022)
 Identifiers: PMID 35453139; DOI 10.1088/1361-6560/ac69a6
@@ -1446,7 +1457,7 @@ Abstract: Purpose. We present a microscopic mechanism that accounts for the outw
 
 ---
 
-## 132. 3D computational model of oxygen depletion kinetics in brain vasculature during FLASH RT and its implications for in vivo oximetry experiments.
+## 133. 3D computational model of oxygen depletion kinetics in brain vasculature during FLASH RT and its implications for in vivo oximetry experiments.
 Authors: Cui S, Pratx G
 Journal: Medical physics (2022)
 Identifiers: PMID 35393643; DOI 10.1002/mp.15642
@@ -1457,18 +1468,18 @@ Abstract: PURPOSE: Ultra-high-dose-rate irradiation, also known as FLASH, has be
 
 ---
 
-## 133. Development, Monte Carlo simulations and experimental evaluation of a 3D range-modulator for a complex target in scanned proton therapy.
-Authors: Simeonov Y, Weber U, Schuy C, Engenhart-Cabillic R, Penchev P, Flatten V, Zink K
-Journal: Biomedical physics & engineering express (2022)
-Identifiers: PMID 35226887; DOI 10.1088/2057-1976/ac5937
-URL: https://pubmed.ncbi.nlm.nih.gov/35226887/
-Category: Modeling & Mechanisms | Tags: Modeling & Mechanisms, Radiobiology, Physics & Dosimetry, Treatment Planning & Optimization
+## 134. The Impact of Sub-Millisecond Damage Fixation Kinetics on the In Vitro Sparing Effect at Ultra-High Dose Rate in UNIVERSE.
+Authors: Liew H, Mein S, Tessonnier T, Abdollahi A, Debus J, Dokic I, Mairani A
+Journal: International journal of molecular sciences (2022)
+Identifiers: PMID 35328377; DOI 10.3390/ijms23062954; PMC PMC8954991 (open access)
+URL: https://pubmed.ncbi.nlm.nih.gov/35328377/
+Category: Modeling & Mechanisms | Tags: Radiobiology, Modeling & Mechanisms, Beam Delivery & Technology, Physics & Dosimetry
 
-Abstract: The purpose of this work was to develop and manufacture a 3D range-modulator (3D RM) for a complex target contour for scanned proton therapy. The 3D RM is considered to be a viable technique for the very fast dose application in patient-specific tumors with only one fixed energy. The RM was developed based on a tumor from a patient CT and manufactured with high-quality 3D printing techniques with both polymer resin and aluminum. Monte Carlo simulations were utilized to investigate its modulating properties and the resulting dose distribution. Additionally, the simulation results were validated with measurements at the Marburg Ion-Beam Therapy Centre. For this purpose, a previously developed water phantom was used to conduct fast, automated high-resolution dose measurements. The results show a very good agreement between simulations and measurements and indicate that highly homogeneous dose distributions are possible. The delivered dose is conformed to the distal as well as to the proximal edge of the target. The 3D range-modulator concept combines a high degree of dose homogeneity and conformity, comparable to standard IMPT with very short irradiation times, promising clinically applicable dose distributions for lung and/or FLASH treatment, comparable and competitive to those from conventional irradiation techniques.
+Abstract: The impact of the exact temporal pulse structure on the potential cell and tissue sparing of ultra-high dose-rate irradiation applied in FLASH studies has gained increasing attention. A previous version of our biophysical mechanistic model (UNIVERSE: UNIfied and VERSatile bio response Engine), based on the oxygen depletion hypothesis, has been extended in this work by considering oxygen-dependent damage fixation dynamics on the sub-milliseconds scale and introducing an explicit implementation of the temporal pulse structure. The model successfully reproduces in vitro experimental data on the fast kinetics of the oxygen effect in irradiated mammalian cells. The implemented changes result in a reduction in the assumed amount of oxygen depletion. Furthermore, its increase towards conventional dose-rates is parameterized based on experimental data from the literature. A recalculation of previous benchmarks shows that the model retains its predictive power, while the assumed amount of depleted oxygen approaches measured values. The updated UNIVERSE could be used to investigate the impact of different combinations of pulse structure parameters (e.g., dose per pulse, pulse frequency, number of pulses, etc.), thereby aiding the optimization of potential clinical application and the development of suitable accelerators.
 
 ---
 
-## 134. CPU-GPU coupling independent reaction times method in NASIC and application in water radiolysis by FLASH irradiation.
+## 135. CPU-GPU coupling independent reaction times method in NASIC and application in water radiolysis by FLASH irradiation.
 Authors: Hu A, Qiu R, Wu Z, Zhang H, Li J
 Journal: Biomedical physics & engineering express (2022)
 Identifiers: PMID 35133302; DOI 10.1088/2057-1976/ac52d9
@@ -1479,7 +1490,7 @@ Abstract: The mechanism of the FLASH effect remains unclear and could be reveale
 
 ---
 
-## 135. On the Transient Radiolytic Oxygen Depletion in the Ultra-High (FLASH) Dose-Rate Radiolysis of Water in a Cell-Like Environment: Effect of e-aq and •OH Competing Scavengers.
+## 136. On the Transient Radiolytic Oxygen Depletion in the Ultra-High (FLASH) Dose-Rate Radiolysis of Water in a Cell-Like Environment: Effect of e-aq and •OH Competing Scavengers.
 Authors: Sultana A, Alanazi A, Meesungnoen J, Jay-Gerin JP
 Journal: Radiation research (2022)
 Identifiers: PMID 35130349; DOI 10.1667/RADE-21-00229.1
@@ -1490,7 +1501,18 @@ Abstract: (no abstract available)
 
 ---
 
-## 136. A Computational Model for Oxygen Depletion Hypothesis in FLASH Effect.
+## 137. A quantitative FLASH effectiveness model to reveal potentials and pitfalls of high dose rate proton therapy.
+Authors: Krieger M, van de Water S, Folkerts MM, Mazal A, Fabiano S, Bizzocchi N, Weber DC, Safai S et al.
+Journal: Medical physics (2022)
+Identifiers: PMID 35032035; DOI 10.1002/mp.15459; PMC PMC9305944 (open access)
+URL: https://pubmed.ncbi.nlm.nih.gov/35032035/
+Category: Modeling & Mechanisms | Tags: Radiobiology, Treatment Planning & Optimization
+
+Abstract: PURPOSE: In ultrahigh dose rate radiotherapy, the FLASH effect can lead to substantially reduced healthy tissue damage without affecting tumor control. Although many studies show promising results, the underlying biological mechanisms and the relevant delivery parameters are still largely unknown. It is unclear, particularly for scanned proton therapy, how treatment plans could be optimized to maximally exploit this protective FLASH effect. MATERIALS AND METHODS: To investigate the potential of pencil beam scanned proton therapy for FLASH treatments, we present a phenomenological model, which is purely based on experimentally observed phenomena such as potential dose rate and dose thresholds, and which estimates the biologically effective dose during FLASH radiotherapy based on several parameters. We applied this model to a wide variety of patient geometries and proton treatment planning scenarios, including transmission and Bragg peak plans as well as single- and multifield plans. Moreover, we performed a sensitivity analysis to estimate the importance of each model parameter. RESULTS: Our results showed an increased plan-specific FLASH effect for transmission compared with Bragg peak plans (19.7% vs. 4.0%) and for single-field compared with multifield plans (14.7% vs. 3.7%), typically at the cost of increased integral dose compared to the clinical reference plan. Similar FLASH magnitudes were found across the different treatment sites, whereas the clinical benefits with respect to the clinical reference plan varied strongly. The sensitivity analysis revealed that the threshold dose as well as the dose per fraction strongly impacted the FLASH effect, whereas the persistence time only marginally affected FLASH. An intermediate dependence of the FLASH effect on the dose rate threshold was found. CONCLUSIONS: Our model provided a quantitative measure of the FLASH effect for various delivery and patient scenarios, supporting previous assumptions about potentially promising planning approaches for FLASH proton therapy. Positive clinical benefits compared to clinical plans were achieved using hypofractionated, single-field transmission plans. The dose threshold was found to be an important factor, which may require more investigation.
+
+---
+
+## 138. A Computational Model for Oxygen Depletion Hypothesis in FLASH Effect.
 Authors: Hu A, Qiu R, Wu Z, Zhang H, Li WB, Li J
 Journal: Radiation research (2022)
 Identifiers: PMID 34739052; DOI 10.1667/RADE-20-00260.1
@@ -1501,7 +1523,7 @@ Abstract: Experiments have reported low normal tissue toxicities during FLASH ir
 
 ---
 
-## 137. Factors determining barrier properties to oxygen transport across model and cell plasma membranes based on EPR spin-label oximetry.
+## 139. Factors determining barrier properties to oxygen transport across model and cell plasma membranes based on EPR spin-label oximetry.
 Authors: Subczynski WK, Widomska J, Stein N, Swartz HM
 Journal: Applied magnetic resonance (2021)
 Identifiers: PMID 36267674; DOI 10.1007/s00723-021-01412-4; PMC PMC9581439 (open access)
@@ -1512,7 +1534,7 @@ Abstract: This review is motivated by the exciting new area of radiation therapy
 
 ---
 
-## 138. A Geant4 Fano test for novel very high energy electron beams.
+## 140. A Geant4 Fano test for novel very high energy electron beams.
 Authors: McManus M, Romano F, Royle G, Palmans H, Subiel A
 Journal: Physics in medicine and biology (2021)
 Identifiers: PMID 34844225; DOI 10.1088/1361-6560/ac3e0f
@@ -1523,7 +1545,7 @@ Abstract: Objective.The boundary crossing algorithm available in Geant4 10.07-p0
 
 ---
 
-## 139. Response to "Comment on: May oxygen depletion explain the FLASH effect? A chemical track structure analysis".
+## 141. Response to "Comment on: May oxygen depletion explain the FLASH effect? A chemical track structure analysis".
 Authors: Boscolo D, Scifoni E, Durante M, Krämer M, Fuss MC
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2021)
 Identifiers: PMID 34560188; DOI 10.1016/j.radonc.2021.09.005
@@ -1534,7 +1556,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 140. Erratum to: Khan B, Wang et al. Multicellular Spheroids as In Vitro Models of Oxygen Depletion During FLASH Irradiation. Int J Radiat Oncol Biol Ph 2021.
+## 142. Erratum to: Khan B, Wang et al. Multicellular Spheroids as In Vitro Models of Oxygen Depletion During FLASH Irradiation. Int J Radiat Oncol Biol Ph 2021.
 Authors: 
 Journal: International journal of radiation oncology, biology, physics (2021)
 Identifiers: PMID 34473986; DOI 10.1016/j.ijrobp.2021.06.010
@@ -1545,7 +1567,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 141. Modeling of cellular response after FLASH irradiation: a quantitative analysis based on the radiolytic oxygen depletion hypothesis.
+## 143. Modeling of cellular response after FLASH irradiation: a quantitative analysis based on the radiolytic oxygen depletion hypothesis.
 Authors: Zhu H, Li J, Deng X, Qiu R, Wu Z, Zhang H
 Journal: Physics in medicine and biology (2021)
 Identifiers: PMID 34464946; DOI 10.1088/1361-6560/ac226d
@@ -1556,7 +1578,7 @@ Abstract: Purpose.Recent studies suggest ultra-high dose rate (FLASH) irradiatio
 
 ---
 
-## 142. Comment on: May oxygen depletion explain the FLASH effect? A chemical track structure analysis.
+## 144. Comment on: May oxygen depletion explain the FLASH effect? A chemical track structure analysis.
 Authors: Wardman P
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2021)
 Identifiers: PMID 34428541; DOI 10.1016/j.radonc.2021.08.004
@@ -1567,7 +1589,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 143. Re: "A Computer Modeling Study of Water Radiolysis at High Dose Rates. Relevance to FLASH Radiotherapy." Ahmed Alanazi, Jintana Meesungnoem and Jean-Paul Gerin. Radiat Res 2021; 195:149-62.
+## 145. Re: "A Computer Modeling Study of Water Radiolysis at High Dose Rates. Relevance to FLASH Radiotherapy." Ahmed Alanazi, Jintana Meesungnoem and Jean-Paul Gerin. Radiat Res 2021; 195:149-62.
 Authors: Koch CJ
 Journal: Radiation research (2021)
 Identifiers: PMID 34260729; DOI 10.1667/RADE-21-00124.1
@@ -1578,7 +1600,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 144. May oxygen depletion explain the FLASH effect? A chemical track structure analysis.
+## 146. May oxygen depletion explain the FLASH effect? A chemical track structure analysis.
 Authors: Boscolo D, Scifoni E, Durante M, Krämer M, Fuss MC
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2021)
 Identifiers: PMID 34214612; DOI 10.1016/j.radonc.2021.06.031
@@ -1589,7 +1611,7 @@ Abstract: BACKGROUND AND PURPOSE: Recent observations in animal models show that
 
 ---
 
-## 145. Geant4-DNA Modeling of Water Radiolysis beyond the Microsecond: An On-Lattice Stochastic Approach.
+## 147. Geant4-DNA Modeling of Water Radiolysis beyond the Microsecond: An On-Lattice Stochastic Approach.
 Authors: Tran HN, Chappuis F, Incerti S, Bochud F, Desorgher L
 Journal: International journal of molecular sciences (2021)
 Identifiers: PMID 34199598; DOI 10.3390/ijms22116023; PMC PMC8199710 (open access)
@@ -1600,7 +1622,7 @@ Abstract: In this work, we use the next sub-volume method (NSM) to investigate t
 
 ---
 
-## 146. Does FLASH deplete oxygen? Experimental evaluation for photons, protons, and carbon ions.
+## 148. Does FLASH deplete oxygen? Experimental evaluation for photons, protons, and carbon ions.
 Authors: Jansen J, Knoll J, Beyreuther E, Pawelke J, Skuza R, Hanley R, Brons S, Pagliari F et al.
 Journal: Medical physics (2021)
 Identifiers: PMID 33948958; DOI 10.1002/mp.14917
@@ -1611,7 +1633,7 @@ Abstract: PURPOSE: To investigate experimentally, if FLASH irradiation depletes 
 
 ---
 
-## 147. Ultrahigh dose-rate (FLASH) x-ray irradiator for pre-clinical laboratory research.
+## 149. Ultrahigh dose-rate (FLASH) x-ray irradiator for pre-clinical laboratory research.
 Authors: Rezaee M, Iordachita I, Wong JW
 Journal: Physics in medicine and biology (2021)
 Identifiers: PMID 33780922; DOI 10.1088/1361-6560/abf2fa
@@ -1622,7 +1644,7 @@ Abstract: FLASH irradiation has been shown to reduce significantly normal tissue
 
 ---
 
-## 148. Evaluating very high energy electron RBE from nanodosimetric pBR322 plasmid DNA damage.
+## 150. Evaluating very high energy electron RBE from nanodosimetric pBR322 plasmid DNA damage.
 Authors: Small KL, Henthorn NT, Angal-Kalinin D, Chadwick AL, Santina E, Aitkenhead A, Kirkby KJ, Smith RJ et al.
 Journal: Scientific reports (2021)
 Identifiers: PMID 33558553; DOI 10.1038/s41598-021-82772-6; PMC PMC7870938 (open access)
@@ -1633,7 +1655,7 @@ Abstract: This paper presents the first plasmid DNA irradiations carried out wit
 
 ---
 
-## 149. Multicellular Spheroids as In Vitro Models of Oxygen Depletion During FLASH Irradiation.
+## 151. Multicellular Spheroids as In Vitro Models of Oxygen Depletion During FLASH Irradiation.
 Authors: Khan S, Bassenne M, Wang J, Manjappa R, Melemenidis S, Breitkreutz DY, Maxim PG, Xing L et al.
 Journal: International journal of radiation oncology, biology, physics (2021)
 Identifiers: PMID 33545301; DOI 10.1016/j.ijrobp.2021.01.050
@@ -1644,7 +1666,7 @@ Abstract: PURPOSE: The differential response of normal and tumor tissues to ultr
 
 ---
 
-## 150. Determining the parameter space for effective oxygen depletion for FLASH radiation therapy.
+## 152. Determining the parameter space for effective oxygen depletion for FLASH radiation therapy.
 Authors: Rothwell BC, Kirkby NF, Merchant MJ, Chadwick AL, Lowe M, Mackay RI, Hendry JH, Kirkby KJ
 Journal: Physics in medicine and biology (2021)
 Identifiers: PMID 33535191; DOI 10.1088/1361-6560/abe2ea; PMC PMC8208623 (open access)
@@ -1655,7 +1677,7 @@ Abstract: There has been a recent revival of interest in the FLASH effect, after
 
 ---
 
-## 151. A Computer Modeling Study of Water Radiolysis at High Dose Rates. Relevance to FLASH Radiotherapy.
+## 153. A Computer Modeling Study of Water Radiolysis at High Dose Rates. Relevance to FLASH Radiotherapy.
 Authors: Alanazi A, Meesungnoen J, Jay-Gerin JP
 Journal: Radiation research (2021)
 Identifiers: PMID 33300999; DOI 10.1667/RADE-20-00168.1
@@ -1666,7 +1688,7 @@ Abstract: "FLASH radiotherapy" is a new method of radiation treatment by which l
 
 ---
 
-## 152. Proton FLASH: passive scattering or pencil beam scanning?
+## 154. Proton FLASH: passive scattering or pencil beam scanning?
 Authors: Zhang G, Wang J, Wang Y, Peng H
 Journal: Physics in medicine and biology (2021)
 Identifiers: PMID 33296881; DOI 10.1088/1361-6560/abd22d
@@ -1677,7 +1699,7 @@ Abstract: This study focused on a direct comparison of dose delivery efficiency 
 
 ---
 
-## 153. Modeling the effect of oxygen on the chemical stage of water radiolysis using GPU-based microscopic Monte Carlo simulations, with an application in FLASH radiotherapy.
+## 155. Modeling the effect of oxygen on the chemical stage of water radiolysis using GPU-based microscopic Monte Carlo simulations, with an application in FLASH radiotherapy.
 Authors: Lai Y, Jia X, Chi Y
 Journal: Physics in medicine and biology (2021)
 Identifiers: PMID 33171449; DOI 10.1088/1361-6560/abc93b; PMC PMC8236313 (open access)
@@ -1688,7 +1710,7 @@ Abstract: Oxygen plays a critical role in determining the initial DNA damages in
 
 ---
 
-## 154. Monte Carlo simulations and dose measurements of 2D range-modulators for scanned particle therapy.
+## 156. Monte Carlo simulations and dose measurements of 2D range-modulators for scanned particle therapy.
 Authors: Simeonov Y, Weber U, Schuy C, Engenhart-Cabillic R, Penchev P, Durante M, Zink K
 Journal: Zeitschrift fur medizinische Physik (2021)
 Identifiers: PMID 32711939; DOI 10.1016/j.zemedi.2020.06.008
@@ -1699,7 +1721,7 @@ Abstract: This paper introduces the concept of a 2D range-modulator as a static 
 
 ---
 
-## 155. Photon GRID Radiation Therapy: A Physics and Dosimetry White Paper from the Radiosurgery Society (RSS) GRID/LATTICE, Microbeam and FLASH Radiotherapy Working Group.
+## 157. Photon GRID Radiation Therapy: A Physics and Dosimetry White Paper from the Radiosurgery Society (RSS) GRID/LATTICE, Microbeam and FLASH Radiotherapy Working Group.
 Authors: Zhang H, Wu X, Zhang X, Chang SX, Megooni A, Donnelly ED, Ahmed MM, Griffin RJ et al.
 Journal: Radiation research (2020)
 Identifiers: PMID 33348375; DOI 10.1667/RADE-20-00047.1
@@ -1710,7 +1732,7 @@ Abstract: The limits of radiation tolerance, which often deter the use of large 
 
 ---
 
-## 156. Radiotherapy Using High-Intensity Pulsed Radiation Beams (FLASH): A Radiation-Chemical Perspective.
+## 158. Radiotherapy Using High-Intensity Pulsed Radiation Beams (FLASH): A Radiation-Chemical Perspective.
 Authors: Wardman P
 Journal: Radiation research (2020)
 Identifiers: PMID 33348369; DOI 10.1667/RADE-19-00016
@@ -1721,7 +1743,7 @@ Abstract: Radiation chemists have been routinely using high-dose microsecond-pul
 
 ---
 
-## 157. Significant changes in yields of 7-hydroxy-coumarin-3-carboxylic acid produced under FLASH radiotherapy conditions.
+## 159. Significant changes in yields of 7-hydroxy-coumarin-3-carboxylic acid produced under FLASH radiotherapy conditions.
 Authors: Kusumoto T, Kitamura H, Hojo S, Konishi T, Kodaira S
 Journal: RSC advances (2020)
 Identifiers: PMID 35517542; DOI 10.1039/d0ra07999e; PMC PMC9057355 (open access)
@@ -1732,7 +1754,7 @@ Abstract: FLASH radiotherapy appears to kill off tumor cells while sparing healt
 
 ---
 
-## 158. Oxygen depletion in FLASH ultra-high-dose-rate radiotherapy: A molecular dynamics simulation.
+## 160. Oxygen depletion in FLASH ultra-high-dose-rate radiotherapy: A molecular dynamics simulation.
 Authors: Abolfath R, Grosshans D, Mohan R
 Journal: Medical physics (2020)
 Identifiers: PMID 33089504; DOI 10.1002/mp.14548
@@ -1743,7 +1765,7 @@ Abstract: PURPOSE: We present a first-principles molecular dynamics (MD) simulat
 
 ---
 
-## 159. LET-Dependent Intertrack Yields in Proton Irradiation at Ultra-High Dose Rates Relevant for FLASH Therapy.
+## 161. LET-Dependent Intertrack Yields in Proton Irradiation at Ultra-High Dose Rates Relevant for FLASH Therapy.
 Authors: Ramos-Méndez J, Domínguez-Kondo N, Schuemann J, McNamara A, Moreno-Barbosa E, Faddegon B
 Journal: Radiation research (2020)
 Identifiers: PMID 32857855; DOI 10.1667/RADE-20-00084.1; PMC PMC7644138 (open access)
@@ -1754,7 +1776,7 @@ Abstract: FLASH radiotherapy delivers a high dose (≥10 Gy) at a high rate (≥
 
 ---
 
-## 160. Ultra-High Dose-Rate, Pulsed (FLASH) Radiotherapy with Carbon Ions: Generation of Early, Transient, Highly Oxygenated Conditions in the Tumor Environment.
+## 162. Ultra-High Dose-Rate, Pulsed (FLASH) Radiotherapy with Carbon Ions: Generation of Early, Transient, Highly Oxygenated Conditions in the Tumor Environment.
 Authors: Zakaria AM, Colangelo NW, Meesungnoen J, Azzam EI, Plourde MÉ, Jay-Gerin JP
 Journal: Radiation research (2020)
 Identifiers: PMID 32853343; DOI 10.1667/RADE-19-00015.1; PMC PMC7856087 (open access)
@@ -1765,7 +1787,7 @@ Abstract: It is well known that molecular oxygen is a product of the radiolysis 
 
 ---
 
-## 161. A physicochemical model of reaction kinetics supports peroxyl radical recombination as the main determinant of the FLASH effect.
+## 163. A physicochemical model of reaction kinetics supports peroxyl radical recombination as the main determinant of the FLASH effect.
 Authors: Labarbe R, Hotoiu L, Barbier J, Favaudon V
 Journal: Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology (2020)
 Identifiers: PMID 32534957; DOI 10.1016/j.radonc.2020.06.001
@@ -1776,7 +1798,7 @@ Abstract: BACKGROUND AND PURPOSE: FLASH radiotherapy, a technique based on deliv
 
 ---
 
-## 162. Corrigendum: A computational model of radiolytic oxygen depletion during FLASH irradiation and its effect on the oxygen enhancement ratio (2019Phys. Med. Biol.64 185005).
+## 164. Corrigendum: A computational model of radiolytic oxygen depletion during FLASH irradiation and its effect on the oxygen enhancement ratio (2019Phys. Med. Biol.64 185005).
 Authors: Pratx G, Kapp DS
 Journal: Physics in medicine and biology (2020)
 Identifiers: PMID 41398719; DOI 10.1088/1361-6560/ab8cd7
@@ -1787,7 +1809,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 163. Ultra-high dose-rate (FLASH) radiotherapy: Generation of early, transient, strongly acidic spikes in the irradiated tumor environment.
+## 165. Ultra-high dose-rate (FLASH) radiotherapy: Generation of early, transient, strongly acidic spikes in the irradiated tumor environment.
 Authors: Jay-Gerin JP
 Journal: Cancer radiotherapie : journal de la Societe francaise de radiotherapie oncologique (2020)
 Identifiers: PMID 32446537; DOI 10.1016/j.canrad.2019.11.004
@@ -1798,7 +1820,7 @@ Abstract: Monte Carlo simulations of γ/fast electron-radiolysis of water show t
 
 ---
 
-## 164. A computational model of radiolytic oxygen depletion during FLASH irradiation and its effect on the oxygen enhancement ratio.
+## 166. A computational model of radiolytic oxygen depletion during FLASH irradiation and its effect on the oxygen enhancement ratio.
 Authors: Pratx G, Kapp DS
 Journal: Physics in medicine and biology (2019)
 Identifiers: PMID 31365907; DOI 10.1088/1361-6560/ab3769
@@ -1809,7 +1831,7 @@ Abstract: Recent results from animal irradiation studies have demonstrated the p
 
 ---
 
-## 165. Focused very high-energy electron beams as a novel radiotherapy modality for producing high-dose volumetric elements.
+## 167. Focused very high-energy electron beams as a novel radiotherapy modality for producing high-dose volumetric elements.
 Authors: Kokurewicz K, Brunetti E, Welsh GH, Wiggins SM, Boyd M, Sorensen A, Chalmers AJ, Schettino G et al.
 Journal: Scientific reports (2019)
 Identifiers: PMID 31346184; DOI 10.1038/s41598-019-46630-w; PMC PMC6658670 (open access)
@@ -1820,7 +1842,7 @@ Abstract: The increased inertia of very high-energy electrons (VHEEs) due to rel
 
 ---
 
-## 166. Treatment planning for radiotherapy with very high-energy electron beams and comparison of VHEE and VMAT plans.
+## 168. Treatment planning for radiotherapy with very high-energy electron beams and comparison of VHEE and VMAT plans.
 Authors: Bazalova-Carter M, Qu B, Palma B, Hårdemark B, Hynning E, Jensen C, Maxim PG, Loo BW
 Journal: Medical physics (2015)
 Identifiers: PMID 25979053; DOI 10.1118/1.4918923
@@ -1831,7 +1853,7 @@ Abstract: PURPOSE: The aim of this work was to develop a treatment planning work
 
 ---
 
-## 167. Irradiation of mammalian cells in the presence of diamide and low concentrations of oxygen at conventional and at ultrahigh dose rates.
+## 169. Irradiation of mammalian cells in the presence of diamide and low concentrations of oxygen at conventional and at ultrahigh dose rates.
 Authors: Clark EP, Michaels HB, Peterson EC, Epp ER
 Journal: Radiation research (1983)
 Identifiers: PMID 6856753
@@ -1842,7 +1864,7 @@ Abstract: The response of cultured CHO cells to ultrahigh-dose-rate radiation (a
 
 ---
 
-## 168. Effect of electron affinic hypoxic cell sensitizers on the radiolytic depletion of oxygen in mammalian cells irradiated at ultrahigh dose rates.
+## 170. Effect of electron affinic hypoxic cell sensitizers on the radiolytic depletion of oxygen in mammalian cells irradiated at ultrahigh dose rates.
 Authors: Michaels HB
 Journal: International journal of radiation oncology, biology, physics (1982)
 Identifiers: PMID 7107363; DOI 10.1016/0360-3016(82)90653-8
@@ -1853,7 +1875,7 @@ Abstract: When CHO cells are equilibrated with a low level of oxygen (e.g. 0.4% 
 
 ---
 
-## 169. Time scale of radiation-induced oxygen depletion and decay kinetics of oxygen-dependent damage in cells irradiated at ultrahigh dose rates.
+## 171. Time scale of radiation-induced oxygen depletion and decay kinetics of oxygen-dependent damage in cells irradiated at ultrahigh dose rates.
 Authors: Ling CC
 Journal: Radiation research (1975)
 Identifiers: PMID 1099609
@@ -1864,7 +1886,7 @@ Abstract: (no abstract available)
 
 ---
 
-## 170. Oxygen depletion in cells irradiated at ultra-high dose-rates and at conventional dose-rates.
+## 172. Oxygen depletion in cells irradiated at ultra-high dose-rates and at conventional dose-rates.
 Authors: Weiss H, Epp ER, Heslin JM, Ling CC, Santomasso A
 Journal: International journal of radiation biology and related studies in physics, chemistry, and medicine (1974)
 Identifiers: PMID 4607987; DOI 10.1080/09553007414550901
